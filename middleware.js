@@ -1,12 +1,12 @@
 // Basic-auth gate for the whole site (Vercel Routing Middleware).
 // Set SITE_PASSWORD in the Vercel project's environment variables (any username works).
-// Optionally set SITE_USER to also require a specific username. If SITE_PASSWORD is unset, the site is public.
+// Optionally set SITE_USER to also require a specific username. If SITE_PASSWORD is unset, the site stays locked.
 export const config = { matcher: '/((?!_vercel).*)' };
 
 export default function middleware(request) {
   const user = process.env.SITE_USER;
   const pass = process.env.SITE_PASSWORD;
-  if (!pass) return;
+  if (!pass) return new Response('Site password not configured.', { status: 503, headers: { 'Cache-Control': 'no-store' } });
   const header = request.headers.get('authorization') || '';
   if (header.startsWith('Basic ')) {
     try {
