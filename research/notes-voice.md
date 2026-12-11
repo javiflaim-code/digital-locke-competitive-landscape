@@ -1,0 +1,38 @@
+# Research notes: voice agents & CX (Dec 11 2026)
+- Vapi: $50M Series B May 12 2026 led Peak XV (M12, Kleiner, Bessemer); total $72M; ~$500M val (TechCrunch, person familiar = est); ~100 employees; 1B calls; customers Amazon (Ring), New York Life, Intuit; 10x enterprise ARR. Pricing: usage, $5 free credits, Core $29/mo, Pro $999/mo min + 10% hosting, Premier custom; SOC2/HIPAA/PCI. Src: globenewswire 2026/05/12, techcrunch 2026/05/12 vapi-hits-500m, vapi.ai/pricing
+- Retell AI: total funding $4.6M seed (YC W24); $100M run-rate Nov 12 2026 and profitable (Forbes 2026/11/12); 4,000+ businesses; $0.07–$0.31/min PAYG; enterprise custom. Src forbes.com/sites/timkeary/2026/11/12/..., retellai.com/pricing
+- Bland: $50M Series C Jun 16 2026; >$100M total; customers Samsara, Kin Insurance, CNO Financial; 230+ regulated companies; Start $0 + $0.14/min, Build $299/mo + $0.12/min, Enterprise custom; own models. Src prnewswire bland-surpasses-100m, bland.ai/pricing
+- Synthflow: $20M Series A Jun 2025 (Accel), total $30M; Berlin; 45M+ calls mid-2025; enterprise-only annual contracts now, no self-serve; 100+ enterprise customers. Src synthflow.ai/news/synthflow-raises-20m-series-a, synthflow.ai/pricing
+- PolyAI: $86M Series D Dec 15 2025 (Georgian, Hedosophia, Khosla), $750M val, >$200M total; London; Essentials $49/mo 250 min then $0.30; Plus $199/1,000 min $0.25; Scale $299/location/1,500 min $0.20; Enterprise custom. Src siliconangle 2025/12/15, poly.ai/pricing
+- ElevenLabs (ElevenAgents): $500M Series D Feb 4 2026 at $11B (Sequoia), total $781M; Sep 2026 tender at $22B; ARR $600M (CEO Sep 2026); reportedly targeting $33B early 2027 (PYMNTS Nov 25 2026); 800+ people; customers Deutsche Telekom, Square, Revolut; Iconic Marketplace licenses famous voices. Plans Free–$990/mo Business. Src elevenlabs.io/blog/series-d, darkroomagency observatory, pymnts
+- Parloa: $350M Series D Jan 2026 at $3B (General Catalyst); Berlin; enterprise CX agent mgmt platform; consumption pricing custom. Src techcrunch 2026/01/15 parloa
+- Deepgram Voice Agent API: $0.075/min standard PAYG; infra layer.
+- Cognigy: acquired by NICE (2025, ~$955M per press - verify). Hume AI EVI: pricing not found.
+- Air AI: pivoted; site now "Air Enterprise Readiness"; no current voice product info.
+- Sierra: Series F $1.75B Nov 23 2026 at $30B (Greenoaks, Lightspeed); $400M+ ARR (Nov 2026); hundreds of customers, ~50% of Fortune 50; outcome-based pricing; founded 2024 (actually 2023) by Bret Taylor & Clay Bavor. Src sierra.ai/blog/series-f-30b
+- Hippocratic AI: Series C $126M Nov 3 2025 at $3.5B (Avenir), total $404M; 50+ health systems/payors/pharma; non-diagnostic patient agents; 115M+ patient interactions. Src hippocraticai.com/...series-c
+- Cresta: Series D $125M Nov 2024, >$270M total; contact-center AI; Intuit, CarMax, United.
+- Chatbase: Free/Hobby $40/Basic $150/Business $500; 10,000+ businesses; >$10M ARR (est).
+- Genesys: FY2026 revenue ~ $3B; Cloud ARR ~$2.9B Q2 FY27; 7,500+ orgs; CX1 $75/user/mo; $1.5B investment from Salesforce+ServiceNow Jul 2025.
+- OpenAI: AgentKit Oct 2025; Agent Builder & Evals wound down after Nov 30 2026 (June 3 2026 update); $122B raise at $852B Mar 31 2026; ChatGPT Business $25/user/mo.
+- Amazon Connect: $0.038/voice min, $0.01/chat msg; AI agents included in usage; State Farm, Air Canada.
+
+# Ring 1 notes (avatars) — see raw-ring1.json for pricing detail
+- Tavus: $40M Series B Nov 12 2025 led CRV (Scale, Sequoia, YC, HubSpot Ventures, Flex); total ~$64.2M (Tracxn est); founded 2020; 100k+ devs & enterprises (Nov 2025 PR), 150k+ (site); enterprise: Amazon, Better.com, Deloitte, EY (Dec 2025 PR); Salesforce Piper built on Tavus. Pricing Free/Starter $22/Builder $59/Growth $397/Business $975/Ent. SOC2, HIPAA. Src businesswire 20251111507298, businesswire 20251209222532, tavus.io/pricing
+- Anam (London): ~$9M seed Jul 2025 (Redpoint, SV Angel), ~$11.3M total (Caplight est). 8,000+ builders; pricing Free / $9 / $36 / $224 / $749 per mo (yearly) min overage $0.16-0.11; ent from $0.04/min; SOC2 Type II, HIPAA. L'Oréal staff training (Kalkine). Src caplight.com/company/anam, settervc, anam.ai/pricing
+- D-ID (Tel Aviv): $25M Series B 2022, $48M total (PRNewswire); 280k+ devs with API key; Lite $4.70 / Pro $16 / Advanced $108 /mo; ISO 27001/42001 + SOC 2. Agents GA w/ RAG (2024). Src prnewswire d-id-closes-25-million, d-id.com/pricing, d-id.com/agents
+- HeyGen (LA): ~$74M raised total, $500M val (2024 Series A $60M Benchmark); ARR $200M Jun 2026, cash-flow break-even (Upstarts); Sacra est $205M ARR. LiveAvatar real-time. Src upstartsmedia exclusive-heygen-200m-arr-without-burn, sacra.com/c/heygen
+- Synthesia (London): $200M Series E Jan 26 2026 at $4B (GV led? check), employee liquidity; enterprise training video; Basic $29/Creator $89 mo; interactive video agents. Src techcrunch 2026/01/26 synthesia-hits-4b-valuation, synthesia.io/post/series-e...
+- UneeQ: record growth PR Dec 9 2025 (businesswire 20251209778591); custom pricing; ANZ, Westpac, Deutsche Telekom; Apr 2026 ROI PR; "AI Buddy" at Gartner CSO 2026.
+- Soul Machines: receivers appointed Feb 5 2026; AppDirect acquired Sep 28 2026, tech into Devs.ai. Studio Basic $140/yr ... Pro $29,160/yr.
+- Beyond Presence (Munich): $3.1M pre-seed Oct 2024 (HV Capital); 15K+ teams; €49/€149/€349/mo; EU/private cloud/on-prem; Genesis 2.0 Sep 2026.
+- LemonSlice: $10.5M seed; $7-$800/mo plans; Microsoft reference; SOC2 Type I in progress.
+- Simli (Norway, Simli AS): $10-$249/mo, ~$0.01/min — cheapest face layer.
+- Akool: $12-$174/seat/mo; streaming avatar; marketing content.
+- Hour One: no current data found (likely wound down/pivoted) -> drop or mark inactive.
+- Decagon: $250M Series D Jan 28 2026 at $4.5B (Coatue, Index; a16z, Accel, BCV); ARR $100M+ Aug 2026 (company); Nov 2026 testing round at $6B and weighing buyers (The Information via Sacra). Src decagon.ai/blog/series-d-announcement, sacra.com/c/decagon
+- Intercom Fin: $0.99/outcome (chat), Fin Voice $1.99/outcome; 8,000 customers, 67% avg resolution, revenue approaching $100M (Mar 9 2026, Eoghan McCabe post re $250M debt from Hercules). Src intercom.com/pricing, intercom help 8205718
+- Delphi (delphi.ai): $16M Series A Sequoia (2025); "digital minds" of experts/creators. Src delphi.co/blog/delphi-raises-16m-series-a-from-sequoia
+- Agentforce: $2/conversation or Flex Credits $500/100k ($0.10/action); $125/user/mo flat; Agentforce Voice. Src salesforce.com/agentforce/pricing
+- Synthesia: Series E $200M announced Jan 2026 at $4B; Nov 18 2026 launched Synthesia connector in Claude (agentic video). Src synthesia.io/post/series-e..., synthesia.io/post/synthesia-connector-claude
+- Zendesk AI agents: $1.50 committed / $2.00 PAYG per automated resolution; resolution tiers May 18 2026. Src mavenagi zendesk pricing; Lorikeet (regulated support specialist) Start $2,100/mo + $0.99/resolution.

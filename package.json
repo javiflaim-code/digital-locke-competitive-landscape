@@ -1,0 +1,2 @@
+{ "name": "digital-locke-competitive-landscape", "private": true, "type": "module",
+  "scripts": { "check": "node scripts/validate.mjs", "dev": "npx serve ." } }

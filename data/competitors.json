@@ -1,0 +1,5455 @@
+{
+ "competitors": [
+  {
+   "id": "tavus",
+   "name": "Tavus",
+   "short": "Tavus",
+   "url": "https://www.tavus.io",
+   "ring": 1,
+   "category": "Real-time video AI humans",
+   "threat": "High",
+   "partner_potential": "Medium",
+   "tagline": "The human computing company",
+   "founded": "2020",
+   "hq": "San Francisco, CA",
+   "summary": "The best-known real-time AI human platform and the name buyers will compare Locke against. Sells realism (its own rendering, perception and turn-taking models) to developers and enterprises through an API, a no-code PAL builder and managed builds. Well funded and moving fast, but developer-first, with governance left to the customer.",
+   "what_they_sell": "Conversational video interface (CVI) API, PALs (agentic AI humans across video, voice and text), custom replicas from a short video, and enterprise solutions.",
+   "buyer": "Developers and product teams; enterprise sales, recruiting, education and support teams.",
+   "industries": [
+    "Recruiting",
+    "Sales",
+    "Education",
+    "Customer service",
+    "Healthcare (HIPAA tier)"
+   ],
+   "channels": [
+    "Video",
+    "Voice",
+    "Text",
+    "API / embed"
+   ],
+   "pricing": {
+    "summary": "Free (20 min/mo); Starter $22/mo (60 min); Builder $59/mo (175 min, $0.35/min over); Growth $397/mo (1,300 min, $0.31); Business $975/mo (4,000 min, $0.26); Enterprise custom with volume discounts, SLAs and zero data retention.",
+    "entry": "$22/mo",
+    "model": "Monthly plan plus per-minute overage"
+   },
+   "funding": {
+    "total": "~$64M (est., Tracxn)",
+    "total_usd_m": 64,
+    "latest": "$40M Series B, Nov 2025, led by CRV (with Scale, Sequoia, Y Combinator, HubSpot Ventures, Flex)",
+    "valuation": "Not disclosed",
+    "investors": [
+     "CRV",
+     "Sequoia",
+     "Scale Venture Partners",
+     "Y Combinator",
+     "HubSpot Ventures"
+    ]
+   },
+   "stage": "Series B",
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "customers": "100,000+ developers and enterprises (Nov 2025); site now claims 150,000+ builders and 2B+ interactions",
+   "notable_customers": [
+    "Salesforce (Piper SDR built on Tavus)",
+    "Amazon",
+    "Deloitte",
+    "EY",
+    "Better.com"
+   ],
+   "compliance": "SOC 2 Type II; HIPAA with BAAs on higher tiers; zero data retention on Enterprise.",
+   "governance": "Grounding in uploaded documents and memory; guardrails are configured by the customer. No public source-tracing or mandatory AI disclosure; markets realism (Griffin model was mistaken for a person by 48% in its own study).",
+   "strengths": [
+    "Category leader in visual realism, lip-sync and turn-taking",
+    "$40M fresh capital and a top-tier investor bench",
+    "Developer ecosystem and self-serve from $22/mo",
+    "Compliance paperwork done (SOC 2, HIPAA)",
+    "Enterprise logos (Salesforce Piper, Deloitte, EY)"
+   ],
+   "weaknesses": [
+    "Developer-first: an SMB owner can't stand up a governed agent without engineering help",
+    "Hard-to-forecast billing (monthly fee plus per-minute overage, 30-second minimum)",
+    "Answer quality depends on how well the customer builds the knowledge base and guardrails",
+    "Realism marketing invites deepfake and trust concerns",
+    "Only a handful of independent reviews (G2)"
+   ],
+   "how_locke_wins": [
+    "Sell judgment, not a face: \"Tavus makes AI look human. Locke makes AI answer like your best person, and proves why.\"",
+    "Done-with-you build vs. a platform the customer has to engineer",
+    "Every answer traced to an approved source; Tavus has no public source-tracing claim",
+    "Always discloses it is an AI: a trust advantage as deepfake rules tighten",
+    "Price against the total cost of building on Tavus (engineering, prompts, guardrails), not per minute"
+   ],
+   "recent": "Series B (Nov 2025) funds PALs: emotionally intelligent AI humans that move between video, voice and text. Sparrow-1 turn-taking model launched Jan 2026. Griffin-Lite held to trusted testers pending safety and disclosure features.",
+   "watch": "Any move into packaged, done-for-you vertical offers (insurance, legal) or a governance/compliance feature set would put Tavus directly in Locke's lane. Also a licensing opening: Tavus could run Locke's brain underneath its faces.",
+   "estimates": "Total funding is a Tracxn estimate; customer counts are company claims.",
+   "sources": [
+    "https://www.businesswire.com/news/home/20251111507298/en/Tavus-Raises-%2440M-to-Build-the-Next-Frontier-of-Intelligence-Human-Computing",
+    "https://www.tavus.io/pricing",
+    "https://www.businesswire.com/news/home/20251209222532/en/Tavus-Announces-AI-Santa-2.0-The-Worlds-First-Emotionally-Intelligent-Holiday-PAL",
+    "https://tracxn.com/d/companies/tavus/__9eK3cIYgk_r_XnDYAvtAHuIL6WYkfu3qFHKDo6b7JIM"
+   ],
+   "pos": [
+    18,
+    30
+   ],
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "delphi",
+   "name": "Delphi",
+   "short": "Delphi",
+   "url": "https://www.delphi.ai",
+   "ring": 1,
+   "category": "Digital minds of real people",
+   "threat": "High",
+   "partner_potential": "Low",
+   "tagline": "The experience of one life should help another.",
+   "founded": "2022",
+   "hq": "San Francisco, CA",
+   "summary": "The closest rival to Locke's 'brain of a person'. Delphi builds 'digital minds' of experts, creators and executives that answer in their voice, with citations to source material. Sequoia-backed and celebrity-heavy, it competes head-on with Locke's founder, thought-leader and public-figure use case, but sells to individuals and creators, not to regulated businesses.",
+   "what_they_sell": "A digital mind trained on a person's content (books, podcasts, videos), answering by text, voice and phone, embedded on websites, Slack and via API.",
+   "buyer": "Experts, creators, coaches, authors, executives and public figures; some organizations.",
+   "industries": [
+    "Creator economy",
+    "Coaching",
+    "Education",
+    "Leadership",
+    "Finance and business media"
+   ],
+   "channels": [
+    "Text",
+    "Voice",
+    "Phone",
+    "Web embed",
+    "Slack",
+    "API"
+   ],
+   "pricing": {
+    "summary": "Free and creator tiers; Scaler $5,000/yr (12M training words, pro voice calls, integrations); Scaler + API $10,000/yr (API, SSO, onboarding, 20M words); enterprise custom.",
+    "entry": "Free; $5K/yr for business features",
+    "model": "Annual subscription"
+   },
+   "funding": {
+    "total": "~$18.7M (est., Caplight)",
+    "total_usd_m": 18.7,
+    "latest": "$16M Series A, Jun 2025, led by Sequoia Capital",
+    "valuation": "Not disclosed",
+    "investors": [
+     "Sequoia Capital"
+    ]
+   },
+   "stage": "Series A",
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "customers": "Not disclosed; thousands of creator minds (est.)",
+   "notable_customers": [
+    "Arnold Schwarzenegger",
+    "Brian Tracy",
+    "Lenny Rachitsky",
+    "Codie Sanchez",
+    "Brian Halligan",
+    "Karamo Brown",
+    "Moses Moody"
+   ],
+   "compliance": "Not disclosed.",
+   "governance": "Owner controls what the mind knows; answers include citations; designed to say it doesn't know and notify the owner.",
+   "strengths": [
+    "Sequoia brand and celebrity minds that generate press",
+    "Citations and 'I don't know' behavior: closest to Locke's trust story",
+    "Simple self-serve onboarding for individuals",
+    "Phone and voice calls with the person's cloned voice"
+   ],
+   "weaknesses": [
+    "Built for creators and audiences, not for businesses answering customers",
+    "No business workflows: lead qualification, CRM handoff, compliance reviews",
+    "No face/video avatar as a core product",
+    "Small raise relative to the category"
+   ],
+   "how_locke_wins": [
+    "Locke builds a brain of the person and of the organization, with guardrails a compliance officer signs off",
+    "Handoff to the business's own team with the full conversation, plus gap reports",
+    "Video, voice and text from one brain",
+    "For founders and spokespeople who speak for a company, governance matters more than reach"
+   ],
+   "recent": "2026 launches include Karamo Brown's coaching mind (Jun) and Moses Moody's community mind (Mar).",
+   "watch": "A move to 'Delphi for Business' (team minds, CRM integrations, compliance) would collide directly with Locke's founder and leadership-access use cases.",
+   "estimates": "Total funding is a Caplight estimate.",
+   "sources": [
+    "https://www.delphi.co/blog/delphi-raises-16m-series-a-from-sequoia",
+    "https://www.delphi.co/premium/plans",
+    "https://www.fastcompany.com/91356476/delphi-ai-digital-mind",
+    "https://www.caplight.com/company/delphi-businessproductivity-software"
+   ],
+   "pos": [
+    55,
+    62
+   ],
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "heygen",
+   "name": "HeyGen (LiveAvatar)",
+   "short": "HeyGen",
+   "url": "https://www.heygen.com",
+   "ring": 1,
+   "category": "Real-time video AI humans",
+   "threat": "High",
+   "partner_potential": "Medium",
+   "tagline": "AI video and real-time interactive avatars",
+   "founded": "2020",
+   "hq": "Los Angeles, CA",
+   "summary": "The AI video giant: about $200M ARR and cash-flow break-even, with a real-time LiveAvatar product layered on a huge creator and marketing user base. HeyGen's distribution and low price points set buyer expectations for what an avatar should cost. It sells faces and video, not governed answers.",
+   "what_they_sell": "AI video generation (avatars, translation) plus LiveAvatar, a real-time interactive avatar for websites and apps that can sit on any LLM.",
+   "buyer": "Marketers, creators, L&D teams and developers; enterprise communications.",
+   "industries": [
+    "Marketing",
+    "Training",
+    "Sales enablement",
+    "Customer engagement"
+   ],
+   "channels": [
+    "Video",
+    "Real-time avatar",
+    "API"
+   ],
+   "pricing": {
+    "summary": "Free; Creator $29/mo ($24 annual); Team $39/user/mo ($30 annual); Enterprise custom. LiveAvatar priced by usage with recent price cuts (per-minute rate not published).",
+    "entry": "$24/mo",
+    "model": "Seat subscription plus usage credits"
+   },
+   "funding": {
+    "total": "~$74M",
+    "total_usd_m": 74,
+    "latest": "$60M Series A (2024), led by Benchmark, at $500M",
+    "valuation": "$500M (2024)",
+    "investors": [
+     "Benchmark",
+     "Thrive Capital",
+     "Conviction"
+    ]
+   },
+   "stage": "Series A (cash-flow break-even)",
+   "employees": "Not disclosed",
+   "revenue": "$200M ARR, Jun 2026 (company, via Upstarts)",
+   "customers": "Not disclosed; tens of thousands of business customers (est.)",
+   "notable_customers": [],
+   "compliance": "SOC 2 and GDPR materials published.",
+   "governance": "Enterprise security controls; no public guardrail, source-tracing or disclosure framework for LiveAvatar.",
+   "strengths": [
+    "Massive distribution and brand awareness",
+    "$200M ARR without heavy burn",
+    "Best-in-class avatar video quality and translation",
+    "Cheap entry price"
+   ],
+   "weaknesses": [
+    "Video-first company; real-time agents are a side product",
+    "No reasoning or governance layer: the customer brings the brain",
+    "Public sentiment around avatars and deepfakes attaches to HeyGen first"
+   ],
+   "how_locke_wins": [
+    "Position HeyGen as the face, Locke as the brain",
+    "Lead with accountability: what the avatar says, not how it looks",
+    "Possible partner: Locke's brain behind a HeyGen LiveAvatar for clients who already use HeyGen video"
+   ],
+   "recent": "Passed $200M ARR in June 2026 while staying cash-flow break-even (Upstarts). LiveAvatar launched with unlimited concurrency and lower per-minute pricing.",
+   "watch": "If HeyGen packages LiveAvatar with knowledge bases and templates for SMB websites, it becomes a cheap default for 'talking avatar on my site'.",
+   "estimates": "Sacra estimates $205M ARR (Jun 2026); customer count not disclosed.",
+   "sources": [
+    "https://www.upstartsmedia.com/p/exclusive-heygen-200m-arr-without-burn",
+    "https://sacra.com/c/heygen/",
+    "https://www.heygen.com/pricing",
+    "https://help.heygen.com/en/articles/12758516-introducing-liveavatar"
+   ],
+   "pos": [
+    25,
+    20
+   ],
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "uare",
+   "name": "Uare.ai",
+   "short": "Uare.ai",
+   "url": "https://uare.ai",
+   "ring": 1,
+   "category": "Digital minds of real people",
+   "threat": "High",
+   "partner_potential": "Low",
+   "tagline": "An AI that knows you and how your business runs.",
+   "founded": "2024",
+   "hq": "Palo Alto, CA",
+   "summary": "A low-cost 'Human Learning Model' built from an expert's knowledge, aimed squarely at service businesses (coaches, tax and financial advisors, consultants). It is the cheapest way for a small professional-services firm to get 'an AI version of me', which makes it a price anchor against Locke's upcoming self-serve tiers.",
+   "what_they_sell": "A private AI model of a person or service business that answers clients, available on web and messaging.",
+   "buyer": "Service businesses, experts, coaches, authors, educators; enterprise plan for teams.",
+   "industries": [
+    "Professional services",
+    "Coaching",
+    "Tax and financial services",
+    "Consulting",
+    "Education"
+   ],
+   "channels": [
+    "Text",
+    "Voice",
+    "Web"
+   ],
+   "pricing": {
+    "summary": "Free (500 credits/mo); Basic $9.99/mo; Premium $24.99/mo; Professional $199.99/mo ($159.99 annual); Enterprise custom.",
+    "entry": "Free; $9.99/mo",
+    "model": "Credit-based subscription"
+   },
+   "funding": {
+    "total": "$10.3M (est., Tracxn)",
+    "total_usd_m": 10.3,
+    "latest": "$10.3M seed, Nov 2025",
+    "valuation": "Not disclosed",
+    "investors": []
+   },
+   "stage": "Seed",
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "customers": "Not disclosed",
+   "notable_customers": [],
+   "compliance": "Not disclosed.",
+   "governance": "Models private to each user; enterprise role-based access; identity verification before publishing.",
+   "strengths": [
+    "Very low price for an 'AI version of me'",
+    "Explicit service-business positioning, same SMB buyers Locke targets",
+    "Identity verification before publishing"
+   ],
+   "weaknesses": [
+    "Early stage; little evidence of business outcomes",
+    "No video avatar, no handoff workflow or compliance review",
+    "Self-serve only: no done-with-you build"
+   ],
+   "how_locke_wins": [
+    "Locke's brain is approved source by source and traced; Uare is 'trained on you' with no audit trail",
+    "Video, voice and text in one persona; handoff with full transcript",
+    "Sell the outcome (leads answered after hours, gaps closed), not the model"
+   ],
+   "recent": "Seed round of $10.3M (Nov 2025); repositioned around service-business growth.",
+   "watch": "Watch its pricing as Locke launches self-serve: a $25 to $200/mo anchor will shape what SMB buyers expect.",
+   "estimates": "Funding per Tracxn.",
+   "sources": [
+    "https://app.uare.ai/site/pricing",
+    "https://uare.ai/",
+    "https://tracxn.com/d/companies/uareai/__xrEAIEh234afR3blmNWb-WAm9CoK3B6MGUmlJFG0oMg"
+   ],
+   "pos": [
+    50,
+    45
+   ],
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "uneeq",
+   "name": "UneeQ",
+   "short": "UneeQ",
+   "url": "https://www.digitalhumans.com",
+   "ring": 1,
+   "category": "Enterprise digital humans",
+   "threat": "Medium",
+   "partner_potential": "Low",
+   "tagline": "Conversational digital humans",
+   "founded": "2018",
+   "hq": "Auckland, NZ / Austin, TX",
+   "summary": "The surviving enterprise 'digital human' vendor after Soul Machines' collapse. Builds bespoke branded digital humans for banks, telcos and universities, now with a sales-coaching 'AI Buddy'. Its done-for-you enterprise model is the closest to Locke's Enterprise offer, at higher cost and with a focus on brand experience rather than governed answers.",
+   "what_they_sell": "Custom digital humans for customer service, sales coaching and employee training, delivered as a managed service.",
+   "buyer": "Enterprise CX, sales enablement and L&D leaders.",
+   "industries": [
+    "Banking",
+    "Telecom",
+    "Higher education",
+    "Retail",
+    "Sales training"
+   ],
+   "channels": [
+    "Video",
+    "Voice",
+    "Web",
+    "Kiosk"
+   ],
+   "pricing": {
+    "summary": "Custom quotes; enterprise contracts (six-figure builds historically).",
+    "entry": "Custom",
+    "model": "Enterprise license plus build fee"
+   },
+   "funding": {
+    "total": "Not disclosed (est. ~$30M)",
+    "total_usd_m": 30,
+    "latest": "Not disclosed",
+    "valuation": "Not disclosed",
+    "investors": []
+   },
+   "stage": "Private, growth",
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed; 'record global growth' (Dec 2025)",
+   "customers": "Not disclosed",
+   "notable_customers": [
+    "ANZ",
+    "Westpac",
+    "Deutsche Telekom",
+    "USC"
+   ],
+   "compliance": "Not disclosed publicly.",
+   "governance": "Enterprise-managed content; no public source-tracing or disclosure standard.",
+   "strengths": [
+    "Enterprise references in banking and telecom",
+    "Managed, done-for-you delivery",
+    "Polished, brandable digital humans"
+   ],
+   "weaknesses": [
+    "Expensive and slow to build",
+    "Brand experience focus; governance not the headline",
+    "Thin public funding and pricing data"
+   ],
+   "how_locke_wins": [
+    "Same done-with-you model at a fraction of the cost and time",
+    "Every answer traced and approved: a compliance story UneeQ doesn't tell",
+    "Self-serve path for the mid-market UneeQ can't serve"
+   ],
+   "recent": "Record growth announced Dec 2025 and North American expansion; 'AI Buddy' sales coach unveiled at Gartner CSO 2026; ROI study published Apr 2026.",
+   "watch": "UneeQ is the vendor a bank or telco will already know. Expect it in Locke's enterprise and banking deals.",
+   "estimates": "Total funding is a Blue Lion estimate; UneeQ does not publish it.",
+   "sources": [
+    "https://www.businesswire.com/news/home/20251209778591/en/UneeQ-Announces-Record-Global-Growth-as-Digital-Humans-Redefine-the-Future-of-AI",
+    "https://www.businesswire.com/news/home/20260428576360/en/Startups-Rewrite-the-Rules-as-UneeQ-Reveals-Staggering-AI-ROI-and-an-Operating-Model-that-Leaves-Slow-Moving-Enterprises-Behind",
+    "https://trainingindustry.com/press-release/sales/uneeq-unveils-ai-buddy-at-the-gartner-cso-sales-leader-conference-2026/"
+   ],
+   "pos": [
+    80,
+    48
+   ],
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "did",
+   "name": "D-ID (Agents)",
+   "short": "D-ID",
+   "url": "https://www.d-id.com",
+   "ring": 1,
+   "category": "Real-time video AI humans",
+   "threat": "Medium",
+   "partner_potential": "Medium",
+   "tagline": "Face-to-face AI conversations with digital people",
+   "founded": "2017",
+   "hq": "Tel Aviv, Israel",
+   "summary": "An early avatar-video company now selling real-time 'Agents' with built-in retrieval (RAG) and 'Agentic Videos' that turn content into interactive experiences. Low prices and strong certifications (ISO 42001 for AI management) make it a credible budget alternative, but it remains a toolkit the buyer has to assemble.",
+   "what_they_sell": "Real-time conversational avatars with knowledge bases, avatar video creation, video translation and an API.",
+   "buyer": "Marketing, training and support teams; developers.",
+   "industries": [
+    "Training",
+    "Marketing",
+    "Customer support",
+    "Education",
+    "Sales"
+   ],
+   "channels": [
+    "Video",
+    "Real-time avatar",
+    "API"
+   ],
+   "pricing": {
+    "summary": "Trial free; Lite $4.70/mo; Pro $16/mo; Advanced $108/mo (100 min); Enterprise custom with unlimited video minutes.",
+    "entry": "$4.70/mo",
+    "model": "Subscription with minute allowances"
+   },
+   "funding": {
+    "total": "$48M",
+    "total_usd_m": 48,
+    "latest": "$25M Series B (2022), led by Macquarie Capital",
+    "valuation": "Not disclosed",
+    "investors": [
+     "Macquarie Capital",
+     "Pitango",
+     "Y Combinator"
+    ]
+   },
+   "stage": "Series B",
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "customers": "280,000+ developers have generated an API key",
+   "notable_customers": [
+    "Microsoft (Azure case study)"
+   ],
+   "compliance": "ISO/IEC 27001, 27017, 27018, 42001 (AI management) and SOC 2.",
+   "governance": "Knowledge grounding via RAG, conversation recording; ISO 42001 AI management certification is a notable trust credential.",
+   "strengths": [
+    "Cheap entry and strong certifications (ISO 42001)",
+    "Mature avatar and translation tech",
+    "Large developer base"
+   ],
+   "weaknesses": [
+    "Toolkit, not a governed representative",
+    "Last priced round was 2022; growth signals are modest"
+   ],
+   "how_locke_wins": [
+    "Locke delivers a finished, approved brain; D-ID delivers parts",
+    "Point to Locke's handoff, gap reports and disclosure as the operating system D-ID lacks",
+    "Note: buyers may ask whether Locke has ISO 42001. Put it on the compliance roadmap."
+   ],
+   "recent": "V4 Expressive Avatars (Feb 2026) and Agentic Videos (2026).",
+   "watch": "ISO 42001 is becoming a buyer checkbox; D-ID has it today.",
+   "estimates": "",
+   "sources": [
+    "https://www.d-id.com/pricing/",
+    "https://www.d-id.com/agents/",
+    "https://prnewswire.com/il/news-releases/d-id-closes-25-million-funding-round-bringing-total-funding-for-the-creative-reality-company-to-48-million-301507986.html",
+    "https://www.prnewswire.com/news-releases/d-id-launches-agentic-videos-turning-passive-content-into-interactive-ai-experiences-302747571.html"
+   ],
+   "pos": [
+    25,
+    38
+   ],
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "anam",
+   "name": "Anam",
+   "short": "Anam",
+   "url": "https://anam.ai",
+   "ring": 1,
+   "category": "Real-time video AI humans",
+   "threat": "Medium",
+   "partner_potential": "High",
+   "tagline": "Real-time AI avatars for interactive conversations",
+   "founded": "2024",
+   "hq": "London, UK",
+   "summary": "A fast-rising real-time avatar API, often cited as the closest like-for-like alternative to Tavus, with lower prices and SOC 2 Type II and HIPAA in place. Designed to put a face on someone else's agent, which makes Anam as much a potential supplier to Locke as a competitor.",
+   "what_they_sell": "Low-latency interactive avatar API and personas; bring-your-own LLM or use Anam's.",
+   "buyer": "Developers, startups and enterprise product teams.",
+   "industries": [
+    "Training (L'Oréal)",
+    "Healthcare",
+    "Education",
+    "Customer service"
+   ],
+   "channels": [
+    "Video",
+    "Real-time avatar",
+    "API"
+   ],
+   "pricing": {
+    "summary": "Free (30 min); Starter $9/mo; Explorer $36/mo; Growth $224/mo (2,000 min); Professional $749/mo (8,000 min); Enterprise from $0.04/min.",
+    "entry": "$9/mo",
+    "model": "Subscription plus per-minute overage"
+   },
+   "funding": {
+    "total": "~$11.3M (est., Caplight)",
+    "total_usd_m": 11.3,
+    "latest": "~$9M seed, Jul 2025 (Redpoint, SV Angel)",
+    "valuation": "Not disclosed",
+    "investors": [
+     "Redpoint Ventures",
+     "SV Angel"
+    ]
+   },
+   "stage": "Seed",
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "customers": "8,000+ builders",
+   "notable_customers": [
+    "L'Oréal (staff training)",
+    "edYOU",
+    "iMeld"
+   ],
+   "compliance": "SOC 2 Type II; HIPAA-aligned; data residency and zero data retention.",
+   "governance": "Zero data retention, regional hosting; content governance is the customer's job.",
+   "strengths": [
+    "Low price per minute; 70+ languages",
+    "Compliance in place early",
+    "Flexible face layer for any agent"
+   ],
+   "weaknesses": [
+    "Seed-stage; small team",
+    "No reasoning, approval or handoff layer"
+   ],
+   "how_locke_wins": [
+    "Treat as a supplier: an Anam face on Locke's brain",
+    "Competitively: same face quality is a commodity; the brain is the product"
+   ],
+   "recent": "Oct 2026 avatar benchmark: 1.24s median reply latency.",
+   "watch": "Pricing pressure on per-minute video.",
+   "estimates": "Funding per Caplight.",
+   "sources": [
+    "https://anam.ai/",
+    "https://www.anam.ai/pricing",
+    "https://www.caplight.com/company/anam",
+    "https://settervc.com/company/anam-ai"
+   ],
+   "pos": [
+    15,
+    35
+   ],
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "synthesia",
+   "name": "Synthesia",
+   "short": "Synthesia",
+   "url": "https://www.synthesia.io",
+   "ring": 1,
+   "category": "Real-time video AI humans",
+   "threat": "Medium",
+   "partner_potential": "Low",
+   "tagline": "AI video platform for the enterprise",
+   "founded": "2017",
+   "hq": "London, UK",
+   "summary": "Europe's AI-video champion, valued at $4B after a $200M Series E in January 2026. Its core is enterprise training video; interactive and agentic video is the frontier. Synthesia sets the enterprise bar for avatar trust and consent controls, and owns the L&D buyer.",
+   "what_they_sell": "AI video creation with avatars for training and communications; interactive video and a video agent (now inside Claude).",
+   "buyer": "Enterprise L&D, HR, marketing and communications teams.",
+   "industries": [
+    "Corporate training",
+    "HR",
+    "Enterprise communications"
+   ],
+   "channels": [
+    "Video",
+    "Interactive video"
+   ],
+   "pricing": {
+    "summary": "Basic $29/mo ($18 annual); Creator $89/mo ($64 annual); Enterprise custom. Interactive agents custom.",
+    "entry": "$18/mo",
+    "model": "Seat subscription"
+   },
+   "funding": {
+    "total": "~$530M (est.)",
+    "total_usd_m": 530,
+    "latest": "$200M Series E, Jan 2026, at $4B",
+    "valuation": "$4B (Jan 2026)",
+    "investors": [
+     "Nvidia (NVentures)",
+     "Accel",
+     "Kleiner Perkins",
+     "GV",
+     "FirstMark"
+    ]
+   },
+   "stage": "Series E",
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed (est. >$100M ARR)",
+   "customers": "Not disclosed; claims a majority of the Fortune 100 (est.)",
+   "notable_customers": [],
+   "compliance": "SOC 2, ISO 27001, GDPR; strict avatar consent policies.",
+   "governance": "Consent and likeness controls; content moderation; enterprise workspace controls.",
+   "strengths": [
+    "Enterprise trust and consent policies",
+    "Deep pockets",
+    "Owns L&D budgets"
+   ],
+   "weaknesses": [
+    "Not built for live customer conversations",
+    "Training-video DNA"
+   ],
+   "how_locke_wins": [
+    "Different job: Synthesia makes videos, Locke answers people",
+    "For internal HR and policy questions, Locke answers live and traces every answer"
+   ],
+   "recent": "Series E at $4B (Jan 2026); Synthesia connector in Claude (Nov 2026).",
+   "watch": "Interactive video agents for HR and training could overlap with Locke's internal-use pitch.",
+   "estimates": "Total funding and revenue are estimates from public reporting.",
+   "sources": [
+    "https://www.synthesia.io/post/series-e-200-million-4-billion-valuation-future-work",
+    "https://techcrunch.com/2026/01/26/synthesia-hits-4b-valuation-lets-employees-cash-in",
+    "https://www.synthesia.io/pricing",
+    "https://www.synthesia.io/post/synthesia-connector-claude"
+   ],
+   "pos": [
+    40,
+    55
+   ],
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "steno",
+   "name": "Steno.ai",
+   "short": "Steno",
+   "url": "https://www.steno.ai",
+   "ring": 1,
+   "category": "Digital minds of real people",
+   "threat": "Medium",
+   "partner_potential": "Low",
+   "tagline": "Influence everywhere. All at once.",
+   "founded": "2023",
+   "hq": "San Francisco, CA",
+   "summary": "An AI clone platform for thought leaders and personal brands (Tony Robbins) priced like a business tool ($500 to $2,000 a month). Competes for the 'For a person' and thought-leadership use case Locke now features on its homepage with Ethan Penner.",
+   "what_they_sell": "AI versions of influencers and experts across chat, voice, SMS and communities, with structured conversation paths.",
+   "buyer": "Thought leaders, coaches, authors, personal brands and their teams.",
+   "industries": [
+    "Coaching",
+    "Creator businesses",
+    "Education",
+    "Consulting"
+   ],
+   "channels": [
+    "Text",
+    "Voice",
+    "SMS",
+    "Communities",
+    "API"
+   ],
+   "pricing": {
+    "summary": "Starter $500/mo; Growth $1,000/mo; Scale $2,000/mo; Enterprise custom (about 10% off yearly).",
+    "entry": "$500/mo",
+    "model": "Monthly subscription"
+   },
+   "funding": {
+    "total": "Not disclosed",
+    "total_usd_m": 0,
+    "latest": "Not disclosed",
+    "valuation": "Not disclosed",
+    "investors": []
+   },
+   "stage": "Early stage",
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "customers": "Not disclosed",
+   "notable_customers": [
+    "Tony Robbins"
+   ],
+   "compliance": "Published security docs; optional EU hosting.",
+   "governance": "Knowledge-base controls, audit logging, no unauthorized training.",
+   "strengths": [
+    "Marquee personal-brand client",
+    "Pricing similar to Locke's planned tiers"
+   ],
+   "weaknesses": [
+    "Monetization tool for influencers; no business-grade handoff or compliance story"
+   ],
+   "how_locke_wins": [
+    "Founder and executive brains that speak for a company need approval, tracing and disclosure"
+   ],
+   "recent": "",
+   "watch": "Price points ($500 to $2,000/mo) bracket Locke's likely self-serve tiers.",
+   "estimates": "",
+   "sources": [
+    "https://www.steno.ai/",
+    "https://www.steno.ai/pricing"
+   ],
+   "pos": [
+    60,
+    40
+   ],
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "soulmachines",
+   "name": "Soul Machines (AppDirect)",
+   "short": "Soul Machines",
+   "url": "https://www.soulmachines.com",
+   "ring": 1,
+   "category": "Enterprise digital humans",
+   "threat": "Low",
+   "partner_potential": "Medium",
+   "tagline": "Experiential AI / digital workers",
+   "founded": "2016",
+   "hq": "Auckland, NZ (now part of AppDirect, San Francisco)",
+   "summary": "Once the most-funded digital-human company, Soul Machines entered receivership in February 2026 and was bought by AppDirect in September 2026. A cautionary tale buyers may raise ('will Locke be around?'), and AppDirect's B2B software marketplace could be a distribution channel.",
+   "what_they_sell": "Digital workers with autonomous animation; now being folded into AppDirect's Devs.ai.",
+   "buyer": "Enterprises (historically); now AppDirect's advisor and reseller network.",
+   "industries": [
+    "Financial services",
+    "Healthcare",
+    "Retail"
+   ],
+   "channels": [
+    "Video",
+    "Voice"
+   ],
+   "pricing": {
+    "summary": "Studio Free; Basic $140/yr; Plus $1,069/yr; Pro $29,160/yr; Enterprise custom.",
+    "entry": "$140/yr",
+    "model": "Annual subscription"
+   },
+   "funding": {
+    "total": "~$135M (est.) before receivership",
+    "total_usd_m": 135,
+    "latest": "Acquired by AppDirect, Sep 28 2026 (terms not disclosed)",
+    "valuation": "n/a",
+    "investors": [
+     "SoftBank Vision Fund 2 (historical)"
+    ]
+   },
+   "stage": "Acquired (after receivership)",
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "customers": "Not disclosed",
+   "notable_customers": [],
+   "compliance": "Not disclosed.",
+   "governance": "Trust and safety policies.",
+   "strengths": [
+    "Patents (14 families) and animation tech",
+    "AppDirect's distribution"
+   ],
+   "weaknesses": [
+    "Collapsed into receivership; customers uncertain"
+   ],
+   "how_locke_wins": [
+    "Use as proof that realism alone doesn't make a business; governance and outcomes do"
+   ],
+   "recent": "Receivers appointed Feb 5 2026; AppDirect acquisition announced Sep 28 2026.",
+   "watch": "Whether AppDirect relaunches it to resellers.",
+   "estimates": "Pre-receivership funding is an estimate from historic reporting.",
+   "sources": [
+    "https://gazette.govt.nz/notice/id/2026-ar623",
+    "https://www.appdirect.com/about/press/releases/appdirect-acquires-soul-machines-to-expand-enterprise-ai-experiences-for-advisors-and-businesses",
+    "https://www.soulmachines.com/pricing",
+    "https://www.nbr.co.nz/business/soul-machines-sold-out-of-receivership-to-us-commerce-platform/"
+   ],
+   "pos": [
+    70,
+    30
+   ],
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "coachvox",
+   "name": "Coachvox AI",
+   "short": "Coachvox",
+   "url": "https://coachvox.ai",
+   "ring": 1,
+   "category": "Digital minds of real people",
+   "threat": "Low",
+   "partner_potential": "Low",
+   "tagline": "Build trust at scale",
+   "founded": "2023",
+   "hq": "UK",
+   "summary": "AI versions of coaches and consultants, with a white-label reseller model ($25K to $50K build fee). Niche, but its reseller pricing shows what agencies will pay to resell an 'AI of an expert'.",
+   "what_they_sell": "Client-facing AI coach trained on an expert's methods; white-label platform for resellers.",
+   "buyer": "Coaches, consultants, coaching platforms and resellers.",
+   "industries": [
+    "Coaching",
+    "Consulting"
+   ],
+   "channels": [
+    "Text",
+    "Voice"
+   ],
+   "pricing": {
+    "summary": "Reseller: $25K to $50K one-time build; $500/mo platform minimum (first 50 customers); $10 per customer/mo after.",
+    "entry": "$500/mo (reseller)",
+    "model": "Build fee plus platform fee"
+   },
+   "funding": {
+    "total": "Not disclosed",
+    "total_usd_m": 0,
+    "latest": "Not disclosed",
+    "valuation": "Not disclosed",
+    "investors": []
+   },
+   "stage": "Early commercial",
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "customers": "Thousands of coaches and experts (company claim)",
+   "notable_customers": [],
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Reseller model; ICF partnership"
+   ],
+   "weaknesses": [
+    "Niche"
+   ],
+   "how_locke_wins": [
+    "Reseller pricing is a benchmark for Locke's own partner program"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "",
+   "sources": [
+    "https://coachvox.ai/",
+    "https://coachvox.ai/reseller/"
+   ],
+   "pos": [
+    65,
+    35
+   ],
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "personalai",
+   "name": "Personal.ai",
+   "short": "Personal.ai",
+   "url": "https://www.personal.ai",
+   "ring": 1,
+   "category": "Digital minds of real people",
+   "threat": "Low",
+   "partner_potential": "Medium",
+   "tagline": "Personal intelligence as a network service",
+   "founded": "2020",
+   "hq": "La Jolla, CA",
+   "summary": "Started as 'an AI of you' for professionals; in Oct 2026 pivoted to MODEL-4, a platform for telecom operators to offer personal AI on their own networks. Less of a direct rival now, but a sign that carriers want governed AI agents on-network, which echoes Locke's private-model idea.",
+   "what_they_sell": "Persistent personal and expert AI agents; MODEL-4 operating system for telecom operators.",
+   "buyer": "Telecom operators and regulated enterprises.",
+   "industries": [
+    "Telecom",
+    "Legal",
+    "Financial services"
+   ],
+   "channels": [
+    "Voice",
+    "Text"
+   ],
+   "pricing": {
+    "summary": "Custom operator agreements (deployment, licensing, support).",
+    "entry": "Custom",
+    "model": "Operator license"
+   },
+   "funding": {
+    "total": "Not disclosed (est. ~$20M)",
+    "total_usd_m": 20,
+    "latest": "Not disclosed",
+    "valuation": "Not disclosed",
+    "investors": []
+   },
+   "stage": "Private",
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "customers": "Not disclosed",
+   "notable_customers": [
+    "Diab Chambers LLP (case study)"
+   ],
+   "compliance": "Encryption, annual pen tests.",
+   "governance": "User data ownership, memory and identity controls.",
+   "strengths": [
+    "Telecom partnerships (NVIDIA, Microsoft Azure Local, Cisco)"
+   ],
+   "weaknesses": [
+    "Pivot away from SMB"
+   ],
+   "how_locke_wins": [
+    "Telecom is one of Locke's 16 industries; Personal.ai validates on-network, private-model demand"
+   ],
+   "recent": "MODEL-4 launched Oct 20 2026.",
+   "watch": "",
+   "estimates": "Funding is a Blue Lion estimate.",
+   "sources": [
+    "https://www.personal.ai/",
+    "https://www.personal.ai/news"
+   ],
+   "pos": [
+    45,
+    60
+   ],
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "sensay",
+   "name": "Sensay",
+   "short": "Sensay",
+   "url": "https://sensay.io",
+   "ring": 1,
+   "category": "Digital minds of real people",
+   "threat": "Low",
+   "partner_potential": "Low",
+   "tagline": "AI offboarding and knowledge transfer",
+   "founded": "2023",
+   "hq": "Singapore / UK",
+   "summary": "Captures departing employees' know-how in AI 'replicas' at $500 per knowledge base per year. Overlaps with Locke's internal 'expert's knowledge on call' and HR use cases, not with customer-facing work.",
+   "what_they_sell": "AI-led interviews that turn expert knowledge into a conversational knowledge base (Slack, Teams, web).",
+   "buyer": "HR and knowledge-management leaders.",
+   "industries": [
+    "Enterprise knowledge",
+    "HR"
+   ],
+   "channels": [
+    "Text",
+    "Slack",
+    "Teams"
+   ],
+   "pricing": {
+    "summary": "$500 per knowledge base per year; custom plans.",
+    "entry": "$500/yr",
+    "model": "Annual per knowledge base"
+   },
+   "funding": {
+    "total": "$3.4M (token sale, 2024)",
+    "total_usd_m": 3.4,
+    "latest": "$3.4M self-led pre-seed token sale (Apr 2024)",
+    "valuation": "Not disclosed",
+    "investors": []
+   },
+   "stage": "Pre-seed",
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "customers": "200+ companies (company claim)",
+   "notable_customers": [],
+   "compliance": "SOC 2 planned.",
+   "governance": "Admin and role-based access.",
+   "strengths": [
+    "Cheap, focused offboarding use case"
+   ],
+   "weaknesses": [
+    "Crypto-funded; small"
+   ],
+   "how_locke_wins": [
+    "Locke's interview-your-best-people step does the same capture, then answers customers too"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "",
+   "sources": [
+    "https://sensay.io/",
+    "https://sensay.io/pricing"
+   ],
+   "pos": [
+    55,
+    50
+   ],
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "firsthand",
+   "name": "Firsthand (Brand Agents)",
+   "short": "Firsthand",
+   "url": "https://www.firsthand.ai",
+   "ring": 1,
+   "category": "Brand AI representatives",
+   "threat": "Medium",
+   "tagline": "AI-powered Brand Agents built for marketers and publishers",
+   "founded": "2023",
+   "hq": "New York, NY",
+   "summary": "Sells brands an owned 'Brand Agent' that talks to consumers in the brand's voice, from the brand's own content, inside ads, sites and publisher pages. It is the clearest example of Locke's 'brain travels into ads and endpoints' future, already funded and selling to CMOs.",
+   "what_they_sell": "Brand Agents: AI representatives that converse with consumers in real time, deployed on owned sites and in media.",
+   "buyer": "CMOs, brand marketers and publishers.",
+   "industries": [
+    "Consumer brands",
+    "Retail and e-commerce",
+    "Media and publishing"
+   ],
+   "channels": [
+    "Chat",
+    "Ads",
+    "Web"
+   ],
+   "pricing": {
+    "summary": "Not published; enterprise sales.",
+    "entry": "Custom",
+    "model": "Enterprise contract"
+   },
+   "funding": {
+    "total": "$26M (company claim)",
+    "total_usd_m": 26,
+    "latest": "$26M Series A led by Radical Ventures",
+    "valuation": "Not disclosed",
+    "investors": [
+     "Radical Ventures"
+    ]
+   },
+   "stage": "Series A",
+   "customers": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Brand controls its content, data and voice; detailed audit, approval and disclosure controls not published.",
+   "strengths": [
+    "Owns the 'AI brand representative' story with marketers",
+    "Ad and publisher distribution"
+   ],
+   "weaknesses": [
+    "Text-first, no face or phone",
+    "Marketing tool, not customer service or compliance"
+   ],
+   "how_locke_wins": [
+    "Locke's persona answers across phone, chat and social with traced answers and handoff",
+    "Retail brand spokesperson brains (a founder or celebrity face) go further than a text agent"
+   ],
+   "recent": "Series A from Radical Ventures; ~53 people.",
+   "watch": "If Firsthand adds video or voice, it competes for Locke's retail and celebrity-spokesperson deals.",
+   "estimates": "Funding and headcount are company-profile claims.",
+   "sources": [
+    "https://yespress.io/firsthand"
+   ],
+   "pos": [
+    60,
+    55
+   ],
+   "partner_potential": "Low",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "elevenlabs",
+   "name": "ElevenLabs (ElevenAgents)",
+   "short": "ElevenLabs",
+   "url": "https://elevenlabs.io",
+   "ring": 2,
+   "category": "Voice AI agent platforms",
+   "threat": "High",
+   "partner_potential": "High",
+   "tagline": "Voice agents that talk, type and take action",
+   "founded": "2022",
+   "hq": "London / New York",
+   "summary": "The voice AI leader, valued at $11B in February 2026 and $22B in a September 2026 tender, with about $600M ARR. Its ElevenAgents platform is now the funded priority, and its Iconic Marketplace licenses famous voices to brands. ElevenLabs makes the voice layer cheap and excellent; it is both Locke's most dangerous horizontal rival and a likely supplier.",
+   "what_they_sell": "ElevenAgents (voice and chat agents with integrations, testing and monitoring), text-to-speech, voice cloning, dubbing and a licensed-voice marketplace.",
+   "buyer": "Developers and enterprises; creators and brands.",
+   "industries": [
+    "Telecom",
+    "Fintech",
+    "Government",
+    "Retail",
+    "Media"
+   ],
+   "channels": [
+    "Voice",
+    "Phone",
+    "Chat",
+    "API"
+   ],
+   "pricing": {
+    "summary": "Free; Starter $6/mo; Creator $22/mo; Pro $99/mo; Scale $299/mo; Business $990/mo; Enterprise custom. Agents billed per minute within plans.",
+    "entry": "$6/mo",
+    "model": "Subscription credits plus per-minute agent usage"
+   },
+   "funding": {
+    "total": "$781M+",
+    "total_usd_m": 781,
+    "latest": "$500M Series D, Feb 2026, at $11B (Sequoia); $22B employee tender Sep 2026",
+    "valuation": "$22B (Sep 2026 tender)",
+    "investors": [
+     "Sequoia",
+     "Andreessen Horowitz",
+     "ICONIQ",
+     "Lightspeed",
+     "BOND"
+    ]
+   },
+   "stage": "Late-stage private",
+   "employees": "800+ (Sep 2026)",
+   "revenue": "~$600M ARR (CEO, Sep 2026)",
+   "customers": "Millions of creators and companies; ElevenAgents used by Deutsche Telekom, Square, Revolut, the Ukrainian government",
+   "notable_customers": [
+    "Deutsche Telekom",
+    "Square",
+    "Revolut",
+    "Duolingo"
+   ],
+   "compliance": "SOC 2, GDPR, HIPAA options (enterprise).",
+   "governance": "Agent testing and monitoring tools; guardrails configured by the builder.",
+   "strengths": [
+    "Best-in-class voices in 70+ languages",
+    "Enormous capital and brand",
+    "Iconic Marketplace for licensed celebrity voices"
+   ],
+   "weaknesses": [
+    "A platform: someone still has to build and govern the agent",
+    "No face or done-with-you build for SMBs"
+   ],
+   "how_locke_wins": [
+    "Use ElevenLabs voices inside Locke; sell the brain and its governance",
+    "For celebrity and spokesperson deals, Locke adds approved-source reasoning on top of a licensed voice"
+   ],
+   "recent": "Series D at $11B (Feb 2026); $22B tender (Sep 2026); reportedly targeting ~$33B in early 2027.",
+   "watch": "Packaged vertical agents or an agency partner program aimed at SMBs.",
+   "estimates": "ARR per CEO statement; $33B target is press reporting.",
+   "sources": [
+    "https://elevenlabs.io/blog/series-d",
+    "https://www.darkroomagency.com/observatory/how-elevenlabs-grew-to-a-22b-valuation",
+    "https://www.pymnts.com/news/investment-tracker/2026/elevenlabs-targets-33-billion-valuation-in-early-2027-funding-round/",
+    "https://elevenlabs.io/pricing"
+   ],
+   "pos": [
+    20,
+    40
+   ],
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "retell",
+   "name": "Retell AI",
+   "short": "Retell",
+   "url": "https://www.retellai.com",
+   "ring": 2,
+   "category": "Voice AI agent platforms",
+   "threat": "High",
+   "partner_potential": "Medium",
+   "tagline": "AI voice agents for your contact center",
+   "founded": "2023",
+   "hq": "San Francisco, CA",
+   "summary": "The capital-efficient breakout of voice AI: $100M run-rate and profitable on $4.6M raised. Thousands of agencies and SMBs build AI receptionists on Retell, so it is the engine behind many of the 'AI front desk' products Locke's SMB buyers will see.",
+   "what_they_sell": "A platform to build, test and deploy phone agents that answer and place calls, book appointments and transfer to people.",
+   "buyer": "Developers, AI agencies and contact-center teams.",
+   "industries": [
+    "Healthcare",
+    "Home services",
+    "Insurance",
+    "Financial services",
+    "Real estate"
+   ],
+   "channels": [
+    "Phone",
+    "Chat"
+   ],
+   "pricing": {
+    "summary": "Pay as you go $0.07 to $0.31 per minute depending on model and voice; Enterprise custom.",
+    "entry": "~$0.07/min",
+    "model": "Per minute"
+   },
+   "funding": {
+    "total": "$4.6M",
+    "total_usd_m": 4.6,
+    "latest": "$4.6M seed (2024), YC W24",
+    "valuation": "Not disclosed",
+    "investors": [
+     "Y Combinator",
+     "Alt Capital",
+     "Michael Seibel"
+    ]
+   },
+   "stage": "Seed (profitable)",
+   "revenue": "$100M annual run-rate (Nov 2026)",
+   "customers": "4,000+ businesses",
+   "compliance": "SOC 2, HIPAA, GDPR.",
+   "governance": "Testing, call analytics, transfer to humans; guardrails built by the customer.",
+   "strengths": [
+    "Cheapest credible per-minute pricing",
+    "Huge agency ecosystem reselling to SMBs",
+    "Profitable and growing fast"
+   ],
+   "weaknesses": [
+    "Voice only, no face",
+    "DIY: governance is up to whoever builds it"
+   ],
+   "how_locke_wins": [
+    "Agencies sell 'a bot that answers'; Locke sells 'your best person, approved and traced'",
+    "For regulated SMBs (insurance, legal), lead with approval and audit trail"
+   ],
+   "recent": "Reached $100M run-rate and profitability on $4.6M raised (Forbes, Nov 2026).",
+   "watch": "Agency-built receptionists on Retell will undercut Locke's entry tier on price.",
+   "sources": [
+    "https://www.forbes.com/sites/timkeary/2026/11/12/voice-ai-startup-hits-100-million--run-rate-with-46-million-funding/",
+    "https://www.retellai.com/pricing"
+   ],
+   "pos": [
+    15,
+    30
+   ],
+   "estimates": "",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "vapi",
+   "name": "Vapi",
+   "short": "Vapi",
+   "url": "https://vapi.ai",
+   "ring": 2,
+   "category": "Voice AI agent platforms",
+   "threat": "Medium",
+   "partner_potential": "Medium",
+   "tagline": "The platform for building voice agents",
+   "founded": "2023",
+   "hq": "San Francisco, CA",
+   "summary": "A developer platform for voice agents that won Amazon Ring over 40 rivals and raised a $50M Series B in May 2026. Infrastructure for builders, not a product an insurance agent or gym owner would buy directly.",
+   "what_they_sell": "API-native platform for building, testing and running phone and web voice agents.",
+   "buyer": "Developers and enterprise engineering teams.",
+   "industries": [
+    "Consumer tech",
+    "Insurance",
+    "Financial services"
+   ],
+   "channels": [
+    "Phone",
+    "Web",
+    "SIP"
+   ],
+   "pricing": {
+    "summary": "Usage-based with $5 free credit; Core $29/mo; Pro $999/mo minimum plus 10% of hosting; Premier custom. Model and telephony costs pass through.",
+    "entry": "$29/mo",
+    "model": "Platform fee plus per-minute usage"
+   },
+   "funding": {
+    "total": "$72M",
+    "total_usd_m": 72,
+    "latest": "$50M Series B, May 2026, led by Peak XV (M12, Kleiner Perkins, Bessemer)",
+    "valuation": "~$500M (est., TechCrunch source)",
+    "investors": [
+     "Peak XV",
+     "Bessemer",
+     "Kleiner Perkins",
+     "M12"
+    ]
+   },
+   "stage": "Series B",
+   "employees": "~100",
+   "customers": "1B+ calls handled; enterprise customers incl. Amazon Ring, New York Life, Intuit",
+   "notable_customers": [
+    "Amazon (Ring)",
+    "New York Life",
+    "Intuit"
+   ],
+   "compliance": "SOC 2, HIPAA, PCI.",
+   "governance": "Testing and evaluation tools for developers.",
+   "strengths": [
+    "Enterprise wins and fresh capital",
+    "Flexible, model-agnostic"
+   ],
+   "weaknesses": [
+    "Needs engineers"
+   ],
+   "how_locke_wins": [
+    "Different buyer; possible telephony layer under Locke"
+   ],
+   "recent": "$50M Series B (May 2026); 10x enterprise ARR growth.",
+   "watch": "",
+   "estimates": "Valuation per a person familiar, reported by TechCrunch.",
+   "sources": [
+    "https://www.globenewswire.com/news-release/2026/05/12/3292882/0/en/vapi-raises-50m-series-b-as-it-reaches-1-billion-calls-powering-the-next-generation-of-enterprise-voice-ai.html",
+    "https://techcrunch.com/2026/05/12/vapi-hits-500m-valuation-as-amazon-ring-chose-its-ai-platform-over-40-rivals/",
+    "https://vapi.ai/pricing"
+   ],
+   "pos": [
+    8,
+    25
+   ],
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "bland",
+   "name": "Bland",
+   "short": "Bland",
+   "url": "https://www.bland.ai",
+   "ring": 2,
+   "category": "Voice AI agent platforms",
+   "threat": "Medium",
+   "tagline": "Voice AI for complex, high-stakes conversations",
+   "founded": "2023",
+   "hq": "San Francisco, CA",
+   "summary": "Voice agents positioned for regulated, high-stakes calls, running on its own models, with 230+ regulated companies as customers (Kin Insurance, CNO Financial). Its 'regulated' message overlaps Locke's governance story in insurance and financial services.",
+   "what_they_sell": "Self-hosted voice AI models and agents for phone, SMS and web.",
+   "buyer": "Enterprise operations and contact-center teams in regulated industries.",
+   "industries": [
+    "Insurance",
+    "Financial services",
+    "Logistics",
+    "Healthcare"
+   ],
+   "channels": [
+    "Phone",
+    "SMS",
+    "Web"
+   ],
+   "pricing": {
+    "summary": "Start: $0 platform, $0.14/min talk; Build: $299/mo, $0.12/min; Enterprise custom.",
+    "entry": "$0.14/min",
+    "model": "Platform fee plus per minute"
+   },
+   "funding": {
+    "total": "$100M+",
+    "total_usd_m": 100,
+    "latest": "$50M Series C, Jun 2026",
+    "valuation": "Not disclosed",
+    "investors": [
+     "Emergence Capital",
+     "Scale Venture Partners"
+    ]
+   },
+   "stage": "Series C",
+   "customers": "230+ regulated companies",
+   "notable_customers": [
+    "Samsara",
+    "Kin Insurance",
+    "CNO Financial Group"
+   ],
+   "compliance": "SOC 2, HIPAA; self-hosted models.",
+   "governance": "Own models (no third-party LLM), guardrails and pathways designed by the customer.",
+   "strengths": [
+    "'Regulated and high-stakes' positioning",
+    "Own models: a data-control story"
+   ],
+   "weaknesses": [
+    "Enterprise build effort; no face"
+   ],
+   "how_locke_wins": [
+    "Locke's traceability and approval workflow is visible to the business owner, not buried in engineering",
+    "Done-with-you vs. build-it-yourself"
+   ],
+   "recent": "$50M Series C (Jun 2026).",
+   "watch": "Bland is claiming 'regulated' language Locke wants.",
+   "sources": [
+    "https://www.prnewswire.com/news-releases/bland-surpasses-100m-funding-with-new-series-c-to-advance-voice-ai-for-complex-high-stakes-conversations-302801583.html",
+    "https://www.bland.ai/pricing"
+   ],
+   "pos": [
+    20,
+    55
+   ],
+   "partner_potential": "Low",
+   "estimates": "",
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "polyai",
+   "name": "PolyAI",
+   "short": "PolyAI",
+   "url": "https://poly.ai",
+   "ring": 2,
+   "category": "Voice AI agent platforms",
+   "threat": "Medium",
+   "tagline": "Agentic dialog platform for enterprise conversations",
+   "founded": "2017",
+   "hq": "London, UK",
+   "summary": "An enterprise voice-agent veteran (hotels, banks, casinos, hospitals) that now also sells self-serve plans from $49 a month and per-location pricing for multi-location businesses, exactly the franchise and hospitality segments on Locke's list.",
+   "what_they_sell": "Managed and self-serve voice agents for customer service.",
+   "buyer": "Enterprise and multi-location CX leaders.",
+   "industries": [
+    "Hospitality",
+    "Banking",
+    "Healthcare",
+    "Retail",
+    "Multi-location"
+   ],
+   "channels": [
+    "Voice",
+    "Chat",
+    "SMS"
+   ],
+   "pricing": {
+    "summary": "Essentials $49/mo (250 min, then $0.30); Plus $199/mo (1,000 min, $0.25); Scale $299/mo per location (1,500 min, $0.20); Enterprise custom.",
+    "entry": "$49/mo",
+    "model": "Monthly plan plus overage; per location"
+   },
+   "funding": {
+    "total": "$200M+",
+    "total_usd_m": 200,
+    "latest": "$86M Series D, Dec 2025, at $750M (Georgian, Hedosophia, Khosla)",
+    "valuation": "$750M (Dec 2025)",
+    "investors": [
+     "Georgian",
+     "Hedosophia",
+     "Khosla Ventures",
+     "NVentures"
+    ]
+   },
+   "stage": "Series D",
+   "customers": "Not disclosed; hundreds of millions of calls a year",
+   "compliance": "SOC 2, PCI, GDPR.",
+   "governance": "Managed deployment with brand-safe dialog design.",
+   "strengths": [
+    "Enterprise references and managed service",
+    "Per-location pricing fits franchises"
+   ],
+   "weaknesses": [
+    "Voice only"
+   ],
+   "how_locke_wins": [
+    "One persona across phone, chat, social and video; traced answers"
+   ],
+   "recent": "Series D at $750M (Dec 2025); self-serve plans launched.",
+   "watch": "Per-location pricing is a template for Locke's franchise offer.",
+   "sources": [
+    "https://siliconangle.com/2025/12/15/call-center-chatbot-startup-polyai-raises-86m-750m-valuation/",
+    "https://poly.ai/pricing/"
+   ],
+   "pos": [
+    55,
+    45
+   ],
+   "partner_potential": "Low",
+   "estimates": "",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "synthflow",
+   "name": "Synthflow",
+   "short": "Synthflow",
+   "url": "https://synthflow.ai",
+   "ring": 2,
+   "category": "Voice AI agent platforms",
+   "threat": "Low",
+   "tagline": "Enterprise AI voice agents",
+   "founded": "2023",
+   "hq": "Berlin, Germany",
+   "summary": "Began as a no-code voice-agent builder for SMBs, now enterprise-only with annual contracts for contact centers, BPOs and multi-location brands.",
+   "what_they_sell": "Voice agents for contact centers and BPOs.",
+   "buyer": "Contact centers, BPOs, multi-location brands.",
+   "industries": [
+    "BPO",
+    "Multi-location",
+    "Home services"
+   ],
+   "channels": [
+    "Phone",
+    "SIP"
+   ],
+   "pricing": {
+    "summary": "Custom annual enterprise agreements; no self-serve.",
+    "entry": "Custom",
+    "model": "Annual contract"
+   },
+   "funding": {
+    "total": "$30M",
+    "total_usd_m": 30,
+    "latest": "$20M Series A, Jun 2025, led by Accel",
+    "valuation": "Not disclosed",
+    "investors": [
+     "Accel"
+    ]
+   },
+   "stage": "Series A",
+   "customers": "100+ enterprise customers",
+   "compliance": "SOC 2, HIPAA, GDPR.",
+   "governance": "Not detailed.",
+   "strengths": [
+    "BPO channel"
+   ],
+   "weaknesses": [
+    "Left the SMB market"
+   ],
+   "how_locke_wins": [
+    "SMB space Synthflow vacated is open"
+   ],
+   "recent": "",
+   "watch": "",
+   "sources": [
+    "https://synthflow.ai/news/synthflow-raises-20m-series-a",
+    "https://synthflow.ai/pricing"
+   ],
+   "pos": [
+    30,
+    30
+   ],
+   "partner_potential": "Low",
+   "estimates": "",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "parloa",
+   "name": "Parloa",
+   "short": "Parloa",
+   "url": "https://www.parloa.com",
+   "ring": 2,
+   "category": "Enterprise CX AI agents",
+   "threat": "Low",
+   "tagline": "AI agent management platform for enterprise customer experience",
+   "founded": "2018",
+   "hq": "Berlin, Germany",
+   "summary": "Enterprise contact-center AI agents, valued at $3B in January 2026. Strong in Europe and with large insurers; not in Locke's SMB lane today.",
+   "what_they_sell": "Platform to design, test and run voice and chat agents at enterprise scale.",
+   "buyer": "Enterprise contact-center leaders.",
+   "industries": [
+    "Insurance",
+    "Retail",
+    "Travel",
+    "Utilities"
+   ],
+   "channels": [
+    "Voice",
+    "Chat",
+    "Email",
+    "Messaging"
+   ],
+   "pricing": {
+    "summary": "Custom consumption pricing (per minute voice, per interaction chat).",
+    "entry": "Custom",
+    "model": "Consumption"
+   },
+   "funding": {
+    "total": "~$560M (est.)",
+    "total_usd_m": 560,
+    "latest": "$350M Series D, Jan 2026, at $3B (General Catalyst)",
+    "valuation": "$3B",
+    "investors": [
+     "General Catalyst",
+     "EQT",
+     "Altimeter"
+    ]
+   },
+   "stage": "Series D",
+   "customers": "Not disclosed",
+   "compliance": "SOC 2, ISO 27001, GDPR.",
+   "governance": "Simulation and testing of agents before launch.",
+   "strengths": [
+    "Enterprise insurance references"
+   ],
+   "weaknesses": [
+    "Enterprise only"
+   ],
+   "how_locke_wins": [
+    "Not a near-term head-to-head"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "Total funding is an estimate.",
+   "sources": [
+    "https://techcrunch.com/2026/01/15/parloa-triples-its-valuation-in-8-months-to-3b-with-350m-raise/"
+   ],
+   "pos": [
+    40,
+    50
+   ],
+   "partner_potential": "Low",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "getvocal",
+   "name": "GetVocal",
+   "short": "GetVocal",
+   "url": "https://www.getvocal.ai",
+   "ring": 2,
+   "category": "Enterprise CX AI agents",
+   "threat": "Medium",
+   "partner_potential": "Low",
+   "tagline": "Governed AI agents for enterprise CX",
+   "founded": "2023",
+   "hq": "Paris, France",
+   "summary": "The company most directly claiming Locke's words: 'governed AI agents' with auditability, traceable outcomes and human escalation, sold to enterprise contact centers and BPOs, plus a white-label partner program. Small today, but proof that 'governed' alone won't stay a unique claim.",
+   "what_they_sell": "Hybrid human-AI agents and a governed orchestration layer across voice, chat, email and WhatsApp.",
+   "buyer": "Enterprise CX, compliance and BPO leaders; white-label partners.",
+   "industries": [
+    "Contact centers",
+    "BPO",
+    "Financial services",
+    "Telecom"
+   ],
+   "channels": [
+    "Voice",
+    "Chat",
+    "Email",
+    "WhatsApp"
+   ],
+   "pricing": {
+    "summary": "Not published; partner program €4,500/yr with 40% off list; outcome-based or per-minute.",
+    "entry": "Custom",
+    "model": "Outcome-based or per minute"
+   },
+   "funding": {
+    "total": "$30M",
+    "total_usd_m": 30,
+    "latest": "$26M Series A, Nov 2025, led by Creandum",
+    "valuation": "Not disclosed",
+    "investors": [
+     "Creandum"
+    ]
+   },
+   "stage": "Series A",
+   "customers": "Not disclosed",
+   "compliance": "Compliance alignment; specifics not published.",
+   "governance": "Auditability, observability, traceable outcomes, controlled human-AI collaboration, escalation.",
+   "strengths": [
+    "Owns 'governed AI agents' language in Europe",
+    "Hybrid human-AI model"
+   ],
+   "weaknesses": [
+    "Enterprise focus; no face; no person-brain"
+   ],
+   "how_locke_wins": [
+    "Locke's claim must be sharper than 'governed': it reasons like your best person and shows its work, in their face and voice",
+    "Move the category name from 'governed AI' toward 'reasoning brain'"
+   ],
+   "recent": "Series A Nov 2025; partner program launched.",
+   "watch": "Messaging collision. Track its US entry.",
+   "sources": [
+    "https://www.getvocal.ai/",
+    "https://www.getvocal.ai/blog/getvocal-raises-26-million-series-a-funding",
+    "https://www.getvocal.ai/partners"
+   ],
+   "pos": [
+    50,
+    85
+   ],
+   "estimates": "",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "sierra",
+   "name": "Sierra",
+   "short": "Sierra",
+   "url": "https://sierra.ai",
+   "ring": 2,
+   "category": "Enterprise CX AI agents",
+   "threat": "Medium",
+   "tagline": "Better, more human customer experiences with AI",
+   "founded": "2023",
+   "hq": "San Francisco, CA",
+   "summary": "Bret Taylor's enterprise customer-experience agent company, valued at $30B (Nov 2026) with $400M+ ARR and nearly half the Fortune 50. Sierra defines what 'AI that speaks for your brand' means at the top of the market and prices on outcomes. It is not in Locke's SMB lane, but it shapes every enterprise buyer's expectations.",
+   "what_they_sell": "Branded AI agents that resolve customer issues across voice, chat, WhatsApp and email, on its Agent OS.",
+   "buyer": "Enterprise CX and digital leaders.",
+   "industries": [
+    "Financial services",
+    "Healthcare",
+    "Telecom",
+    "Retail",
+    "Insurance"
+   ],
+   "channels": [
+    "Voice",
+    "Chat",
+    "WhatsApp",
+    "Email"
+   ],
+   "pricing": {
+    "summary": "Outcome-based (charges per resolved outcome); prices custom.",
+    "entry": "Custom (enterprise)",
+    "model": "Outcome-based"
+   },
+   "funding": {
+    "total": "~$2.4B+ (est.)",
+    "total_usd_m": 2400,
+    "latest": "$1.75B Series F, Nov 2026, at $30B (Greenoaks, Lightspeed)",
+    "valuation": "$30B (Nov 2026)",
+    "investors": [
+     "Greenoaks",
+     "Lightspeed",
+     "Sequoia",
+     "Benchmark",
+     "GV"
+    ]
+   },
+   "stage": "Series F",
+   "revenue": "$400M+ ARR (Nov 2026)",
+   "customers": "Hundreds of companies; almost 50% of the Fortune 50",
+   "notable_customers": [
+    "ADT",
+    "Cigna",
+    "DIRECTV",
+    "SoFi",
+    "Sonos",
+    "Wayfair",
+    "WeightWatchers",
+    "Sutter Health"
+   ],
+   "compliance": "Enterprise-grade (SOC 2, HIPAA).",
+   "governance": "Agent OS with fine-grained controls, supervision and outcome measurement.",
+   "strengths": [
+    "Category-defining brand and capital",
+    "Outcome pricing proves ROI"
+   ],
+   "weaknesses": [
+    "Enterprise-only, long builds"
+   ],
+   "how_locke_wins": [
+    "Sierra-grade outcomes for businesses Sierra will never serve",
+    "Borrow outcome-based pricing language for Locke's revenue-share idea"
+   ],
+   "recent": "$1.75B Series F at $30B (Nov 23 2026).",
+   "watch": "A Sierra mid-market or self-serve offer would reset the market.",
+   "estimates": "Total funding is an estimate.",
+   "sources": [
+    "https://sierra.ai/blog/series-f-30b",
+    "https://sierra.ai/blog/year-two-in-review"
+   ],
+   "pos": [
+    60,
+    70
+   ],
+   "partner_potential": "Low",
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "decagon",
+   "name": "Decagon",
+   "short": "Decagon",
+   "url": "https://decagon.ai",
+   "ring": 2,
+   "category": "Enterprise CX AI agents",
+   "threat": "Low",
+   "tagline": "The AI concierge",
+   "founded": "2023",
+   "hq": "San Francisco, CA",
+   "summary": "Enterprise AI support agents valued at $4.5B with $100M+ ARR (Aug 2026), reportedly testing a $6B round while weighing buyers. Consolidation signal for the category.",
+   "what_they_sell": "AI agents for customer support with agent operating procedures (AOPs).",
+   "buyer": "Enterprise support leaders.",
+   "industries": [
+    "Fintech",
+    "Consumer tech",
+    "Retail"
+   ],
+   "channels": [
+    "Chat",
+    "Email",
+    "Voice"
+   ],
+   "pricing": {
+    "summary": "Custom; per conversation or resolution.",
+    "entry": "Custom",
+    "model": "Per conversation/resolution"
+   },
+   "funding": {
+    "total": "~$480M (est.)",
+    "total_usd_m": 480,
+    "latest": "$250M Series D, Jan 2026, at $4.5B (Coatue, Index)",
+    "valuation": "$4.5B",
+    "investors": [
+     "Coatue",
+     "Index",
+     "a16z",
+     "Accel",
+     "Bain Capital Ventures"
+    ]
+   },
+   "stage": "Series D",
+   "revenue": "$100M+ ARR (Aug 2026)",
+   "customers": "Not disclosed",
+   "compliance": "SOC 2, HIPAA.",
+   "governance": "AOPs: natural-language procedures that constrain agents.",
+   "strengths": [
+    "Fast enterprise growth"
+   ],
+   "weaknesses": [
+    "Enterprise only"
+   ],
+   "how_locke_wins": [
+    "Not a near-term head-to-head"
+   ],
+   "recent": "Possible M&A (Nov 2026 reports).",
+   "watch": "",
+   "estimates": "Total funding is an estimate.",
+   "sources": [
+    "https://decagon.ai/blog/series-d-announcement",
+    "https://sacra.com/c/decagon/"
+   ],
+   "pos": [
+    45,
+    60
+   ],
+   "partner_potential": "Low",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "intercom",
+   "name": "Intercom Fin",
+   "short": "Fin",
+   "url": "https://www.intercom.com",
+   "ring": 2,
+   "category": "Enterprise CX AI agents",
+   "threat": "Medium",
+   "tagline": "The #1 AI agent for customer service",
+   "founded": "2011",
+   "hq": "San Francisco / Dublin",
+   "summary": "The default AI support agent for software and mid-market companies, priced at $0.99 per resolution (voice $1.99), with 8,000 customers and nearly $100M revenue. Fin's per-outcome price is the anchor buyers will use to judge Locke's per-minute pricing.",
+   "what_they_sell": "Fin AI agent for chat, email and voice, on or off Intercom's helpdesk.",
+   "buyer": "Support leaders at software and mid-market companies.",
+   "industries": [
+    "SaaS",
+    "Fintech",
+    "E-commerce"
+   ],
+   "channels": [
+    "Chat",
+    "Email",
+    "Voice"
+   ],
+   "pricing": {
+    "summary": "$0.99 per outcome (chat/email); $1.99 per Fin Voice outcome; helpdesk seats extra.",
+    "entry": "$0.99/outcome",
+    "model": "Per resolution"
+   },
+   "funding": {
+    "total": "~$240M equity plus $250M debt (2026)",
+    "total_usd_m": 490,
+    "latest": "$250M debt from Hercules Capital (Mar 2026)",
+    "valuation": "Not disclosed",
+    "investors": [
+     "Kleiner Perkins",
+     "Bessemer",
+     "ICONIQ",
+     "Hercules Capital (debt)"
+    ]
+   },
+   "stage": "Late-stage private",
+   "revenue": "Fin revenue approaching $100M (Mar 2026)",
+   "customers": "8,000 Fin customers; 67% average resolution rate",
+   "compliance": "SOC 2, HIPAA, ISO 27001.",
+   "governance": "Content controls, Fin guidance, testing, escalation to humans.",
+   "strengths": [
+    "Transparent per-outcome pricing",
+    "Huge installed base"
+   ],
+   "weaknesses": [
+    "No face; product-support DNA; not for regulated front desks"
+   ],
+   "how_locke_wins": [
+    "Sell the revenue side (moment-of-decision sales, upsell) as well as resolution"
+   ],
+   "recent": "",
+   "watch": "Per-outcome pricing is becoming the norm.",
+   "estimates": "Equity total is an estimate.",
+   "sources": [
+    "https://www.intercom.com/pricing",
+    "https://www.intercom.com/help/en/articles/8205718-fin-ai-agent-outcomes",
+    "https://makersclaw.com/blog/intercom-fin-99-cents"
+   ],
+   "pos": [
+    40,
+    58
+   ],
+   "partner_potential": "Low",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "smithai",
+   "name": "Smith.ai",
+   "short": "Smith.ai",
+   "url": "https://smith.ai",
+   "ring": 3,
+   "category": "Vertical AI front desks",
+   "threat": "High",
+   "tagline": "AI receptionists backed by live agents",
+   "founded": "2015",
+   "hq": "San Francisco, CA",
+   "summary": "The default answer for law firms and small professional services that want calls answered: an AI receptionist with optional human backup. More than 5,000 law firms use it, and its annual Legal Intake Report (3.2M calls) makes it the data voice of legal intake. It is the incumbent Locke must displace in legal and professional services.",
+   "what_they_sell": "AI receptionist and chat, with live-agent backup, intake, scheduling and CRM sync (Clio, HubSpot, Salesforce).",
+   "buyer": "Owners and office managers of law firms, accounting, home services and agencies.",
+   "industries": [
+    "Legal",
+    "Professional services",
+    "Home services"
+   ],
+   "channels": [
+    "Phone",
+    "Chat",
+    "SMS"
+   ],
+   "pricing": {
+    "summary": "AI Receptionist from $50/mo for 25 calls up to $800/mo for 500 calls; human receptionists priced higher per call.",
+    "entry": "$50/mo",
+    "model": "Monthly bundle of calls"
+   },
+   "funding": {
+    "total": "Lightly funded / bootstrapped (est.)",
+    "total_usd_m": null,
+    "latest": "Not disclosed",
+    "valuation": "Not disclosed",
+    "investors": []
+   },
+   "stage": "Growth, private",
+   "customers": "5,000+ law firms (company claim)",
+   "notable_customers": [],
+   "compliance": "HIPAA-ready options; SOC 2 not prominently published.",
+   "governance": "Scripts and intake forms set by the firm; human agents as the safety net.",
+   "strengths": [
+    "Brand trust with lawyers",
+    "Human backup removes AI risk",
+    "Clear per-call pricing"
+   ],
+   "weaknesses": [
+    "Scripted intake, not a brain that reasons from the firm's knowledge",
+    "No face, no persona of the attorney"
+   ],
+   "how_locke_wins": [
+    "Answers real questions in the attorney's voice from the firm's own materials, with sources",
+    "Same brain on site chat, phone and social; Smith.ai routes, Locke reasons"
+   ],
+   "recent": "Published 2026 Legal Intake Report (3.2M calls analyzed).",
+   "watch": "Moves from scripted intake to knowledge-grounded answers.",
+   "estimates": "Funding status is a third-party estimate.",
+   "sources": [
+    "https://smith.ai/pricing",
+    "https://smith.ai/legal-intake-report"
+   ],
+   "pos": [
+    62,
+    60
+   ],
+   "partner_potential": "Low",
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "eve",
+   "name": "Eve Legal",
+   "short": "Eve",
+   "url": "https://www.eve.legal",
+   "ring": 3,
+   "category": "Vertical AI front desks",
+   "threat": "Medium",
+   "tagline": "AI for plaintiff law firms",
+   "founded": "2020",
+   "hq": "San Francisco, CA",
+   "summary": "A $1B legal AI company focused on plaintiff firms (personal injury, employment). Eve shows why legal is attractive: high case values justify spending on AI that touches intake and case work. It is not a front desk today, but it owns the plaintiff-firm budget and relationship.",
+   "what_they_sell": "AI platform for plaintiff firms: intake analysis, case evaluation, drafting and discovery.",
+   "buyer": "Managing partners of plaintiff firms.",
+   "industries": [
+    "Legal"
+   ],
+   "channels": [
+    "Software"
+   ],
+   "pricing": {
+    "summary": "Not published; enterprise contracts.",
+    "entry": "Custom",
+    "model": "Annual contract"
+   },
+   "funding": {
+    "total": "$164M",
+    "total_usd_m": 164,
+    "latest": "$103M Series B, Sep 2025, at $1B",
+    "valuation": "$1B",
+    "investors": []
+   },
+   "stage": "Series B",
+   "customers": "1,500+ plaintiff firms (company claim)",
+   "compliance": "SOC 2 (company claim).",
+   "governance": "Lawyer-in-the-loop review.",
+   "strengths": [
+    "Deep plaintiff-firm focus",
+    "Capital"
+   ],
+   "weaknesses": [
+    "Back-office, not client-facing conversations"
+   ],
+   "how_locke_wins": [
+    "Position Locke as the client-facing front of the firm, complementary to Eve",
+    "Integration story rather than head-to-head"
+   ],
+   "recent": "$1B valuation (Sep 2025).",
+   "watch": "An Eve intake agent answering prospective clients.",
+   "sources": [
+    "https://www.eve.legal"
+   ],
+   "pos": [
+    45,
+    70
+   ],
+   "partner_potential": "Low",
+   "estimates": "",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "sonant",
+   "name": "Sonant AI",
+   "short": "Sonant",
+   "url": "https://www.sonant.ai",
+   "ring": 3,
+   "category": "Vertical AI front desks",
+   "threat": "Medium",
+   "partner_potential": "Low",
+   "tagline": "AI receptionist built for insurance agencies",
+   "founded": "2023",
+   "hq": "Miami, FL",
+   "summary": "The only purpose-built AI receptionist for independent P&C insurance agencies, with an Applied Epic integration. It is small (seed) but it is exactly Locke's #1 homepage vertical. The insurance field is thin, which is Locke's opening.",
+   "what_they_sell": "AI phone receptionist for agencies: answers, triages service vs. new business, captures quote details, syncs to the agency management system.",
+   "buyer": "Independent agency principals and operations managers.",
+   "industries": [
+    "Insurance"
+   ],
+   "channels": [
+    "Phone"
+   ],
+   "pricing": {
+    "summary": "Custom pricing; demo required.",
+    "entry": "Custom",
+    "model": "Monthly subscription"
+   },
+   "funding": {
+    "total": "Seed (amount not disclosed)",
+    "total_usd_m": null,
+    "latest": "Seed",
+    "valuation": "Not disclosed",
+    "investors": []
+   },
+   "stage": "Seed",
+   "customers": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Workflow rules per agency.",
+   "strengths": [
+    "Insurance-specific workflows",
+    "Applied Epic partnership"
+   ],
+   "weaknesses": [
+    "Phone only",
+    "Small team, early"
+   ],
+   "how_locke_wins": [
+    "The agency principal's brain answers coverage questions with sources, on every channel",
+    "Trust Standard maps to E&O concerns"
+   ],
+   "recent": "Applied Epic marketplace listing.",
+   "watch": "Funding round or integrations with HawkSoft/EZLynx.",
+   "sources": [
+    "https://www.sonant.ai"
+   ],
+   "pos": [
+    60,
+    62
+   ],
+   "estimates": "",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "liberate",
+   "name": "Liberate",
+   "short": "Liberate",
+   "url": "https://www.liberateinc.com",
+   "ring": 3,
+   "category": "Vertical AI front desks",
+   "threat": "Medium",
+   "tagline": "AI agents for insurance",
+   "founded": "2022",
+   "hq": "San Francisco, CA",
+   "summary": "Voice and workflow AI agents for insurance carriers and large agencies (claims FNOL, service, sales). Well funded ($72M) and enterprise-focused, it sets the bar for insurance AI credibility at the carrier level, leaving small agencies to others.",
+   "what_they_sell": "AI agents for insurance service, sales and claims across voice and digital.",
+   "buyer": "Carriers, MGAs and large agencies.",
+   "industries": [
+    "Insurance"
+   ],
+   "channels": [
+    "Phone",
+    "Chat",
+    "SMS"
+   ],
+   "pricing": {
+    "summary": "Enterprise contracts.",
+    "entry": "Custom",
+    "model": "Enterprise contract"
+   },
+   "funding": {
+    "total": "$72M",
+    "total_usd_m": 72,
+    "latest": "$50M Series B, Oct 2025, at $300M",
+    "valuation": "$300M",
+    "investors": []
+   },
+   "stage": "Series B",
+   "customers": "70+ carriers and agencies (company claim)",
+   "compliance": "SOC 2 (company claim).",
+   "governance": "Insurance-specific guardrails and audit logs.",
+   "strengths": [
+    "Carrier credibility",
+    "Claims and service depth"
+   ],
+   "weaknesses": [
+    "Not built for a 10-person agency",
+    "No persona/face"
+   ],
+   "how_locke_wins": [
+    "Small and mid agencies: self-serve speed and the principal's own voice",
+    "Carrier deals: Locke brain for named executives and agents, not back-office claims"
+   ],
+   "recent": "$50M Series B (Oct 2025).",
+   "watch": "A down-market agency product.",
+   "sources": [
+    "https://www.liberateinc.com"
+   ],
+   "pos": [
+    40,
+    72
+   ],
+   "partner_potential": "Low",
+   "estimates": "",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "eliseai",
+   "name": "EliseAI",
+   "short": "EliseAI",
+   "url": "https://www.eliseai.com",
+   "ring": 3,
+   "category": "Vertical AI front desks",
+   "threat": "High",
+   "tagline": "AI that runs housing and healthcare operations",
+   "founded": "2017",
+   "hq": "New York, NY",
+   "summary": "The category winner in property management: AI leasing agents answer prospects and residents for about 1 in 6 US apartments, at $200M+ ARR and a $4B valuation. Any multifamily or property-management buyer will compare Locke to EliseAI.",
+   "what_they_sell": "AI leasing, resident service and maintenance agents across phone, text, email and chat; expanding into healthcare.",
+   "buyer": "Multifamily operators and property managers.",
+   "industries": [
+    "Real estate",
+    "Property management",
+    "Healthcare"
+   ],
+   "channels": [
+    "Phone",
+    "SMS",
+    "Email",
+    "Chat"
+   ],
+   "pricing": {
+    "summary": "Per-unit enterprise pricing, not published.",
+    "entry": "Custom",
+    "model": "Per unit per month"
+   },
+   "funding": {
+    "total": "$600M+ (est.)",
+    "total_usd_m": 600,
+    "latest": "$350M, Sep 2026, at $4B",
+    "valuation": "$4B",
+    "investors": []
+   },
+   "stage": "Late-stage private",
+   "revenue": "$200M+ ARR (press)",
+   "customers": "Covers ~1 in 6 US apartments",
+   "compliance": "SOC 2; fair housing controls.",
+   "governance": "Fair-housing guardrails, audit trails.",
+   "strengths": [
+    "Dominant share and integrations (Yardi, RealPage)",
+    "Proven ROI"
+   ],
+   "weaknesses": [
+    "Operations bot, no persona of an agent or broker",
+    "Not for brokerages or individual agents"
+   ],
+   "how_locke_wins": [
+    "Avoid multifamily operations; win brokerages, luxury agents and developers who sell on a person",
+    "Position as the agent's own brain, not a leasing bot"
+   ],
+   "recent": "$350M at $4B (Sep 2026).",
+   "watch": "EliseAI entering residential sales or brokerages.",
+   "estimates": "Total funding estimated from reported rounds.",
+   "sources": [
+    "https://www.eliseai.com"
+   ],
+   "pos": [
+    40,
+    62
+   ],
+   "partner_potential": "Low",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "ylopo",
+   "name": "Ylopo",
+   "short": "Ylopo",
+   "url": "https://www.ylopo.com",
+   "ring": 3,
+   "category": "Vertical AI front desks",
+   "threat": "Medium",
+   "tagline": "AI-powered digital marketing for real estate",
+   "founded": "2015",
+   "hq": "Los Angeles, CA",
+   "summary": "Lead generation plus an AI texting and voice assistant (rAIya) for real estate teams; 2,200+ businesses and about 75,000 agents across KW, Compass and eXp. It owns the 'AI that follows up with my leads' budget in brokerages.",
+   "what_they_sell": "Paid-social lead gen, IDX sites and AI text/voice nurture of buyer and seller leads.",
+   "buyer": "Team leaders and brokers.",
+   "industries": [
+    "Real estate"
+   ],
+   "channels": [
+    "SMS",
+    "Phone",
+    "Web"
+   ],
+   "pricing": {
+    "summary": "Bundles reported from ~$500–$1,500+/mo plus ad spend (est.).",
+    "entry": "~$500/mo (est.)",
+    "model": "Monthly plus ad spend"
+   },
+   "funding": {
+    "total": "Not disclosed",
+    "total_usd_m": null,
+    "latest": "Not disclosed",
+    "valuation": "Not disclosed",
+    "investors": []
+   },
+   "stage": "Private, profitable (est.)",
+   "customers": "2,200+ businesses, ~75,000 agents (company claim)",
+   "compliance": "TCPA-oriented messaging controls.",
+   "governance": "Template- and rule-based nurture.",
+   "strengths": [
+    "Lead gen plus AI follow-up in one bill",
+    "Brokerage distribution"
+   ],
+   "weaknesses": [
+    "Nurture scripts, not the agent's own expertise",
+    "No face"
+   ],
+   "how_locke_wins": [
+    "The agent's brain answers neighborhood, process and listing questions like the agent",
+    "Partner rather than replace lead gen"
+   ],
+   "recent": "Expanded AI voice.",
+   "watch": "Video persona features.",
+   "estimates": "Pricing and profitability are third-party estimates.",
+   "sources": [
+    "https://www.ylopo.com"
+   ],
+   "pos": [
+    55,
+    45
+   ],
+   "partner_potential": "Low",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "structurely",
+   "name": "Structurely (21X)",
+   "short": "Structurely",
+   "url": "https://www.structurely.com",
+   "ring": 3,
+   "category": "Vertical AI front desks",
+   "threat": "Low",
+   "tagline": "AI inside sales agent for real estate and mortgage",
+   "founded": "2016",
+   "hq": "Iowa City, IA",
+   "summary": "An early AI ISA for real estate and mortgage leads, now operating under the 21X brand with per-minute voice pricing ($0.07/min). Represents the cheap, commoditizing end of real-estate lead qualification.",
+   "what_they_sell": "AI ISA that texts, emails and calls leads to qualify and book appointments.",
+   "buyer": "Teams, brokerages, lenders.",
+   "industries": [
+    "Real estate",
+    "Mortgage"
+   ],
+   "channels": [
+    "SMS",
+    "Email",
+    "Phone"
+   ],
+   "pricing": {
+    "summary": "Voice ~$0.07/min under 21X; legacy seat plans.",
+    "entry": "$0.07/min",
+    "model": "Usage"
+   },
+   "funding": {
+    "total": "~$10M (est.)",
+    "total_usd_m": 10,
+    "latest": "Not disclosed",
+    "valuation": "Not disclosed",
+    "investors": []
+   },
+   "stage": "Private",
+   "customers": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Scripted qualification flows.",
+   "strengths": [
+    "Cheap",
+    "Long track record"
+   ],
+   "weaknesses": [
+    "Commodity",
+    "Brand transition"
+   ],
+   "how_locke_wins": [
+    "Locke is the agent's expertise, not lead qualification"
+   ],
+   "recent": "Rebrand to 21X.",
+   "watch": "Price pressure on SMB voice.",
+   "estimates": "Funding is an estimate.",
+   "sources": [
+    "https://www.structurely.com"
+   ],
+   "pos": [
+    30,
+    35
+   ],
+   "partner_potential": "Low",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "impel",
+   "name": "Impel",
+   "short": "Impel",
+   "url": "https://impel.ai",
+   "ring": 3,
+   "category": "Vertical AI front desks",
+   "threat": "Medium",
+   "tagline": "AI operating system for automotive",
+   "founded": "2017",
+   "hq": "Syracuse, NY",
+   "summary": "AI sales and service agents for 8,000+ dealerships across conversation, marketing and digital merchandising. Impel is the safe enterprise choice for dealer groups and OEM programs.",
+   "what_they_sell": "Conversational AI for sales and service, marketing automation, 360° vehicle imagery, F&I tools.",
+   "buyer": "Dealer principals, dealer groups, OEMs.",
+   "industries": [
+    "Automotive"
+   ],
+   "channels": [
+    "SMS",
+    "Email",
+    "Chat",
+    "Phone"
+   ],
+   "pricing": {
+    "summary": "Per-rooftop subscriptions, not published.",
+    "entry": "Custom",
+    "model": "Per rooftop per month"
+   },
+   "funding": {
+    "total": "$104M+",
+    "total_usd_m": 104,
+    "latest": "FM Capital investment (2026); acquired SelectFI (Aug 2026)",
+    "valuation": "Not disclosed",
+    "investors": [
+     "Silver Lake Waterman",
+     "FM Capital"
+    ]
+   },
+   "stage": "Growth, private",
+   "customers": "8,000+ dealers (company claim)",
+   "compliance": "Not disclosed.",
+   "governance": "Dealer-configured rules.",
+   "strengths": [
+    "Scale and OEM relationships"
+   ],
+   "weaknesses": [
+    "Lead follow-up tool, no persona"
+   ],
+   "how_locke_wins": [
+    "A dealer principal or brand spokesperson brain (the BMW dealer idea) answering on the website, phone and social",
+    "Service-lane questions answered from the dealer's own knowledge"
+   ],
+   "recent": "Acquired SelectFI (Aug 2026).",
+   "watch": "Video or voice persona offerings.",
+   "sources": [
+    "https://impel.ai"
+   ],
+   "pos": [
+    45,
+    45
+   ],
+   "partner_potential": "Low",
+   "estimates": "",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "numa",
+   "name": "Numa",
+   "short": "Numa",
+   "url": "https://www.numa.com",
+   "ring": 3,
+   "category": "Vertical AI front desks",
+   "threat": "Medium",
+   "tagline": "AI for car dealership service departments",
+   "founded": "2018",
+   "hq": "San Francisco, CA",
+   "summary": "AI receptionist (Operator) and messaging for dealership service departments; 1,300+ dealerships and a $500M valuation after a $45M Series C in November 2026. The front-desk leader for auto service.",
+   "what_they_sell": "AI phone receptionist, texting and service-lane automation.",
+   "buyer": "Dealer service managers.",
+   "industries": [
+    "Automotive"
+   ],
+   "channels": [
+    "Phone",
+    "SMS"
+   ],
+   "pricing": {
+    "summary": "Not published.",
+    "entry": "Custom",
+    "model": "Per rooftop"
+   },
+   "funding": {
+    "total": "$91M",
+    "total_usd_m": 91,
+    "latest": "$45M Series C, Nov 2026, at $500M",
+    "valuation": "$500M",
+    "investors": []
+   },
+   "stage": "Series C",
+   "customers": "1,300+ dealerships (company claim)",
+   "compliance": "Not disclosed.",
+   "governance": "Workflow configuration.",
+   "strengths": [
+    "Service-department focus",
+    "Fresh capital"
+   ],
+   "weaknesses": [
+    "No sales persona or face"
+   ],
+   "how_locke_wins": [
+    "Sell to independent shops and dealer groups on a recognizable person (owner, master tech)",
+    "Lighthouse: SoCal transmission shop"
+   ],
+   "recent": "$45M Series C (Nov 2026).",
+   "watch": "Expansion beyond franchise dealers.",
+   "sources": [
+    "https://www.numa.com"
+   ],
+   "pos": [
+    35,
+    50
+   ],
+   "partner_potential": "Low",
+   "estimates": "",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "toma",
+   "name": "Toma",
+   "short": "Toma",
+   "url": "https://www.toma.com",
+   "ring": 3,
+   "category": "Vertical AI front desks",
+   "threat": "Low",
+   "tagline": "AI phone agents for dealerships",
+   "founded": "2023",
+   "hq": "San Francisco, CA",
+   "summary": "a16z-backed voice agents for dealerships, 100+ stores. Early but fast; shows how quickly auto voice is filling up.",
+   "what_they_sell": "AI voice agents for service and sales calls.",
+   "buyer": "Dealerships.",
+   "industries": [
+    "Automotive"
+   ],
+   "channels": [
+    "Phone"
+   ],
+   "pricing": {
+    "summary": "Not published.",
+    "entry": "Custom",
+    "model": "Per rooftop"
+   },
+   "funding": {
+    "total": "$17M+",
+    "total_usd_m": 17,
+    "latest": "$17M Series A, Jun 2025 (a16z)",
+    "valuation": "Not disclosed",
+    "investors": [
+     "Andreessen Horowitz"
+    ]
+   },
+   "stage": "Series A",
+   "customers": "100+ dealerships (company claim)",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Voice quality",
+    "Top investor"
+   ],
+   "weaknesses": [
+    "Phone only"
+   ],
+   "how_locke_wins": [
+    "Multi-channel persona and traced answers"
+   ],
+   "recent": "Series A.",
+   "watch": "Next round.",
+   "sources": [
+    "https://www.toma.com"
+   ],
+   "pos": [
+    30,
+    45
+   ],
+   "partner_potential": "Low",
+   "estimates": "",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "assort",
+   "name": "Assort Health",
+   "short": "Assort",
+   "url": "https://www.assorthealth.com",
+   "ring": 3,
+   "category": "Vertical AI front desks",
+   "threat": "Low",
+   "tagline": "Generative voice AI for patient access",
+   "founded": "2023",
+   "hq": "San Francisco, CA",
+   "summary": "Voice AI for specialty practices' patient phone lines, valued at $1.2B after a $120M Series C (Jun 2026). Healthcare front desks are being captured fast by HIPAA-native specialists, which argues against healthcare as an early Locke wave.",
+   "what_they_sell": "AI patient-access agents: scheduling, refills, FAQs, EHR integration.",
+   "buyer": "Specialty practices and health systems.",
+   "industries": [
+    "Healthcare"
+   ],
+   "channels": [
+    "Phone"
+   ],
+   "pricing": {
+    "summary": "Not published.",
+    "entry": "Custom",
+    "model": "Enterprise"
+   },
+   "funding": {
+    "total": "$222M+",
+    "total_usd_m": 222,
+    "latest": "$120M Series C, Jun 2026, at $1.2B",
+    "valuation": "$1.2B",
+    "investors": []
+   },
+   "stage": "Series C",
+   "customers": "Hundreds of practices (est.)",
+   "compliance": "HIPAA, SOC 2.",
+   "governance": "Clinical escalation protocols.",
+   "strengths": [
+    "EHR integration",
+    "HIPAA-native"
+   ],
+   "weaknesses": [
+    "Healthcare only"
+   ],
+   "how_locke_wins": [
+    "Avoid head-on; target wellness, med-spa and doctor-as-brand use cases"
+   ],
+   "recent": "$1.2B valuation.",
+   "watch": "Moves into wellness/aesthetics.",
+   "estimates": "Customer count estimated.",
+   "sources": [
+    "https://www.assorthealth.com"
+   ],
+   "pos": [
+    40,
+    75
+   ],
+   "partner_potential": "Low",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "hellopatient",
+   "name": "Hello Patient",
+   "short": "Hello Patient",
+   "url": "https://www.hellopatient.com",
+   "ring": 3,
+   "category": "Vertical AI front desks",
+   "threat": "Low",
+   "tagline": "AI front office for medical practices",
+   "founded": "2023",
+   "hq": "Austin, TX",
+   "summary": "AI phone and text agents for medical practices; $22.5M Series A, 5M+ patient conversations. Another sign healthcare front desks are crowded.",
+   "what_they_sell": "AI patient communication (calls, texts, scheduling).",
+   "buyer": "Practice owners.",
+   "industries": [
+    "Healthcare"
+   ],
+   "channels": [
+    "Phone",
+    "SMS"
+   ],
+   "pricing": {
+    "summary": "Not published.",
+    "entry": "Custom",
+    "model": "Subscription"
+   },
+   "funding": {
+    "total": "$22.5M+",
+    "total_usd_m": 22.5,
+    "latest": "$22.5M Series A (~$100M valuation)",
+    "valuation": "~$100M",
+    "investors": []
+   },
+   "stage": "Series A",
+   "customers": "5M+ conversations handled",
+   "compliance": "HIPAA.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Practice-specific"
+   ],
+   "weaknesses": [
+    "Healthcare only"
+   ],
+   "how_locke_wins": [
+    "Not a priority fight"
+   ],
+   "recent": "Series A.",
+   "watch": "",
+   "sources": [
+    "https://www.hellopatient.com"
+   ],
+   "pos": [
+    40,
+    60
+   ],
+   "partner_potential": "Low",
+   "estimates": "",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "hippocratic",
+   "name": "Hippocratic AI",
+   "short": "Hippocratic",
+   "url": "https://www.hippocraticai.com",
+   "ring": 3,
+   "category": "Vertical AI front desks",
+   "threat": "Low",
+   "partner_potential": "Low",
+   "tagline": "Safety-focused generative AI for healthcare",
+   "founded": "2023",
+   "hq": "Palo Alto, CA",
+   "summary": "Safety-first AI healthcare agents (non-diagnostic calls: follow-ups, education) used by 50+ health systems; $404M raised, $3.5B valuation. Its 'safety-first, clinician-tested' story is the healthcare analog to Locke's Trust Standard and a useful proof that governance sells.",
+   "what_they_sell": "AI agents for patient outreach and non-diagnostic tasks.",
+   "buyer": "Health systems and payers.",
+   "industries": [
+    "Healthcare"
+   ],
+   "channels": [
+    "Phone"
+   ],
+   "pricing": {
+    "summary": "Reported per-hour pricing well below nurse wages; enterprise.",
+    "entry": "Custom",
+    "model": "Usage/enterprise"
+   },
+   "funding": {
+    "total": "$404M",
+    "total_usd_m": 404,
+    "latest": "$126M Series C, Nov 2025, at $3.5B",
+    "valuation": "$3.5B",
+    "investors": [
+     "Kleiner Perkins",
+     "Andreessen Horowitz",
+     "General Catalyst"
+    ]
+   },
+   "stage": "Series C",
+   "customers": "50+ health systems",
+   "compliance": "HIPAA; clinician red-teaming.",
+   "governance": "Safety-first design, clinician testing at scale.",
+   "strengths": [
+    "Safety brand",
+    "Capital"
+   ],
+   "weaknesses": [
+    "Healthcare only"
+   ],
+   "how_locke_wins": [
+    "Borrow the playbook: publish the Locke Standard tests and results"
+   ],
+   "recent": "$3.5B valuation.",
+   "watch": "",
+   "sources": [
+    "https://www.hippocraticai.com"
+   ],
+   "pos": [
+    35,
+    88
+   ],
+   "estimates": "",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "petdesk",
+   "name": "PetDesk / Vetstoria",
+   "short": "PetDesk",
+   "url": "https://petdesk.com",
+   "ring": 3,
+   "category": "Vertical AI front desks",
+   "threat": "Low",
+   "tagline": "Client communication for veterinary practices",
+   "founded": "2014",
+   "hq": "San Diego, CA",
+   "summary": "Vet client communication and online booking (Vetstoria) across 10,000+ clinics. The vet software stack where an AI front desk will be bundled.",
+   "what_they_sell": "Reminders, two-way messaging, booking, AI phone features.",
+   "buyer": "Clinic managers and vet groups.",
+   "industries": [
+    "Veterinary"
+   ],
+   "channels": [
+    "App",
+    "SMS",
+    "Web"
+   ],
+   "pricing": {
+    "summary": "Not published.",
+    "entry": "Custom",
+    "model": "Per clinic"
+   },
+   "funding": {
+    "total": "PE-backed",
+    "total_usd_m": null,
+    "latest": "Not disclosed",
+    "valuation": "Not disclosed",
+    "investors": [
+     "Vista Equity Partners (est.)"
+    ]
+   },
+   "stage": "PE-backed",
+   "customers": "10,000+ clinics",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Installed base"
+   ],
+   "weaknesses": [
+    "Not a reasoning brain"
+   ],
+   "how_locke_wins": [
+    "Partner/integrate rather than fight"
+   ],
+   "recent": "",
+   "watch": "Bundled AI phone.",
+   "estimates": "Investor is an estimate.",
+   "sources": [
+    "https://petdesk.com"
+   ],
+   "pos": [
+    35,
+    45
+   ],
+   "partner_potential": "Low",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "dodo",
+   "name": "Dodo AI",
+   "short": "Dodo",
+   "url": "https://www.dodo.ai",
+   "ring": 3,
+   "category": "Vertical AI front desks",
+   "threat": "Low",
+   "tagline": "AI receptionist for veterinary clinics",
+   "founded": "2023",
+   "hq": "US",
+   "summary": "AI receptionist for vet clinics, 1,000+ clinics including CareVet. Shows vertical AI front desks reaching even niche verticals.",
+   "what_they_sell": "AI phone answering and booking for vets.",
+   "buyer": "Vet clinics and groups.",
+   "industries": [
+    "Veterinary"
+   ],
+   "channels": [
+    "Phone"
+   ],
+   "pricing": {
+    "summary": "Not published.",
+    "entry": "Custom",
+    "model": "Per clinic"
+   },
+   "funding": {
+    "total": "Not disclosed",
+    "total_usd_m": null,
+    "latest": "Not disclosed",
+    "valuation": "Not disclosed",
+    "investors": []
+   },
+   "stage": "Early",
+   "customers": "1,000+ clinics (company claim)",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Niche focus"
+   ],
+   "weaknesses": [
+    "Phone only"
+   ],
+   "how_locke_wins": [
+    "Low priority vertical"
+   ],
+   "recent": "CareVet rollout.",
+   "watch": "",
+   "sources": [
+    "https://www.dodo.ai"
+   ],
+   "pos": [
+    35,
+    45
+   ],
+   "partner_potential": "Low",
+   "estimates": "",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "zenoti",
+   "name": "Zenoti (AI Workforce)",
+   "short": "Zenoti",
+   "url": "https://www.zenoti.com",
+   "ring": 3,
+   "category": "Vertical AI front desks",
+   "threat": "Medium",
+   "tagline": "Software for salons, spas, med spas and fitness",
+   "founded": "2010",
+   "hq": "Bellevue, WA",
+   "summary": "The operating system for 30,000+ salons, spas, med spas and gyms, now selling an 'AI Workforce' (AI receptionist, marketing). For health and wellness buyers, the AI front desk arrives bundled in software they already pay for.",
+   "what_they_sell": "Booking, POS, marketing and AI receptionist agents for wellness businesses.",
+   "buyer": "Owners of spas, salons, med spas, gyms.",
+   "industries": [
+    "Health and wellness",
+    "Fitness"
+   ],
+   "channels": [
+    "Phone",
+    "SMS",
+    "App"
+   ],
+   "pricing": {
+    "summary": "Not published; per-location subscriptions.",
+    "entry": "Custom",
+    "model": "Per location"
+   },
+   "funding": {
+    "total": "$331M",
+    "total_usd_m": 331,
+    "latest": "$80M (2021) at $1.8B",
+    "valuation": "$1.8B (2021)",
+    "investors": []
+   },
+   "stage": "Late-stage private",
+   "customers": "30,000+ businesses",
+   "compliance": "PCI; HIPAA for med spa.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Bundled distribution"
+   ],
+   "weaknesses": [
+    "Generic receptionist, not the owner's expertise"
+   ],
+   "how_locke_wins": [
+    "Gym and studio owners who are the brand: a brain of the coach that answers training questions",
+    "Integrate with Zenoti/Mindbody booking"
+   ],
+   "recent": "AI Workforce launch.",
+   "watch": "Bundled pricing that makes AI 'free'.",
+   "sources": [
+    "https://www.zenoti.com"
+   ],
+   "pos": [
+    40,
+    45
+   ],
+   "partner_potential": "Low",
+   "estimates": "",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "podium",
+   "name": "Podium (AI Employee)",
+   "short": "Podium",
+   "url": "https://www.podium.com",
+   "ring": 3,
+   "category": "Vertical AI front desks",
+   "threat": "High",
+   "tagline": "The AI employee for local businesses",
+   "founded": "2014",
+   "hq": "Lehi, UT",
+   "summary": "The most aggressive SMB AI front-desk play: Podium's 'AI Employee' answers leads across text, web chat and phone for 10,000+ local businesses, and passed $150M in AI-agent ARR (Oct 2026). Podium sells hard with a large outbound team into auto, home services, med spa and retail. For Locke's self-serve SMB tiers, Podium is the price and pitch anchor.",
+   "what_they_sell": "AI Employee (lead response, scheduling, follow-up), reviews, payments, messaging inbox.",
+   "buyer": "Owners and GMs of local businesses.",
+   "industries": [
+    "Automotive",
+    "Home services",
+    "Health and wellness",
+    "Retail"
+   ],
+   "channels": [
+    "SMS",
+    "Chat",
+    "Phone",
+    "Reviews"
+   ],
+   "pricing": {
+    "summary": "Core $399/mo; Pro $599/mo; Signature custom.",
+    "entry": "$399/mo",
+    "model": "Monthly subscription"
+   },
+   "funding": {
+    "total": "~$422M (est.)",
+    "total_usd_m": 422,
+    "latest": "$201M Series D (2021) at $3B",
+    "valuation": "$3B (2021)",
+    "investors": [
+     "IVP",
+     "Accel",
+     "Y Combinator",
+     "Sapphire"
+    ]
+   },
+   "stage": "Late-stage private",
+   "revenue": "$150M+ AI-agent ARR (company, Oct 2026)",
+   "customers": "10,000+ businesses on AI Employee",
+   "compliance": "SOC 2.",
+   "governance": "Business-configured knowledge and rules.",
+   "strengths": [
+    "Huge SMB sales machine",
+    "Reviews + payments bundle"
+   ],
+   "weaknesses": [
+    "Generic AI staffer, not the owner's own brain",
+    "Heavy outbound, contract complaints"
+   ],
+   "how_locke_wins": [
+    "Self-serve in minutes at $199 with the owner's face and voice",
+    "Answers from the owner's own expertise with sources, not a generic texting bot"
+   ],
+   "recent": "$150M+ AI ARR (Oct 2026).",
+   "watch": "Podium adding video avatars or a lower-priced tier.",
+   "estimates": "Total funding estimated.",
+   "sources": [
+    "https://www.podium.com/pricing"
+   ],
+   "pos": [
+    45,
+    40
+   ],
+   "partner_potential": "Low",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "weave",
+   "name": "Weave",
+   "short": "Weave",
+   "url": "https://www.getweave.com",
+   "ring": 3,
+   "category": "Vertical AI front desks",
+   "threat": "Low",
+   "tagline": "Patient communication for dental and medical",
+   "founded": "2008",
+   "hq": "Lehi, UT",
+   "summary": "Public company (NYSE: WEAV) with phones, texting and AI receptionist features for dental, optometry and vet. Bundled AI for practices.",
+   "what_they_sell": "VoIP phones, messaging, payments and AI receptionist add-ons.",
+   "buyer": "Dental and medical practices.",
+   "industries": [
+    "Healthcare",
+    "Dental",
+    "Veterinary"
+   ],
+   "channels": [
+    "Phone",
+    "SMS"
+   ],
+   "pricing": {
+    "summary": "From ~$149–$199/mo per location (est.).",
+    "entry": "~$149/mo (est.)",
+    "model": "Per location"
+   },
+   "funding": {
+    "total": "Public (NYSE: WEAV)",
+    "total_usd_m": null,
+    "latest": "IPO 2021",
+    "valuation": "Public",
+    "investors": []
+   },
+   "stage": "Public",
+   "revenue": "~$230M annual revenue (est.)",
+   "customers": "30,000+ locations (est.)",
+   "compliance": "HIPAA.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Owns the practice phone system"
+   ],
+   "weaknesses": [
+    "Not a reasoning brain"
+   ],
+   "how_locke_wins": [
+    "Not a priority fight"
+   ],
+   "recent": "AI receptionist launch.",
+   "watch": "",
+   "estimates": "Pricing, revenue, locations are estimates.",
+   "sources": [
+    "https://www.getweave.com"
+   ],
+   "pos": [
+    40,
+    50
+   ],
+   "partner_potential": "Low",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "goodcall",
+   "name": "Goodcall",
+   "short": "Goodcall",
+   "url": "https://www.goodcall.com",
+   "ring": 3,
+   "category": "Vertical AI front desks",
+   "threat": "Medium",
+   "tagline": "AI phone agent for local business",
+   "founded": "2020",
+   "hq": "San Francisco, CA",
+   "summary": "Low-cost AI receptionist for SMBs ($79–$299/mo). One of the many cheap phone-answering bots that set SMB price expectations.",
+   "what_they_sell": "AI phone answering, lead capture, scheduling.",
+   "buyer": "SMB owners.",
+   "industries": [
+    "Home services",
+    "Restaurants",
+    "Professional services"
+   ],
+   "channels": [
+    "Phone"
+   ],
+   "pricing": {
+    "summary": "$79 / $129 / $299 per month.",
+    "entry": "$79/mo",
+    "model": "Monthly"
+   },
+   "funding": {
+    "total": "~$4M (est.)",
+    "total_usd_m": 4,
+    "latest": "Seed",
+    "valuation": "Not disclosed",
+    "investors": []
+   },
+   "stage": "Seed",
+   "customers": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Scripts.",
+   "strengths": [
+    "Cheap, quick"
+   ],
+   "weaknesses": [
+    "Phone-only, generic"
+   ],
+   "how_locke_wins": [
+    "Persona plus reasoning plus every channel; justify price with conversion"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "Funding estimated.",
+   "sources": [
+    "https://www.goodcall.com/pricing"
+   ],
+   "pos": [
+    20,
+    30
+   ],
+   "partner_potential": "Low",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "rosie",
+   "name": "Rosie",
+   "short": "Rosie",
+   "url": "https://heyrosie.com",
+   "ring": 3,
+   "category": "Vertical AI front desks",
+   "threat": "Low",
+   "tagline": "AI answering service for small business",
+   "founded": "2023",
+   "hq": "US",
+   "summary": "AI answering service used by 2,000+ small businesses. Part of the long tail of cheap receptionist bots.",
+   "what_they_sell": "AI phone answering.",
+   "buyer": "SMB owners.",
+   "industries": [
+    "Home services",
+    "Professional services"
+   ],
+   "channels": [
+    "Phone"
+   ],
+   "pricing": {
+    "summary": "From ~$49/mo (est.).",
+    "entry": "~$49/mo (est.)",
+    "model": "Monthly"
+   },
+   "funding": {
+    "total": "Not disclosed",
+    "total_usd_m": null,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Early",
+   "customers": "2,000+ businesses (company claim)",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Price"
+   ],
+   "weaknesses": [
+    "Generic"
+   ],
+   "how_locke_wins": [
+    "Persona and reasoning"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "Pricing estimated.",
+   "sources": [
+    "https://heyrosie.com"
+   ],
+   "pos": [
+    18,
+    28
+   ],
+   "partner_potential": "Low",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "myaifrontdesk",
+   "name": "My AI Front Desk",
+   "short": "My AI Front Desk",
+   "url": "https://www.myaifrontdesk.com",
+   "ring": 3,
+   "category": "Vertical AI front desks",
+   "threat": "Low",
+   "tagline": "AI receptionist for $99/mo",
+   "founded": "2023",
+   "hq": "US",
+   "summary": "$99/month AI receptionist with 200 minutes; a white-label favorite of agencies. Sets the floor for SMB price expectations.",
+   "what_they_sell": "AI phone receptionist, white label.",
+   "buyer": "SMBs and agencies.",
+   "industries": [
+    "Home services",
+    "Professional services"
+   ],
+   "channels": [
+    "Phone",
+    "SMS"
+   ],
+   "pricing": {
+    "summary": "$99/mo for 200 minutes; white-label plans.",
+    "entry": "$99/mo",
+    "model": "Monthly"
+   },
+   "funding": {
+    "total": "Bootstrapped (est.)",
+    "total_usd_m": null,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Early",
+   "customers": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Price",
+    "Agency channel"
+   ],
+   "weaknesses": [
+    "Generic"
+   ],
+   "how_locke_wins": [
+    "Persona and reasoning"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "Funding estimated.",
+   "sources": [
+    "https://www.myaifrontdesk.com"
+   ],
+   "pos": [
+    15,
+    25
+   ],
+   "partner_potential": "Low",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "dialzara",
+   "name": "Dialzara",
+   "short": "Dialzara",
+   "url": "https://dialzara.com",
+   "ring": 3,
+   "category": "Vertical AI front desks",
+   "threat": "Low",
+   "tagline": "AI receptionist from $29/mo",
+   "founded": "2023",
+   "hq": "US",
+   "summary": "Bootstrapped AI receptionist from $29/mo: the bottom of the market.",
+   "what_they_sell": "AI phone answering.",
+   "buyer": "Solo and SMB owners.",
+   "industries": [
+    "Professional services"
+   ],
+   "channels": [
+    "Phone"
+   ],
+   "pricing": {
+    "summary": "From $29/mo.",
+    "entry": "$29/mo",
+    "model": "Monthly"
+   },
+   "funding": {
+    "total": "Bootstrapped",
+    "total_usd_m": null,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Bootstrapped",
+   "customers": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Price"
+   ],
+   "weaknesses": [
+    "Generic"
+   ],
+   "how_locke_wins": [
+    "Don't compete on price"
+   ],
+   "recent": "",
+   "watch": "",
+   "sources": [
+    "https://dialzara.com"
+   ],
+   "pos": [
+    12,
+    22
+   ],
+   "partner_potential": "Low",
+   "estimates": "",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "upfirst",
+   "name": "Upfirst",
+   "short": "Upfirst",
+   "url": "https://upfirst.ai",
+   "ring": 3,
+   "category": "Vertical AI front desks",
+   "threat": "Low",
+   "tagline": "AI answering service",
+   "founded": "2023",
+   "hq": "US",
+   "summary": "AI answering service ($24.95–$299.95/mo) used by 6,000+ businesses.",
+   "what_they_sell": "AI phone answering and messages.",
+   "buyer": "SMB owners.",
+   "industries": [
+    "Home services",
+    "Professional services",
+    "Legal"
+   ],
+   "channels": [
+    "Phone"
+   ],
+   "pricing": {
+    "summary": "$24.95–$299.95/mo.",
+    "entry": "$24.95/mo",
+    "model": "Monthly"
+   },
+   "funding": {
+    "total": "Not disclosed",
+    "total_usd_m": null,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Early",
+   "customers": "6,000+ businesses (company claim)",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Price",
+    "Volume"
+   ],
+   "weaknesses": [
+    "Generic"
+   ],
+   "how_locke_wins": [
+    "Persona and reasoning"
+   ],
+   "recent": "",
+   "watch": "",
+   "sources": [
+    "https://upfirst.ai"
+   ],
+   "pos": [
+    15,
+    25
+   ],
+   "partner_potential": "Low",
+   "estimates": "",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "sameday",
+   "name": "Sameday AI",
+   "short": "Sameday",
+   "url": "https://www.gosameday.com",
+   "ring": 3,
+   "category": "Vertical AI front desks",
+   "threat": "Low",
+   "tagline": "AI sales agent for home services",
+   "founded": "2023",
+   "hq": "US",
+   "summary": "AI phone agents that book jobs for HVAC, plumbing and electrical shops ($449/mo for 500 min; $789 for 1,000).",
+   "what_they_sell": "AI call answering and booking for home services.",
+   "buyer": "Home-service owners.",
+   "industries": [
+    "Home services"
+   ],
+   "channels": [
+    "Phone"
+   ],
+   "pricing": {
+    "summary": "$449/mo (500 min); $789/mo (1,000 min).",
+    "entry": "$449/mo",
+    "model": "Monthly minutes"
+   },
+   "funding": {
+    "total": "Not disclosed",
+    "total_usd_m": null,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Early",
+   "customers": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Booking integrations (ServiceTitan)"
+   ],
+   "weaknesses": [
+    "Phone only"
+   ],
+   "how_locke_wins": [
+    "The owner's know-how answering diagnostic questions"
+   ],
+   "recent": "",
+   "watch": "",
+   "sources": [
+    "https://www.gosameday.com"
+   ],
+   "pos": [
+    30,
+    35
+   ],
+   "partner_potential": "Low",
+   "estimates": "",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "avoca",
+   "name": "Avoca AI",
+   "short": "Avoca",
+   "url": "https://www.avoca.ai",
+   "ring": 3,
+   "category": "Vertical AI front desks",
+   "threat": "Low",
+   "tagline": "AI for home services",
+   "founded": "2023",
+   "hq": "New York, NY",
+   "summary": "AI call center for large home-service operators (HVAC, plumbing), integrated with ServiceTitan.",
+   "what_they_sell": "AI phone agents, booking, coaching.",
+   "buyer": "Home-service operators.",
+   "industries": [
+    "Home services"
+   ],
+   "channels": [
+    "Phone",
+    "SMS"
+   ],
+   "pricing": {
+    "summary": "Not published.",
+    "entry": "Custom",
+    "model": "Enterprise"
+   },
+   "funding": {
+    "total": "Venture-backed (amount not disclosed)",
+    "total_usd_m": null,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Series A (est.)",
+   "customers": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "ServiceTitan depth"
+   ],
+   "weaknesses": [
+    "Large operators only"
+   ],
+   "how_locke_wins": [
+    "Owner-led shops that sell on trust"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "Stage estimated.",
+   "sources": [
+    "https://www.avoca.ai"
+   ],
+   "pos": [
+    35,
+    45
+   ],
+   "partner_potential": "Low",
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI (ChatGPT, AgentKit, Realtime)",
+   "short": "OpenAI",
+   "url": "https://openai.com",
+   "ring": 4,
+   "category": "Big tech agent platforms",
+   "threat": "High",
+   "partner_potential": "Medium",
+   "tagline": "Build agents on frontier models",
+   "founded": "2015",
+   "hq": "San Francisco, CA",
+   "summary": "The gravity well. Every SMB owner already has ChatGPT, and custom GPTs, AgentKit and the Realtime voice API let anyone build a 'brain' cheaply. OpenAI does not sell a governed, done-with-you representative, but it frames buyer expectations ('why not just use ChatGPT?').",
+   "what_they_sell": "ChatGPT (incl. custom GPTs and business plans), Realtime voice API, AgentKit/Agents SDK.",
+   "buyer": "Everyone: consumers, developers, enterprises.",
+   "industries": [
+    "Horizontal"
+   ],
+   "channels": [
+    "Chat",
+    "Voice",
+    "API"
+   ],
+   "pricing": {
+    "summary": "ChatGPT Business ~$25–30/user/mo; API usage-based.",
+    "entry": "$0 (free tier)",
+    "model": "Subscription and usage"
+   },
+   "funding": {
+    "total": "~$180B+ (est.)",
+    "total_usd_m": null,
+    "latest": "$122B round at $852B (2026)",
+    "valuation": "$852B",
+    "investors": []
+   },
+   "stage": "Late-stage private",
+   "customers": "Hundreds of millions of weekly users",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Model quality and brand",
+    "Distribution"
+   ],
+   "weaknesses": [
+    "Not a governed representative of a specific person; no traceability standard; DIY"
+   ],
+   "how_locke_wins": [
+    "Answer 'why not ChatGPT?': Locke reasons only from your approved sources, shows its work, says what it is, and is accountable on your phone line and site"
+   ],
+   "recent": "",
+   "watch": "Packaged 'business agent' that answers a company's phone and site; Agent Builder was wound down after Nov 30, 2026.",
+   "estimates": "Total funding estimated.",
+   "sources": [
+    "https://openai.com/index/introducing-agentkit/"
+   ],
+   "pos": [
+    10,
+    30
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "google",
+   "name": "Google (Gemini, Customer Engagement Suite)",
+   "short": "Google",
+   "url": "https://cloud.google.com/solutions/customer-engagement-ai",
+   "ring": 4,
+   "category": "Big tech agent platforms",
+   "threat": "Medium",
+   "partner_potential": "Medium",
+   "tagline": "Conversational AI agents on Google Cloud",
+   "founded": "",
+   "hq": "",
+   "summary": "Google Cloud's Customer Engagement Suite and Gemini agents give enterprises a full AI contact-center stack. Relevant at the enterprise end (banks, telcos) where HSBC-scale buyers default to hyperscalers.",
+   "what_they_sell": "Conversational Agents, Agent Assist, CCaaS on Google Cloud; Gemini Enterprise.",
+   "buyer": "Enterprise IT and CX leaders.",
+   "industries": [
+    "Telecom",
+    "Retail",
+    "Financial services"
+   ],
+   "channels": [
+    "Voice",
+    "Chat",
+    "API"
+   ],
+   "pricing": {
+    "summary": "Usage-based (per session/minute).",
+    "entry": "Usage",
+    "model": "Usage"
+   },
+   "funding": {
+    "total": "Public (Alphabet)",
+    "total_usd_m": null,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Public",
+   "customers": "Thousands of enterprises",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Hyperscaler trust",
+    "Model and telephony stack"
+   ],
+   "weaknesses": [
+    "Toolkit for IT teams; no persona or reasoning-trace product"
+   ],
+   "how_locke_wins": [
+    "Locke as the governed persona layer on top of a client's chosen cloud"
+   ],
+   "recent": "",
+   "watch": "Bundled agent offers inside Workspace.",
+   "estimates": "",
+   "sources": [
+    "https://cloud.google.com/solutions/customer-engagement-ai"
+   ],
+   "pos": [
+    15,
+    60
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "microsoft",
+   "name": "Microsoft Copilot Studio",
+   "short": "Microsoft Copilot Studio",
+   "url": "https://www.microsoft.com/en-us/microsoft-copilot/microsoft-copilot-studio",
+   "ring": 4,
+   "category": "Big tech agent platforms",
+   "threat": "Medium",
+   "partner_potential": "Low",
+   "tagline": "Build agents for Microsoft 365 and the web",
+   "founded": "",
+   "hq": "",
+   "summary": "Low-code agent builder inside the Microsoft estate; IT departments at enterprise prospects will ask whether Copilot Studio can do it.",
+   "what_they_sell": "Copilot Studio agents, Dynamics 365 Contact Center.",
+   "buyer": "Enterprise IT.",
+   "industries": [
+    "Horizontal"
+   ],
+   "channels": [
+    "Chat",
+    "Voice",
+    "Teams"
+   ],
+   "pricing": {
+    "summary": "Message packs (~$200 per 25,000 messages/mo) or pay-as-you-go.",
+    "entry": "~$200/mo",
+    "model": "Message capacity"
+   },
+   "funding": {
+    "total": "Public (Microsoft)",
+    "total_usd_m": null,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Public",
+   "customers": "Enterprises worldwide",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Inside the M365 estate",
+    "Security credentials"
+   ],
+   "weaknesses": [
+    "Internal-facing bias; no persona"
+   ],
+   "how_locke_wins": [
+    "External-facing, person-led representative; Locke can sit beside Copilot internally"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "",
+   "sources": [
+    "https://www.microsoft.com/en-us/microsoft-copilot/microsoft-copilot-studio"
+   ],
+   "pos": [
+    15,
+    65
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "amazonconnect",
+   "name": "Amazon Connect",
+   "short": "Amazon Connect",
+   "url": "https://aws.amazon.com/connect/",
+   "ring": 4,
+   "category": "Contact-center suites",
+   "threat": "Low",
+   "partner_potential": "Medium",
+   "tagline": "AI-powered cloud contact center",
+   "founded": "",
+   "hq": "",
+   "summary": "AWS's pay-as-you-go contact center with generative AI self-service. Cheap telephony rails ($0.038/voice min) that also power many voice startups.",
+   "what_they_sell": "Cloud contact center, AI self-service, Lex bots.",
+   "buyer": "Enterprise contact-center leaders.",
+   "industries": [
+    "Horizontal"
+   ],
+   "channels": [
+    "Phone",
+    "Chat"
+   ],
+   "pricing": {
+    "summary": "$0.038/voice min; $0.01/chat message (AI features extra).",
+    "entry": "Usage",
+    "model": "Usage"
+   },
+   "funding": {
+    "total": "Public (Amazon)",
+    "total_usd_m": null,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Public",
+   "customers": "Thousands of contact centers",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Price",
+    "Scale"
+   ],
+   "weaknesses": [
+    "Builder-heavy"
+   ],
+   "how_locke_wins": [
+    "Not a direct fight; potential telephony rail"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "",
+   "sources": [
+    "https://aws.amazon.com/connect/pricing/"
+   ],
+   "pos": [
+    15,
+    50
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "agentforce",
+   "name": "Salesforce Agentforce",
+   "short": "Salesforce Agentforce",
+   "url": "https://www.salesforce.com/agentforce/",
+   "ring": 4,
+   "category": "Contact-center suites",
+   "threat": "Medium",
+   "partner_potential": "Low",
+   "tagline": "Digital labor platform",
+   "founded": "",
+   "hq": "",
+   "summary": "Salesforce's agent platform, sold into its CRM base at $2 per conversation or credit packs. Enterprise prospects running Salesforce will see Agentforce as the default.",
+   "what_they_sell": "Service, sales and marketing agents grounded in Salesforce data.",
+   "buyer": "Salesforce customers (enterprise and mid-market).",
+   "industries": [
+    "Financial services",
+    "Retail",
+    "Insurance"
+   ],
+   "channels": [
+    "Chat",
+    "Voice",
+    "Email"
+   ],
+   "pricing": {
+    "summary": "$2/conversation; Flex Credits $500 per 100k; $125/user add-ons.",
+    "entry": "$500",
+    "model": "Credits/usage"
+   },
+   "funding": {
+    "total": "Public (Salesforce)",
+    "total_usd_m": null,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Public",
+   "customers": "Thousands of Agentforce deals (company)",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "CRM data",
+    "Enterprise relationships"
+   ],
+   "weaknesses": [
+    "Expensive, complex; no persona"
+   ],
+   "how_locke_wins": [
+    "Integrate as a CRM destination; position Locke as the face and voice clients actually see"
+   ],
+   "recent": "",
+   "watch": "Agentforce for SMB bundles.",
+   "estimates": "",
+   "sources": [
+    "https://www.salesforce.com/agentforce/pricing/"
+   ],
+   "pos": [
+    20,
+    70
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "zendesk",
+   "name": "Zendesk AI agents",
+   "short": "Zendesk AI agents",
+   "url": "https://www.zendesk.com/service/ai/",
+   "ring": 4,
+   "category": "Contact-center suites",
+   "threat": "Low",
+   "partner_potential": "Low",
+   "tagline": "AI agents for customer service",
+   "founded": "",
+   "hq": "",
+   "summary": "Help-desk incumbent charging per automated resolution ($1.50 committed / $2.00 pay-as-you-go). Sets the outcome-based price anchor for service AI.",
+   "what_they_sell": "AI agents, copilots, ticketing.",
+   "buyer": "Support leaders.",
+   "industries": [
+    "Horizontal"
+   ],
+   "channels": [
+    "Chat",
+    "Email",
+    "Voice"
+   ],
+   "pricing": {
+    "summary": "$1.50–$2.00 per automated resolution on top of seats.",
+    "entry": "Per resolution",
+    "model": "Outcome-based"
+   },
+   "funding": {
+    "total": "Private (PE-owned)",
+    "total_usd_m": null,
+    "latest": "Taken private 2022 (~$10.2B)",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Private equity",
+   "customers": "100,000+ customers",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Installed base"
+   ],
+   "weaknesses": [
+    "Ticket deflection, not persona"
+   ],
+   "how_locke_wins": [
+    "Not head-on"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "",
+   "sources": [
+    "https://www.zendesk.com/pricing/"
+   ],
+   "pos": [
+    25,
+    55
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "genesys",
+   "name": "Genesys Cloud CX",
+   "short": "Genesys Cloud CX",
+   "url": "https://www.genesys.com",
+   "ring": 4,
+   "category": "Contact-center suites",
+   "threat": "Low",
+   "partner_potential": "Low",
+   "tagline": "AI-powered experience orchestration",
+   "founded": "",
+   "hq": "",
+   "summary": "~$3B-revenue contact-center leader with 7,500+ cloud orgs; AI bundled into CX tiers ($75+/user).",
+   "what_they_sell": "Cloud contact center with AI agents.",
+   "buyer": "Enterprise contact centers.",
+   "industries": [
+    "Horizontal"
+   ],
+   "channels": [
+    "Phone",
+    "Chat"
+   ],
+   "pricing": {
+    "summary": "CX tiers from ~$75/user/mo.",
+    "entry": "$75/user",
+    "model": "Per seat"
+   },
+   "funding": {
+    "total": "Private",
+    "total_usd_m": null,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Private",
+   "customers": "7,500+ orgs",
+   "revenue": "~$3B",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Enterprise depth"
+   ],
+   "weaknesses": [
+    "Heavy"
+   ],
+   "how_locke_wins": [
+    "Not head-on"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "",
+   "sources": [
+    "https://www.genesys.com/pricing"
+   ],
+   "pos": [
+    25,
+    65
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "nice",
+   "name": "NICE (with Cognigy)",
+   "short": "NICE",
+   "url": "https://www.nice.com",
+   "ring": 4,
+   "category": "Contact-center suites",
+   "threat": "Low",
+   "partner_potential": "Low",
+   "tagline": "CX AI platform",
+   "founded": "",
+   "hq": "",
+   "summary": "NICE bought Cognigy (2025) to add conversational AI agents to its CXone contact-center suite. Signals consolidation: enterprise voice-agent startups get absorbed by suites.",
+   "what_they_sell": "CXone, Cognigy AI agents.",
+   "buyer": "Enterprise contact centers.",
+   "industries": [
+    "Horizontal"
+   ],
+   "channels": [
+    "Phone",
+    "Chat"
+   ],
+   "pricing": {
+    "summary": "Enterprise.",
+    "entry": "Custom",
+    "model": "Enterprise"
+   },
+   "funding": {
+    "total": "Public (NICE)",
+    "total_usd_m": null,
+    "latest": "Acquired Cognigy (~$955M, 2025)",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Public",
+   "customers": "Thousands of contact centers",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Enterprise reach"
+   ],
+   "weaknesses": [
+    "Heavy"
+   ],
+   "how_locke_wins": [
+    "Not head-on"
+   ],
+   "recent": "",
+   "watch": "Further AI agent M&A.",
+   "estimates": "",
+   "sources": [
+    "https://www.nice.com"
+   ],
+   "pos": [
+    25,
+    70
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "chatbase",
+   "name": "Chatbase",
+   "short": "Chatbase",
+   "url": "https://www.chatbase.co",
+   "ring": 4,
+   "category": "Chatbot builders",
+   "threat": "Medium",
+   "partner_potential": "Low",
+   "tagline": "Custom ChatGPT for your website",
+   "founded": "",
+   "hq": "",
+   "summary": "Train a chatbot on your docs in minutes for $40–$500/mo; 10,000+ businesses. The DIY alternative an SMB owner will try before Locke.",
+   "what_they_sell": "Website chat agents trained on business content, with actions.",
+   "buyer": "SMB owners and marketers.",
+   "industries": [
+    "Horizontal"
+   ],
+   "channels": [
+    "Chat"
+   ],
+   "pricing": {
+    "summary": "Free / $40 / $150 / $500 per month.",
+    "entry": "$40/mo",
+    "model": "Monthly"
+   },
+   "funding": {
+    "total": "Bootstrapped",
+    "total_usd_m": null,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Bootstrapped",
+   "customers": "10,000+ businesses",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Fast and cheap"
+   ],
+   "weaknesses": [
+    "Text only, no persona, weak governance"
+   ],
+   "how_locke_wins": [
+    "Same speed, but with your face, voice, phone and traceability"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "",
+   "sources": [
+    "https://www.chatbase.co/pricing"
+   ],
+   "pos": [
+    15,
+    35
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "botpress",
+   "name": "Botpress / Voiceflow",
+   "short": "Botpress/Voiceflow",
+   "url": "https://botpress.com",
+   "ring": 4,
+   "category": "Chatbot builders",
+   "threat": "Low",
+   "partner_potential": "Medium",
+   "tagline": "Agent builders for teams and agencies",
+   "founded": "",
+   "hq": "",
+   "summary": "Developer- and agency-oriented agent builders; the toolkit agencies use to deliver custom bots that compete with Locke's done-with-you build.",
+   "what_they_sell": "Visual agent builders, LLM orchestration.",
+   "buyer": "Agencies and product teams.",
+   "industries": [
+    "Horizontal"
+   ],
+   "channels": [
+    "Chat",
+    "Voice"
+   ],
+   "pricing": {
+    "summary": "Free tiers; paid from ~$50–$500/mo.",
+    "entry": "~$50/mo",
+    "model": "Subscription"
+   },
+   "funding": {
+    "total": "Venture-backed",
+    "total_usd_m": null,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Series B (est.)",
+   "customers": "Thousands of teams",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Flexibility"
+   ],
+   "weaknesses": [
+    "DIY"
+   ],
+   "how_locke_wins": [
+    "Agencies could resell Locke instead"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "Stage estimated.",
+   "sources": [
+    "https://botpress.com/pricing",
+    "https://www.voiceflow.com/pricing"
+   ],
+   "pos": [
+    10,
+    40
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "simli",
+   "name": "Simli",
+   "short": "Simli",
+   "url": "https://www.simli.com",
+   "ring": 4,
+   "category": "Face and voice building blocks",
+   "threat": "Low",
+   "partner_potential": "High",
+   "tagline": "Real-time AI faces for developers",
+   "founded": "",
+   "hq": "",
+   "summary": "Low-latency face API for real-time avatars; a component Locke could use or that rivals use to bolt a face onto a voice agent.",
+   "what_they_sell": "Real-time lip-synced avatar API.",
+   "buyer": "Developers.",
+   "industries": [
+    "Horizontal"
+   ],
+   "channels": [
+    "API"
+   ],
+   "pricing": {
+    "summary": "Usage-based per minute.",
+    "entry": "Usage",
+    "model": "Usage"
+   },
+   "funding": {
+    "total": "Seed",
+    "total_usd_m": null,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Seed",
+   "customers": "Developers",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Latency",
+    "Price"
+   ],
+   "weaknesses": [
+    "Component only"
+   ],
+   "how_locke_wins": [
+    "Partner candidate"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "",
+   "sources": [
+    "https://www.simli.com"
+   ],
+   "pos": [
+    5,
+    30
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "lemonslice",
+   "name": "LemonSlice",
+   "short": "LemonSlice",
+   "url": "https://lemonslice.com",
+   "ring": 4,
+   "category": "Face and voice building blocks",
+   "threat": "Low",
+   "partner_potential": "Medium",
+   "tagline": "Interactive video avatars",
+   "founded": "",
+   "hq": "",
+   "summary": "Real-time video avatar model and API; another face layer for voice agents.",
+   "what_they_sell": "Avatar video model/API.",
+   "buyer": "Developers.",
+   "industries": [
+    "Horizontal"
+   ],
+   "channels": [
+    "API"
+   ],
+   "pricing": {
+    "summary": "Usage-based.",
+    "entry": "Usage",
+    "model": "Usage"
+   },
+   "funding": {
+    "total": "Seed",
+    "total_usd_m": null,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Seed",
+   "customers": "Developers",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Expressive faces"
+   ],
+   "weaknesses": [
+    "Component"
+   ],
+   "how_locke_wins": [
+    "Partner candidate"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "",
+   "sources": [
+    "https://lemonslice.com"
+   ],
+   "pos": [
+    5,
+    28
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "beyondpresence",
+   "name": "Beyond Presence",
+   "short": "Beyond Presence",
+   "url": "https://www.beyondpresence.ai",
+   "ring": 4,
+   "category": "Face and voice building blocks",
+   "threat": "Low",
+   "partner_potential": "Medium",
+   "tagline": "Hyper-realistic conversational avatars",
+   "founded": "",
+   "hq": "",
+   "summary": "Real-time avatar agents for sales and support, with an API. Face layer and light competitor.",
+   "what_they_sell": "Conversational video avatars.",
+   "buyer": "Developers and enterprises.",
+   "industries": [
+    "Horizontal"
+   ],
+   "channels": [
+    "Video",
+    "API"
+   ],
+   "pricing": {
+    "summary": "Usage-based.",
+    "entry": "Usage",
+    "model": "Usage"
+   },
+   "funding": {
+    "total": "Seed",
+    "total_usd_m": null,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Seed",
+   "customers": "Not disclosed",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Realism"
+   ],
+   "weaknesses": [
+    "Component"
+   ],
+   "how_locke_wins": [
+    "Partner candidate"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "",
+   "sources": [
+    "https://www.beyondpresence.ai"
+   ],
+   "pos": [
+    10,
+    32
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "akool",
+   "name": "Akool",
+   "short": "Akool",
+   "url": "https://akool.com",
+   "ring": 4,
+   "category": "Face and voice building blocks",
+   "threat": "Low",
+   "partner_potential": "Low",
+   "tagline": "AI video and streaming avatars",
+   "founded": "",
+   "hq": "",
+   "summary": "Face swap, video translation and streaming avatars; a creator/marketing tool with avatar APIs.",
+   "what_they_sell": "AI video, streaming avatars.",
+   "buyer": "Marketers and developers.",
+   "industries": [
+    "Marketing"
+   ],
+   "channels": [
+    "Video",
+    "API"
+   ],
+   "pricing": {
+    "summary": "From ~$21–$500/mo.",
+    "entry": "~$21/mo",
+    "model": "Subscription"
+   },
+   "funding": {
+    "total": "Venture-backed",
+    "total_usd_m": null,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Early growth",
+   "customers": "Not disclosed",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Breadth"
+   ],
+   "weaknesses": [
+    "Deepfake-adjacent reputation"
+   ],
+   "how_locke_wins": [
+    "Contrast with Locke Standard consent and disclosure"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "",
+   "sources": [
+    "https://akool.com/pricing"
+   ],
+   "pos": [
+    15,
+    20
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "deepgram",
+   "name": "Deepgram",
+   "short": "Deepgram",
+   "url": "https://deepgram.com",
+   "ring": 4,
+   "category": "Face and voice building blocks",
+   "threat": "Low",
+   "partner_potential": "Medium",
+   "tagline": "Voice AI platform (speech-to-text, TTS, agents)",
+   "founded": "",
+   "hq": "",
+   "summary": "Speech infrastructure with a voice-agent API (~$0.075/min). Cheap rails that lower the cost floor for every voice agent.",
+   "what_they_sell": "STT, TTS and Voice Agent API.",
+   "buyer": "Developers.",
+   "industries": [
+    "Horizontal"
+   ],
+   "channels": [
+    "API"
+   ],
+   "pricing": {
+    "summary": "Voice Agent API ~$0.075/min.",
+    "entry": "$0.075/min",
+    "model": "Usage"
+   },
+   "funding": {
+    "total": "~$86M+ (est.)",
+    "total_usd_m": 86,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Series B+",
+   "customers": "Thousands of developers",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Speed and cost"
+   ],
+   "weaknesses": [
+    "Component"
+   ],
+   "how_locke_wins": [
+    "Partner candidate"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "",
+   "sources": [
+    "https://deepgram.com/pricing"
+   ],
+   "pos": [
+    5,
+    35
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "credo",
+   "name": "Credo AI",
+   "short": "Credo AI",
+   "url": "https://www.credo.ai",
+   "ring": 4,
+   "category": "Trust and governance tooling",
+   "threat": "Low",
+   "partner_potential": "Medium",
+   "tagline": "AI governance platform",
+   "founded": "",
+   "hq": "",
+   "summary": "Enterprise AI governance (policy, risk, EU AI Act readiness). Not a competitor for buyers, but proof the 'governance' language is a category of its own and a possible certification partner.",
+   "what_they_sell": "AI governance, risk and compliance software.",
+   "buyer": "CISOs, CROs, AI governance leads.",
+   "industries": [
+    "Financial services",
+    "Enterprise"
+   ],
+   "channels": [
+    "Software"
+   ],
+   "pricing": {
+    "summary": "Enterprise.",
+    "entry": "Custom",
+    "model": "Enterprise"
+   },
+   "funding": {
+    "total": "$41.3M",
+    "total_usd_m": 41.3,
+    "latest": "Series B",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Series B",
+   "customers": "Fortune 500 customers",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Policy frameworks"
+   ],
+   "weaknesses": [
+    "Not a product a customer talks to"
+   ],
+   "how_locke_wins": [
+    "Map the Locke Standard to Credo/ISO 42001 controls for enterprise deals"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "",
+   "sources": [
+    "https://www.credo.ai"
+   ],
+   "pos": [
+    50,
+    98
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "arthur",
+   "name": "Arthur AI",
+   "short": "Arthur AI",
+   "url": "https://www.arthur.ai",
+   "ring": 4,
+   "category": "Trust and governance tooling",
+   "threat": "Low",
+   "partner_potential": "Low",
+   "tagline": "AI performance and guardrails",
+   "founded": "",
+   "hq": "",
+   "summary": "Monitoring and guardrails for LLM apps (Free / $60/mo / Enterprise).",
+   "what_they_sell": "Evaluation, monitoring, guardrails.",
+   "buyer": "ML teams.",
+   "industries": [
+    "Enterprise"
+   ],
+   "channels": [
+    "Software"
+   ],
+   "pricing": {
+    "summary": "Free; $60/mo; Enterprise.",
+    "entry": "$60/mo",
+    "model": "Subscription"
+   },
+   "funding": {
+    "total": "~$60M (est.)",
+    "total_usd_m": 60,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Series B",
+   "customers": "Not disclosed",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Tooling"
+   ],
+   "weaknesses": [
+    "Builder tool"
+   ],
+   "how_locke_wins": [
+    "Not a fight"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "Funding estimated.",
+   "sources": [
+    "https://www.arthur.ai"
+   ],
+   "pos": [
+    30,
+    95
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "holistic",
+   "name": "Holistic AI",
+   "short": "Holistic AI",
+   "url": "https://www.holisticai.com",
+   "ring": 4,
+   "category": "Trust and governance tooling",
+   "threat": "Low",
+   "partner_potential": "Low",
+   "tagline": "AI governance platform",
+   "founded": "",
+   "hq": "",
+   "summary": "AI governance and audit (EU AI Act). Same role as Credo.",
+   "what_they_sell": "AI governance and risk.",
+   "buyer": "Enterprise risk teams.",
+   "industries": [
+    "Enterprise"
+   ],
+   "channels": [
+    "Software"
+   ],
+   "pricing": {
+    "summary": "Enterprise.",
+    "entry": "Custom",
+    "model": "Enterprise"
+   },
+   "funding": {
+    "total": "$35M+",
+    "total_usd_m": 35,
+    "latest": "$35M (May 2024)",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Series A",
+   "customers": "Not disclosed",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Audit heritage"
+   ],
+   "weaknesses": [
+    "Not customer-facing"
+   ],
+   "how_locke_wins": [
+    "Possible audit partner"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "",
+   "sources": [
+    "https://www.holisticai.com"
+   ],
+   "pos": [
+    50,
+    97
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "vectara",
+   "name": "Vectara",
+   "short": "Vectara",
+   "url": "https://www.vectara.com",
+   "ring": 4,
+   "category": "Trust and governance tooling",
+   "threat": "Low",
+   "partner_potential": "Low",
+   "tagline": "Trusted RAG platform",
+   "founded": "",
+   "hq": "",
+   "summary": "Enterprise retrieval platform known for its Hallucination Leaderboard; sells 'grounded answers' to builders ($100K+/yr SaaS). The closest 'reasoning from approved sources' story at the infrastructure layer.",
+   "what_they_sell": "RAG-as-a-service with hallucination scoring.",
+   "buyer": "Enterprise builders.",
+   "industries": [
+    "Financial services",
+    "Legal"
+   ],
+   "channels": [
+    "API"
+   ],
+   "pricing": {
+    "summary": "$100K+/yr SaaS (enterprise).",
+    "entry": "$100K/yr",
+    "model": "Annual"
+   },
+   "funding": {
+    "total": "~$73M (est.)",
+    "total_usd_m": 73,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Series A",
+   "customers": "Not disclosed",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Grounding credibility"
+   ],
+   "weaknesses": [
+    "Infrastructure only"
+   ],
+   "how_locke_wins": [
+    "Cite independent leaderboards to back Locke's accuracy claims"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "Funding estimated.",
+   "sources": [
+    "https://www.vectara.com"
+   ],
+   "pos": [
+    25,
+    90
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "contextual",
+   "name": "Contextual AI",
+   "short": "Contextual AI",
+   "url": "https://contextual.ai",
+   "ring": 4,
+   "category": "Trust and governance tooling",
+   "threat": "Low",
+   "partner_potential": "Low",
+   "tagline": "Grounded AI agents for enterprises",
+   "founded": "",
+   "hq": "",
+   "summary": "RAG 2.0 platform from the original RAG researchers; $100M raised and an HSBC relationship. Relevant because Locke is also talking to HSBC.",
+   "what_they_sell": "Grounded enterprise agents and retrieval.",
+   "buyer": "Enterprise AI teams.",
+   "industries": [
+    "Financial services"
+   ],
+   "channels": [
+    "API"
+   ],
+   "pricing": {
+    "summary": "Enterprise.",
+    "entry": "Custom",
+    "model": "Enterprise"
+   },
+   "funding": {
+    "total": "$100M",
+    "total_usd_m": 100,
+    "latest": "$80M Series A (2024)",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Series A",
+   "customers": "HSBC, Qualcomm (company)",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Research pedigree",
+    "HSBC"
+   ],
+   "weaknesses": [
+    "Builder platform"
+   ],
+   "how_locke_wins": [
+    "At HSBC, Locke is the client-facing person-brain; Contextual is internal retrieval"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "",
+   "sources": [
+    "https://contextual.ai"
+   ],
+   "pos": [
+    25,
+    88
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "guardrails",
+   "name": "Guardrails AI (Harvey)",
+   "short": "Guardrails AI",
+   "url": "https://www.guardrailsai.com",
+   "ring": 4,
+   "category": "Trust and governance tooling",
+   "threat": "Low",
+   "partner_potential": "Low",
+   "tagline": "Open-source LLM guardrails",
+   "founded": "",
+   "hq": "",
+   "summary": "Open-source guardrail framework, acquired by legal AI leader Harvey (Sep 2026). Signals that trust tooling is being folded into vertical platforms.",
+   "what_they_sell": "Validators and guardrails for LLM output.",
+   "buyer": "Developers.",
+   "industries": [
+    "Legal"
+   ],
+   "channels": [
+    "Open source"
+   ],
+   "pricing": {
+    "summary": "Open source.",
+    "entry": "Free",
+    "model": "Open source"
+   },
+   "funding": {
+    "total": "Acquired",
+    "total_usd_m": null,
+    "latest": "Acquired by Harvey (Sep 2026)",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Acquired",
+   "customers": "Developers",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Open source"
+   ],
+   "weaknesses": [
+    "Now inside Harvey"
+   ],
+   "how_locke_wins": [
+    "Legal buyers will hear 'Harvey has guardrails'; Locke's are client-facing and visible"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "",
+   "sources": [
+    "https://www.guardrailsai.com"
+   ],
+   "pos": [
+    20,
+    92
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "galileo",
+   "name": "Galileo (Cisco / Splunk)",
+   "short": "Galileo",
+   "url": "https://www.galileo.ai",
+   "ring": 4,
+   "category": "Trust and governance tooling",
+   "threat": "Low",
+   "partner_potential": "Low",
+   "tagline": "AI reliability and observability",
+   "founded": "",
+   "hq": "",
+   "summary": "Agent evaluation and observability, acquired by Cisco (completed May 2026) into Splunk Agent Observability.",
+   "what_they_sell": "Evals and monitoring.",
+   "buyer": "Enterprise AI teams.",
+   "industries": [
+    "Enterprise"
+   ],
+   "channels": [
+    "Software"
+   ],
+   "pricing": {
+    "summary": "Enterprise.",
+    "entry": "Custom",
+    "model": "Enterprise"
+   },
+   "funding": {
+    "total": "Acquired",
+    "total_usd_m": null,
+    "latest": "Acquired by Cisco (May 2026)",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Acquired",
+   "customers": "Enterprises",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Cisco distribution"
+   ],
+   "weaknesses": [
+    "Builder tool"
+   ],
+   "how_locke_wins": [
+    "Not a fight"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "",
+   "sources": [
+    "https://www.galileo.ai"
+   ],
+   "pos": [
+    20,
+    93
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "lakera",
+   "name": "Lakera (Check Point)",
+   "short": "Lakera",
+   "url": "https://www.lakera.ai",
+   "ring": 4,
+   "category": "Trust and governance tooling",
+   "threat": "Low",
+   "partner_potential": "Low",
+   "tagline": "AI security",
+   "founded": "",
+   "hq": "",
+   "summary": "Prompt-injection and AI-security firewall, acquired by Check Point (2025).",
+   "what_they_sell": "AI security guardrails.",
+   "buyer": "CISOs.",
+   "industries": [
+    "Enterprise"
+   ],
+   "channels": [
+    "Software"
+   ],
+   "pricing": {
+    "summary": "Enterprise.",
+    "entry": "Custom",
+    "model": "Enterprise"
+   },
+   "funding": {
+    "total": "Acquired",
+    "total_usd_m": null,
+    "latest": "Acquired by Check Point (2025)",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Acquired",
+   "customers": "Enterprises",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Security"
+   ],
+   "weaknesses": [
+    "Not customer-facing"
+   ],
+   "how_locke_wins": [
+    "Cite security posture in enterprise deals"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "",
+   "sources": [
+    "https://www.lakera.ai"
+   ],
+   "pos": [
+    20,
+    94
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "maisa",
+   "name": "Maisa AI",
+   "short": "Maisa AI",
+   "url": "https://maisa.ai",
+   "ring": 4,
+   "category": "Trust and governance tooling",
+   "threat": "Medium",
+   "partner_potential": "Low",
+   "tagline": "Accountable AI agents",
+   "founded": "",
+   "hq": "",
+   "summary": "Raised a $25M seed (Creandum) to build 'accountable AI agents' that show their reasoning for enterprise back-office work. The closest echo of 'built to reason, not regurgitate' in the market, though aimed at operations, not representatives.",
+   "what_they_sell": "Agentic process automation with traceable reasoning ('Chain of Work').",
+   "buyer": "Enterprise operations.",
+   "industries": [
+    "Financial services",
+    "Enterprise"
+   ],
+   "channels": [
+    "Software"
+   ],
+   "pricing": {
+    "summary": "Enterprise.",
+    "entry": "Custom",
+    "model": "Enterprise"
+   },
+   "funding": {
+    "total": "$25M+",
+    "total_usd_m": 25,
+    "latest": "$25M seed (Creandum)",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Seed",
+   "customers": "Not disclosed",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Traceable reasoning narrative"
+   ],
+   "weaknesses": [
+    "Back office, not client-facing"
+   ],
+   "how_locke_wins": [
+    "Own 'reasoning you can see' for the client-facing representative before Maisa's language spreads"
+   ],
+   "recent": "",
+   "watch": "Maisa moving into customer-facing agents.",
+   "estimates": "",
+   "sources": [
+    "https://maisa.ai"
+   ],
+   "pos": [
+    30,
+    90
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "geniosai",
+   "name": "geniosAI",
+   "short": "geniosAI",
+   "url": "https://genios.ai",
+   "ring": 4,
+   "category": "Trust and governance tooling",
+   "threat": "Low",
+   "partner_potential": "Low",
+   "tagline": "Source-traced financial intelligence",
+   "founded": "",
+   "hq": "",
+   "summary": "$19.1M (Nov 2026, FactSet-led) for source-traced AI answers in finance. Another sign that 'traceable to source' is becoming table stakes in regulated industries.",
+   "what_they_sell": "Source-traced AI research for finance.",
+   "buyer": "Financial institutions.",
+   "industries": [
+    "Financial services"
+   ],
+   "channels": [
+    "Software"
+   ],
+   "pricing": {
+    "summary": "Enterprise.",
+    "entry": "Custom",
+    "model": "Enterprise"
+   },
+   "funding": {
+    "total": "$19.1M",
+    "total_usd_m": 19.1,
+    "latest": "$19.1M (Nov 2026, FactSet-led)",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Series A",
+   "customers": "Not disclosed",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "FactSet backing"
+   ],
+   "weaknesses": [
+    "Research tool"
+   ],
+   "how_locke_wins": [
+    "For financial-services prospects, Locke's traceability is client-facing"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "",
+   "sources": [
+    "https://genios.ai"
+   ],
+   "pos": [
+    35,
+    92
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "cresta",
+   "name": "Cresta",
+   "short": "Cresta",
+   "url": "https://cresta.com",
+   "ring": 4,
+   "category": "Contact-center suites",
+   "threat": "Low",
+   "partner_potential": "Low",
+   "tagline": "AI for contact centers",
+   "founded": "",
+   "hq": "",
+   "summary": "Real-time agent assist and AI agents for enterprise contact centers (>$270M raised).",
+   "what_they_sell": "Agent assist, QA, AI agents.",
+   "buyer": "Contact-center leaders.",
+   "industries": [
+    "Telecom",
+    "Insurance",
+    "Financial services"
+   ],
+   "channels": [
+    "Phone",
+    "Chat"
+   ],
+   "pricing": {
+    "summary": "Enterprise.",
+    "entry": "Custom",
+    "model": "Enterprise"
+   },
+   "funding": {
+    "total": ">$270M",
+    "total_usd_m": 270,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Series D",
+   "customers": "Enterprises",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Contact-center depth"
+   ],
+   "weaknesses": [
+    "Not persona-led"
+   ],
+   "how_locke_wins": [
+    "Not head-on"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "",
+   "sources": [
+    "https://cresta.com"
+   ],
+   "pos": [
+    30,
+    70
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "ruby",
+   "name": "Ruby Receptionists",
+   "short": "Ruby Receptionists",
+   "url": "https://www.ruby.com",
+   "ring": 4,
+   "category": "Status quo",
+   "threat": "Medium",
+   "partner_potential": "Low",
+   "tagline": "Live virtual receptionists",
+   "founded": "",
+   "hq": "",
+   "summary": "The premium human answering service (from ~$250/mo for 50 minutes) used by 15,000+ small businesses, many of them law firms. Ruby's customers already pay for a 'voice of the business' and are the easiest switch story for Locke.",
+   "what_they_sell": "Live receptionists, chat, AI-assisted features.",
+   "buyer": "SMB owners and law firms.",
+   "industries": [
+    "Legal",
+    "Professional services"
+   ],
+   "channels": [
+    "Phone",
+    "Chat"
+   ],
+   "pricing": {
+    "summary": "From ~$250/mo for 50 minutes.",
+    "entry": "~$250/mo",
+    "model": "Monthly minutes"
+   },
+   "funding": {
+    "total": "PE-backed (Updata, 2019)",
+    "total_usd_m": null,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "PE-backed",
+   "customers": "15,000+ businesses",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Human warmth",
+    "Trust"
+   ],
+   "weaknesses": [
+    "Expensive per minute; humans don't know the business deeply"
+   ],
+   "how_locke_wins": [
+    "Same warmth, every channel, 24/7, answers from the owner's knowledge, at lower cost per conversation"
+   ],
+   "recent": "",
+   "watch": "Ruby adding AI receptionists.",
+   "estimates": "",
+   "sources": [
+    "https://www.ruby.com/pricing"
+   ],
+   "pos": [
+    70,
+    55
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "answerconnect",
+   "name": "AnswerConnect and other answering services",
+   "short": "Answering services",
+   "url": "https://www.answerconnect.com",
+   "ring": 4,
+   "category": "Status quo",
+   "threat": "Medium",
+   "partner_potential": "Low",
+   "tagline": "24/7 live answering",
+   "founded": "",
+   "hq": "",
+   "summary": "Human answering services (AnswerConnect, PATLive, Abby Connect). Hundreds of thousands of SMBs use them; they are the budget Locke replaces.",
+   "what_they_sell": "Live answering, intake, scheduling.",
+   "buyer": "SMB owners.",
+   "industries": [
+    "Legal",
+    "Home services",
+    "Healthcare"
+   ],
+   "channels": [
+    "Phone",
+    "Chat"
+   ],
+   "pricing": {
+    "summary": "~$350/mo for 200 minutes (est.).",
+    "entry": "~$350/mo (est.)",
+    "model": "Monthly minutes"
+   },
+   "funding": {
+    "total": "Private",
+    "total_usd_m": null,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Private",
+   "customers": "Tens of thousands of businesses",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Human"
+   ],
+   "weaknesses": [
+    "Scripted; per-minute cost"
+   ],
+   "how_locke_wins": [
+    "ROI calculator vs. per-minute bills"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "Pricing estimated.",
+   "sources": [
+    "https://www.answerconnect.com"
+   ],
+   "pos": [
+    70,
+    50
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "bpo",
+   "name": "Offshore BPO and virtual assistants",
+   "short": "Offshore BPO",
+   "url": "",
+   "ring": 4,
+   "category": "Status quo",
+   "threat": "Medium",
+   "partner_potential": "Low",
+   "tagline": "People answering for you",
+   "founded": "",
+   "hq": "",
+   "summary": "Offshore call centers and virtual assistants (Philippines, LatAm) at $8–$15/hour. The real alternative for mid-size firms; Locke must beat it on quality and accountability, not just cost.",
+   "what_they_sell": "Outsourced agents and VAs.",
+   "buyer": "Mid-size businesses and enterprises.",
+   "industries": [
+    "Insurance",
+    "Real estate",
+    "Home services"
+   ],
+   "channels": [
+    "Phone",
+    "Chat",
+    "Email"
+   ],
+   "pricing": {
+    "summary": "~$8–$15/hour per agent (est.).",
+    "entry": "~$8/hr (est.)",
+    "model": "Hourly"
+   },
+   "funding": {
+    "total": "n/a",
+    "total_usd_m": null,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "n/a",
+   "customers": "Huge",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Flexible humans"
+   ],
+   "weaknesses": [
+    "Training, turnover, accent and quality concerns"
+   ],
+   "how_locke_wins": [
+    "A brain that never forgets training and is traceable"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "Hourly ranges are market estimates.",
+   "sources": [],
+   "pos": [
+    75,
+    35
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "inhouse",
+   "name": "Hiring in-house staff",
+   "short": "In-house staff",
+   "url": "",
+   "ring": 4,
+   "category": "Status quo",
+   "threat": "High",
+   "partner_potential": "Low",
+   "tagline": "Hire another person",
+   "founded": "",
+   "hq": "",
+   "summary": "The most common competitor: do nothing, or hire a receptionist, associate or assistant (~$40–$60K/yr fully loaded for front desk). Every Locke sale is first a 'why not hire someone?' decision.",
+   "what_they_sell": "A person.",
+   "buyer": "Every owner.",
+   "industries": [
+    "All"
+   ],
+   "channels": [
+    "Phone",
+    "Email",
+    "In person"
+   ],
+   "pricing": {
+    "summary": "~$3,500–$5,000/mo fully loaded (est.).",
+    "entry": "~$3,500/mo (est.)",
+    "model": "Salary"
+   },
+   "funding": {
+    "total": "n/a",
+    "total_usd_m": null,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "n/a",
+   "customers": "Everyone",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Judgment, relationships"
+   ],
+   "weaknesses": [
+    "Cost, coverage gaps, turnover, can't clone the founder"
+   ],
+   "how_locke_wins": [
+    "Locke extends your best person; it does not replace them",
+    "Coverage at 2 a.m., in 30 languages, with the founder's knowledge"
+   ],
+   "recent": "",
+   "watch": "",
+   "estimates": "Salary ranges are market estimates.",
+   "sources": [],
+   "pos": [
+    90,
+    50
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  },
+  {
+   "id": "storyfile",
+   "name": "StoryFile and Timeless",
+   "short": "StoryFile/Timeless",
+   "url": "https://storyfile.com",
+   "ring": 4,
+   "category": "Face and voice building blocks",
+   "threat": "Low",
+   "partner_potential": "Low",
+   "tagline": "Conversational video of real people",
+   "founded": "",
+   "hq": "",
+   "summary": "Pre-recorded conversational video of real people (museums, legacy); Timeless AI offers conversations with historical figures ($59.99/mo Pro). Shows public interest in talking to a person's likeness, and the consent questions it raises.",
+   "what_they_sell": "Conversational video archives; AI likeness chat.",
+   "buyer": "Museums, families, educators.",
+   "industries": [
+    "Education",
+    "Legacy"
+   ],
+   "channels": [
+    "Video"
+   ],
+   "pricing": {
+    "summary": "Timeless Pro $59.99/mo; StoryFile custom.",
+    "entry": "$59.99/mo",
+    "model": "Subscription"
+   },
+   "funding": {
+    "total": "Not disclosed",
+    "total_usd_m": null,
+    "latest": "",
+    "valuation": "",
+    "investors": []
+   },
+   "stage": "Restructured",
+   "customers": "Not disclosed",
+   "revenue": "Not disclosed",
+   "compliance": "Not disclosed.",
+   "governance": "Not disclosed.",
+   "strengths": [
+    "Emotional use cases"
+   ],
+   "weaknesses": [
+    "Narrow, fragile businesses (HereAfter AI reportedly shut down Jul 2026)"
+   ],
+   "how_locke_wins": [
+    "Locke's consent and governance standard for likeness"
+   ],
+   "recent": "",
+   "watch": "StoryFile Digital Likeness Directive (Jul 2026).",
+   "estimates": "",
+   "sources": [
+    "https://storyfile.com"
+   ],
+   "pos": [
+    70,
+    60
+   ],
+   "notable_customers": [],
+   "employees": "Not disclosed",
+   "verified": "2026-12-11"
+  }
+ ]
+}
