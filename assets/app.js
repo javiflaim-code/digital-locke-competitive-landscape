@@ -25,16 +25,7 @@ const logo = (c, size = 56) => `<div class="logo" style="width:${size}px;height:
 const byId = (id) => state.comps.find((c) => c.id === id);
 const link = (c) => `<a href="#/c/${c.id}">${esc(c.name)}</a>`;
 
-const isInternal = () => new URLSearchParams(location.search).get('bls') === 'internal' || sessionStorage.getItem('bls') === 'internal';
-
-function internal() {
-  const n = state.site.internal;
-  $app.innerHTML = `<div class="callout warn"><strong>Internal.</strong> ${t(n.intro)}</div><h1>${esc(n.title)}</h1>${list(n.notes)}`;
-}
-
 async function load() {
-  if (new URLSearchParams(location.search).get('bls') === 'internal') sessionStorage.setItem('bls', 'internal');
-  if (isInternal()) { const a = document.createElement('a'); a.href = '#/internal'; a.dataset.route = 'internal'; a.textContent = 'Internal'; a.className = 'internal-link'; document.getElementById('nav').appendChild(a); }
   const [site, comps, inds] = await Promise.all(['site', 'competitors', 'industries'].map((f) => fetch(`/data/${f}.json`, { cache: 'no-store' }).then((r) => r.json())));
   state.site = site; state.comps = comps.competitors; state.inds = inds.industries;
   document.getElementById('updated').textContent = `Last updated ${site.updated}`;
@@ -46,7 +37,7 @@ function route() {
   const [page, id] = h.split('/');
   document.querySelectorAll('#nav a').forEach((a) => a.classList.toggle('active', a.dataset.route === (page || 'home') || (page === 'c' && a.dataset.route === 'competitors') || (page === 'i' && a.dataset.route === 'industries')));
   document.getElementById('nav').classList.remove('open');
-  const views = { '': home, home, rings, competitors, c: profile, compare, industries, i: industry, plan, sources, internal: isInternal() ? internal : home };
+  const views = { '': home, home, rings, competitors, c: profile, compare, industries, i: industry, plan, sources, };
   (views[page] || home)(id);
   window.scrollTo(0, 0);
 }

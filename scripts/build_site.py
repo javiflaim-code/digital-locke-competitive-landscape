@@ -17,7 +17,7 @@ site = {
   "The Locke Standard: answers from the org's own brain, governed by the org, says what it is, traceable to source",
   "One brain across phone, video, chat, social and ads (endpoint-agnostic)",
   "Done-with-you build for owners who will never configure a developer platform",
-  "Lighthouse proof across very different buyers (Say It Now, Lathallan School, an auto shop, a Liberty Global executive brain)"
+  "Lighthouse proof across very different buyers (Say It Now, Lathallan School, an auto shop, a telecom CEO brain)"
  ],
  "gaps": [
   "Scale and capital: ElevenLabs, Tavus, HeyGen, Podium and EliseAI outspend Locke by 10–100x",
@@ -98,7 +98,7 @@ site = {
  "waves": [
   {"name": "Wave 1 · Now to Q1 2027", "why": "Person-led businesses with a thin or scripted competitive field and clear compliance stakes.", "industries": ["Insurance agencies", "Law firms", "Real estate agents and teams", "Founders and professional services"]},
   {"name": "Wave 2 · Q2 2027", "why": "Proven by lighthouses or reachable through Blue Lion relationships; rivals are funded but persona-light.", "industries": ["Automotive dealers and shops", "Schools and admissions", "Health, wellness and fitness", "Home services"]},
-  {"name": "Wave 3 · Enterprise, H2 2027", "why": "Larger deals that need SOC 2 Type 2 and references from Waves 1–2.", "industries": ["Banks and wealth (HSBC path)", "Brands and spokespeople", "Healthcare (watch only)"]}
+  {"name": "Wave 3 · Enterprise, H2 2027", "why": "Larger deals that need SOC 2 Type 2 and references from Waves 1–2.", "industries": ["Banks and wealth", "Brands and spokespeople", "Healthcare (watch only)"]}
  ],
  "phases": [
   {"when": "Days 1–30", "title": "Sharpen the story", "items": ["Rewrite the site around 'the reasoning representative' and the Locke Standard", "Build the 'show its work' demo moment", "Four Wave 1 starter brains and demo scripts", "ROI calculator vs. hiring, answering services and AI receptionists", "Set self-serve pricing and packaging"]},

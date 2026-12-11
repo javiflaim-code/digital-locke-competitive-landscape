@@ -718,8 +718,8 @@
    "id": "financial",
    "name": "Banks, wealth and financial advice",
    "tier": "Wave 3",
-   "group": "HSBC in talks",
-   "summary": "Regulated enterprise buyers who value traceability most, and where 'source-traced' AI (geniosAI, Contextual AI at HSBC, Vectara) and big platforms (Agentforce, Google) compete. Locke's angle is client-facing executive and advisor brains, not internal retrieval.",
+   "group": "Enterprise, regulated",
+   "summary": "Regulated enterprise buyers who value traceability most, and where 'source-traced' AI (geniosAI, Contextual AI, Vectara) and big platforms (Agentforce, Google) compete. Locke's angle is client-facing executive and advisor brains, not internal retrieval.",
    "buyer": "Heads of digital, private banking and wealth; marketing and communications for executives.",
    "pain": "Clients want expert answers; advisors are scarce; compliance must approve everything.",
    "guardrails": "FINRA/FCA communications rules, recordkeeping, model risk management, SOC 2 and ISO 42001 expectations.",
@@ -742,7 +742,7 @@
    "message": "**Accountable, traceable expertise on every client channel, approved by compliance.**",
    "proof": [
     "Traceability as a compliance feature",
-    "HSBC conversations (confidential)"
+    "Enterprise bank conversations under way"
    ],
    "objections": [
     {
@@ -759,7 +759,7 @@
    ],
    "sales": [
     {
-     "play": "HSBC path",
+     "play": "Bank pilot",
      "detail": "Executive brain pilot.",
      "owner": "Locke"
     }

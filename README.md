@@ -20,8 +20,8 @@ Copy an existing entry in `competitors.json`, give it a unique `id`, set `ring` 
 
 ## Access
 
-- Password protection is in `middleware.js` (HTTP Basic Auth). The password is the Vercel environment variable `SITE_PASSWORD`; any username works unless `SITE_USER` is set. Never commit the password.
-- The internal Blue Lion page appears only when the URL includes `?bls=internal` (it then stays on for that browser tab).
+- The site is public (no password) as of Dec 11, 2026. Anything in `/data` is readable by anyone with the link.
+- Blue Lion internal notes live in `research/internal-notes.md` in this private repo, not on the site.
 - Pages carry `noindex` headers.
 
 ## Local preview
