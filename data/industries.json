@@ -17,7 +17,8 @@
     "retell",
     "ruby",
     "bpo",
-    "inhouse"
+    "inhouse",
+    "infinitewatch"
    ],
    "competitor_notes": {
     "sonant": "Only purpose-built agency receptionist; seed stage; phone only; Applied Epic partnership. Chose insurance because AMS integrations create lock-in and the field was empty.",
@@ -110,7 +111,8 @@
     "https://www.sonant.ai",
     "https://www.liberateinc.com",
     "https://digitallocke.ai"
-   ]
+   ],
+   "launch_note": "Locke’s insurance page (Dec 21) leads with “Answer the coverage question before the first call” and is explicit that it never quotes, binds or recommends coverage. That matches E&O reality and still faces the thinnest field. Gaps: no AMS integration and no named agency proof. New to watch: insurer agents that negotiate with customers’ own AI agents (InfiniteWatch, Dec 17). Our read: make this the beachhead."
   },
   {
    "id": "legal",
@@ -122,6 +124,7 @@
    "pain": "Missed and after-hours calls lose cases (Smith.ai's report: most callers won't leave a voicemail); intake staff can't answer substantive questions; attorneys' time is spent repeating the same explanations.",
    "guardrails": "No legal advice or attorney–client relationship formation; state bar advertising and solicitation rules; confidentiality; conflicts. Disclose AI and route to intake.",
    "competitors": [
+    "clio",
     "smithai",
     "eve",
     "ruby",
@@ -212,7 +215,8 @@
    "sources": [
     "https://smith.ai/legal-intake-report",
     "https://www.eve.legal"
-   ]
+   ],
+   "launch_note": "Locke’s law page (Dec 21) focuses on intake and fee questions. Since our first pass, Clio built 24/7 intake agents into Clio Grow (scores leads, checks conflicts, books consults) and Litify added AI call intake, so intake alone is becoming a feature of the practice system. Win on the attorney’s own voice, thought leadership and the Standard, and hand off into Clio rather than compete with it."
   },
   {
    "id": "realestate",
@@ -224,6 +228,7 @@
    "pain": "Leads come at all hours across portals, social and phone; speed to lead decides the deal; agents repeat the same answers about process, neighborhoods and listings.",
    "guardrails": "Fair housing rules (no steering), TCPA for texting and calls, licensing disclosures, no legal or tax advice.",
    "competitors": [
+    "portalai",
     "ylopo",
     "structurely",
     "eliseai",
@@ -314,7 +319,8 @@
    "sources": [
     "https://www.ylopo.com",
     "https://www.eliseai.com"
-   ]
+   ],
+   "launch_note": "Locke’s real estate page (Dec 21) promises to be “the first conversation every buyer has.” That conversation is moving to Zillow, Redfin and Realtor.com apps inside ChatGPT and to brokerage AI (eXp MCP First). Target agents whose personal brand sells, and address fair housing questions explicitly; the page does not mention them today. Dr. Muddy’s brain handles it well when asked (“refuse steering, offer neutral facts, escalate”), so this is a copy fix, not a product gap."
   },
   {
    "id": "profservices",
@@ -333,7 +339,9 @@
     "tavus",
     "heygen",
     "personalai",
-    "sensay"
+    "sensay",
+    "twin1",
+    "pickmybrain"
    ],
    "competitor_notes": {
     "delphi": "Leader in expert 'digital minds' (2,000+ minds); creators and coaches; monetization focus.",
@@ -407,7 +415,8 @@
    "sources": [
     "https://www.delphi.ai",
     "https://steno.ai"
-   ]
+   ],
+   "launch_note": "Locke now splits this into “Professional services” (firms: “Make the first meeting count”) and “For a person” (experts and public figures). Firms face few direct rivals. Individuals face Delphi’s new network (Dec 10) and its done-with-you Immortal tier, plus Pickmybrain. Inside large firms, Twin1 ($20M) builds internal twins. Dr. Muddy’s brain on Delphi: the expert loses “control of context.”"
   },
   {
    "id": "automotive",
