@@ -40,7 +40,7 @@ function route() {
   const [page, id] = h.split('/');
   document.querySelectorAll('#nav a').forEach((a) => a.classList.toggle('active', a.dataset.route === (page || 'home') || (page === 'c' && a.dataset.route === 'competitors') || (page === 'i' && a.dataset.route === 'industries')));
   document.getElementById('nav').classList.remove('open');
-  const views = { '': home, home, launch, unique, rings, competitors, c: profile, compare, industries, i: industry, plan, sources, };
+  const views = { '': home, home, launch, unique, muddy, rings, competitors, c: profile, compare, industries, i: industry, plan, sources, };
   (views[page] || home)(id);
   window.scrollTo(0, 0);
 }
@@ -363,7 +363,7 @@ function launch() {
     <h2 id="l-news">Competitor moves worth noting</h2><p class="section-note">${t(L.news_intro)}</p>
     <div class="table-wrap" style="max-height:none"><table><thead><tr><th style="width:110px">Date</th><th>Who</th><th>What happened</th><th>Why it matters to Locke</th></tr></thead><tbody>
       ${L.news.map((r) => `<tr><td class="small">${esc(r.date)}</td><td><strong>${esc(r.who)}</strong><br><span class="small">${cn(r.id)}</span></td><td class="small">${t(r.what)} <a href="${esc(r.src)}" target="_blank" rel="noopener">Source ↗</a></td><td class="small">${t(r.so)}</td></tr>`).join('')}</tbody></table></div>
-    <p style="margin-top:18px"><a href="#/unique">Next: what makes Locke truly unique →</a></p>`;
+    <p style="margin-top:18px"><a href="#/unique">Next: what makes Locke truly unique →</a> · <a href="#/muddy">What Dr. Muddy's brain said →</a></p>`;
 }
 
 function unique() {
@@ -379,6 +379,20 @@ function unique() {
       <div class="card"><h3>Where Locke should not compete</h3>${list(U.dont)}</div>
       <div class="card"><h3>Why pay more</h3><p class="small">${t(U.price_link)}</p></div>
     </div>`;
+}
+
+function muddy() {
+  const M = state.site.muddy;
+  $app.innerHTML = `<div class="eyebrow">What the brain said · ${updBadge}</div><h1>${esc(M.headline)}</h1><p class="lede">${t(M.lede)}</p>
+    <h2>Six signals</h2>
+    <ol class="takeaways">${M.signals.map((x) => `<li><span class="tk">${esc(x.title)}</span>${t(x.body)}</li>`).join('')}</ol>
+    <h2>In its own words</h2>
+    <div class="table-wrap" style="max-height:none"><table><thead><tr><th style="width:24%">Topic</th><th>What the brain said</th></tr></thead><tbody>
+      ${M.quotes.map((r) => `<tr><td><strong>${esc(r.topic)}</strong></td><td>${t(r.q)}</td></tr>`).join('')}</tbody></table></div>
+    <h2>What to watch</h2>
+    <div class="grid g2">${M.watch.map((x) => `<div class="card"><h3>${esc(x.title)}</h3><p class="small">${t(x.body)}</p></div>`).join('')}</div>
+    <div class="callout upd-callout" style="margin-top:18px">${t(M.site_impact)}</div>
+    <p style="margin-top:18px"><a href="#/unique">See how this fits the Unique edge →</a></p>`;
 }
 
 window.addEventListener('hashchange', route);

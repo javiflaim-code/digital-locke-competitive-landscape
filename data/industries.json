@@ -320,7 +320,7 @@
     "https://www.ylopo.com",
     "https://www.eliseai.com"
    ],
-   "launch_note": "Locke’s real estate page (Dec 21) promises to be “the first conversation every buyer has.” That conversation is moving to Zillow, Redfin and Realtor.com apps inside ChatGPT and to brokerage AI (eXp MCP First). Target agents whose personal brand sells, and address fair housing questions explicitly; the page does not mention them today."
+   "launch_note": "Locke’s real estate page (Dec 21) promises to be “the first conversation every buyer has.” That conversation is moving to Zillow, Redfin and Realtor.com apps inside ChatGPT and to brokerage AI (eXp MCP First). Target agents whose personal brand sells, and address fair housing questions explicitly; the page does not mention them today. Dr. Muddy’s brain handles it well when asked (“refuse steering, offer neutral facts, escalate”), so this is a copy fix, not a product gap."
   },
   {
    "id": "profservices",
@@ -416,7 +416,7 @@
     "https://www.delphi.ai",
     "https://steno.ai"
    ],
-   "launch_note": "Locke now splits this into “Professional services” (firms: “Make the first meeting count”) and “For a person” (experts and public figures). Firms face few direct rivals. Individuals face Delphi’s new network (Dec 10) and its done-with-you Immortal tier, plus Pickmybrain. Inside large firms, Twin1 ($20M) builds internal twins."
+   "launch_note": "Locke now splits this into “Professional services” (firms: “Make the first meeting count”) and “For a person” (experts and public figures). Firms face few direct rivals. Individuals face Delphi’s new network (Dec 10) and its done-with-you Immortal tier, plus Pickmybrain. Inside large firms, Twin1 ($20M) builds internal twins. Dr. Muddy’s brain on Delphi: the expert loses “control of context.”"
   },
   {
    "id": "automotive",
