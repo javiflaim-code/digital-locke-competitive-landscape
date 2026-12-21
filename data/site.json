@@ -1,8 +1,8 @@
 {
- "updated": "December 11, 2026",
+ "updated": "December 21, 2026 (refreshed after Locke’s public launch)",
  "summary": {
   "headline": "Everyone can now give a business a face and a voice. Almost no one can give it a brain you can trust. That is Locke's lane.",
-  "lede": "We profiled 81 companies in four rings around Locke. Realistic avatars, cloned voices and AI receptionists are now cheap, well funded and crowded (ElevenLabs at $22B, Tavus, HeyGen, Retell, Podium, a dozen $29–$99 phone bots). What is still scarce is an AI representative that **reasons from an organization's own approved knowledge, shows its work, says what it is, and is accountable on every channel**. That is Adam's \"built to reason, not regurgitate\" and it is the position to own, before 'governed' and 'accountable' AI language (already used by GetVocal, Maisa and others) becomes generic.",
+  "lede": "We profiled 86 companies (81 on Dec 11, plus 5 added after Locke’s launch) in four rings around Locke. Realistic avatars, cloned voices and AI receptionists are now cheap, well funded and crowded (ElevenLabs at $22B, Tavus, HeyGen, Retell, Podium, a dozen $29–$99 phone bots). What is still scarce is an AI representative that **reasons from an organization's own approved knowledge, shows its work, says what it is, and is accountable on every channel**. That is Adam's \"built to reason, not regurgitate\" and it is the position to own, before 'governed' and 'accountable' AI language (already used by GetVocal, Maisa and others) becomes generic.",
   "takeaways": [
    {
     "title": "The face and voice are commodities; the brain is the product.",
@@ -22,7 +22,7 @@
    },
    {
     "title": "Price will be set by $29–$499 bots, not by Tavus.",
-    "body": "SMB owners see AI receptionists at $29–$299/mo and Podium at $399–$599. The planned self-serve tiers (~$199 / $499 / ~$900) are viable only if the $199 tier visibly does more (face, voice, every channel, the owner's own knowledge). The current $3,000/mo + $10K onboarding on the website should move to Enterprise only."
+    "body": "SMB owners see AI receptionists at $29–$299/mo and Podium at $399–$599. Locke launched at $199 / $450 / $900 (Dec 21), as recommended. **Updated Dec 21:** the entry tier works out to $0.80 a minute, so it must visibly do more than a bot (face, voice, the owner’s judgment, a handoff your team can act on), and minutes should give way to conversations or handoffs as the unit."
    },
    {
     "title": "Consolidation is underway; trust is being bought.",
@@ -34,14 +34,16 @@
    "The Locke Standard: answers from the org's own brain, governed by the org, says what it is, traceable to source",
    "One brain across phone, video, chat, social and ads (endpoint-agnostic)",
    "Done-with-you build for owners who will never configure a developer platform",
-   "Lighthouse proof across very different buyers (Say It Now, Lathallan School, an auto shop, a telecom CEO brain)"
+   "Lighthouse proof across very different buyers (Say It Now, Lathallan School, an auto shop, a telecom CEO brain)",
+   "**Updated Dec 21:** the only published standard with a certification that can be taken away, and a handoff card that shows judgment, not just a transcript"
   ],
   "gaps": [
    "Scale and capital: ElevenLabs, Tavus, HeyGen, Podium and EliseAI outspend Locke by 10–100x",
    "Integrations: vertical rivals plug into Applied Epic, Clio, ServiceTitan, Yardi and dealer CRMs on day one",
-   "Self-serve is still a waitlist; rivals sign up in five minutes",
+   "Self-serve opened by invitation on Dec 21 with a card-required trial; rivals sign up free in five minutes",
    "Certifications: SOC 2 Type 2 not until early 2027; D-ID has ISO 42001; Hippocratic publishes safety testing",
-   "Avatar skepticism: public sentiment on AI faces (especially in interviews) is negative, so the face must be optional and well judged"
+   "Avatar skepticism: public sentiment on AI faces (especially in interviews) is negative, so the face must be optional and well judged",
+   "**Updated Dec 21:** no published proof yet (all examples illustrative, empty Standard register, Terms and Privacy in review) and the homepage carried a noindex tag at launch"
   ],
   "moves": [
    {
@@ -109,19 +111,19 @@
  },
  "locke_pricing": [
   {
-   "source": "digitallocke.ai (today)",
-   "price": "$3,000/mo plus $10,000 onboarding",
-   "note": "An enterprise price on an SMB-facing site. Next to $29–$599 SMB tools it reads as expensive; move it under 'Enterprise' once self-serve launches."
+   "source": "digitallocke.ai/pricing (live Dec 21, 2026)",
+   "price": "Essential $199/mo (250 min) · Professional $450/mo (1,500 min) · Scale $900/mo (4,000 min). Overage $0.50 / $0.30 / $0.225 per min; $8 per processing hour past allowance.",
+   "note": "**Updated Dec 21.** Matches our recommended tiers. Per-minute metering invites comparison with voice APIs; consider pricing per conversation or handoff, and add annual plans."
   },
   {
-   "source": "Brain quote in circulation",
+   "source": "Locke Enterprise (live Dec 21, 2026)",
+   "price": "Onboarding Fee in installments plus Subscription Fee from go-live; usage in minutes; figures set with the client. Monthly rolling, no minimum, 60 days’ notice.",
+   "note": "**Updated Dec 21.** The earlier $3,000/mo + $10,000 figures are no longer on the pricing page, as we recommended."
+  },
+  {
+   "source": "Brain quote in circulation (pre-launch)",
    "price": "$7,500 build plus $250–$2,700/mo",
-   "note": "A sensible managed-build anchor for mid-market and personal brains (founders, executives, spokespeople)."
-  },
-  {
-   "source": "Planned self-serve (Adam, Nov 2026)",
-   "price": "~$199 / $499 / ~$900 per month; Enterprise bespoke. **TBD.**",
-   "note": "Competitive against Podium ($399–$599) and Delphi ($5K/yr) if the entry tier includes the owner's own brain on at least web and phone. Consider annual pricing and a usage cap rather than minutes."
+   "note": "Still a sensible managed-build anchor for executive and spokesperson brains."
   }
  ],
  "feature_matrix": {
@@ -163,7 +165,7 @@
    ],
    [
     "Shows the source / reasoning for each answer",
-    "yes",
+    "Owner-side (in the platform)",
     "no",
     "partial",
     "no",
@@ -235,7 +237,7 @@
    ],
    [
     "Self-serve signup today",
-    "no",
+    "By invitation from Dec 21",
     "yes",
     "yes",
     "yes",
@@ -247,7 +249,7 @@
    ],
    [
     "Vertical integrations (CRM, AMS, booking)",
-    "partial",
+    "no",
     "partial",
     "partial",
     "partial",
@@ -268,9 +270,33 @@
     "yes",
     "partial",
     "yes"
+   ],
+   [
+    "Public standard with revocable certification",
+    "yes",
+    "no",
+    "no",
+    "no",
+    "no",
+    "no",
+    "no",
+    "no",
+    "no"
+   ],
+   [
+    "Books appointments or takes actions",
+    "no",
+    "partial",
+    "partial",
+    "no",
+    "partial",
+    "yes",
+    "yes",
+    "yes",
+    "partial"
    ]
   ],
-  "note": "Based on public materials as of December 2026; confirm in demos before using in sales collateral."
+  "note": "Based on public materials; Locke column updated from digitallocke.ai on Dec 21, 2026. Confirm in demos before using in sales collateral."
  },
  "industries_intro": "We looked at Locke's target industries through the competitors' eyes: who is already selling there, why they chose it, which segment they serve, and how far they have penetrated. Industries where a buyer sells on a specific trusted person, and where no rival yet owns that story, come first.",
  "score_criteria": [
@@ -443,7 +469,8 @@
    "Monthly check of pricing pages for Tavus, Delphi, HeyGen, ElevenLabs, Podium, Smith.ai and the $29–$99 receptionists",
    "Track funding and M&A in voice agents and avatars (alerts on the 20 Ring 1–2 names)",
    "Watch for 'reasoning', 'accountable', 'governed' and 'traceable' in competitor messaging",
-   "Collect every competitor named in Locke sales calls; update threat ratings quarterly"
+   "Collect every competitor named in Locke sales calls; update threat ratings quarterly",
+   "**Added Dec 21:** monthly check of Clio Grow AI, Litify and Eve in legal; Delphi network and pricing; portal AI in real estate; agent-to-agent insurance (InfiniteWatch)"
   ],
   "metrics": [
    "Self-serve signups and trial-to-paid conversion",
@@ -482,5 +509,521 @@
    "Positioning placements and threat ratings are judgments",
    "Some 2026 figures come from single sources and should be re-verified before external use"
   ]
- }
+ },
+ "launch_banner": {
+  "date": "December 21, 2026",
+  "text": "Locke went public with self-serve pricing, four industry pages, a page for individuals and Locke Enterprise. We re-checked the field against it. New findings are marked **Updated Dec 21** across the site."
+ },
+ "launch": {
+  "headline": "Locke went public. Here is what changed, what it means, and what to fix next.",
+  "lede": "On December 21, 2026 digitallocke.ai relaunched with published self-serve prices, four industry pages, a page for individuals, Locke Enterprise, the Locke Standard and a live brain of Dr. Muddy. We compared the launch with our December 11 findings and re-checked the competitors it now meets head on. Everything on this page is new since December 11.",
+  "what_launched": [
+   {
+    "title": "One brain, every communication",
+    "body": "The pitch moved from “an AI representative with a face” to “Locke answers everyone the way your best person would.” Six use cases span outside and inside the company: communication before the first call, thought leadership, new client onboarding, client service, leadership access, and HR."
+   },
+   {
+    "title": "Self-serve pricing, by invitation",
+    "body": "Essential $199/mo (250 min), Professional $450/mo (1,500 min), Scale $900/mo (4,000 min). One brain, one avatar and all channels on every plan. Overage $0.50 / $0.30 / $0.225 a minute, plus $8 per processing hour past the allowance. 14-day trial with 30 minutes, card required. Opens to an invited group on Dec 21."
+   },
+   {
+    "title": "Enterprise without published figures",
+    "body": "The $3,000/mo + $10,000 onboarding figures are gone from the pricing page. Enterprise is now “an Onboarding Fee in installments and a Subscription Fee from go-live,” rolling monthly with no minimum and 60 days’ notice. Eight steps, including interviews with the client’s best people and a 30-day review against three agreed measures."
+   },
+   {
+    "title": "Four industries and “for a person”",
+    "body": "Insurance agencies, law firms, real estate and professional services, each with what it answers, what stays with your team, and an illustrative handoff card. A separate page targets people whose name is the brand (experts, creators, public figures) with a five-step self-serve build and identity check."
+   },
+   {
+    "title": "The Locke Standard, with teeth",
+    "body": "Four conditions (answers from the organization’s own brain, governed by it, says what it is, traceable to source), a certification that can be taken away for five named breaches, and a public register that “opens with the first certified holder.” It also lists what Locke will never claim: that it can’t be wrong, or any accuracy percentage."
+   },
+   {
+    "title": "Category comparison pages",
+    "body": "A brain versus live chat and chatbots, contact forms, booking links and answering services. Categories only, no named competitors."
+   }
+  ],
+  "scorecard_intro": "How the launch lines up with the moves we recommended on December 11.",
+  "scorecard": [
+   {
+    "rec": "Move $3,000/mo + $10K onboarding to Enterprise only",
+    "status": "Done",
+    "note": "Figures removed from the public pricing page; Enterprise is priced with the client."
+   },
+   {
+    "rec": "Self-serve tiers around $199 / $499 / $900",
+    "status": "Done",
+    "note": "$199 / $450 / $900. The middle tier came in under our anchor."
+   },
+   {
+    "rec": "Wave 1: insurance, law, real estate, founders and professional services",
+    "status": "Done",
+    "note": "Exactly the four industry pages plus “For a person.”"
+   },
+   {
+    "rec": "Publish the Locke Standard",
+    "status": "Done",
+    "note": "Went further than we suggested: revocable certification and a public register."
+   },
+   {
+    "rec": "Lead with outcomes, not the word “reasoning”",
+    "status": "Done",
+    "note": "“The way your best person would” replaces “built to reason.” Easier for an agency owner to repeat."
+   },
+   {
+    "rec": "Make “shows its work” visible",
+    "status": "Partly",
+    "note": "Each answer maps to its source, but only inside the Locke platform. The person asking never sees a source."
+   },
+   {
+    "rec": "Comparison pages vs. Smith.ai, Podium, Tavus, ChatGPT",
+    "status": "Partly",
+    "note": "Category pages exist, but not against AI receptionists, avatar platforms, digital minds or ChatGPT, which are what buyers actually compare."
+   },
+   {
+    "rec": "Face optional; handle avatar skepticism",
+    "status": "Partly",
+    "note": "“Prefer to type?” is offered on the demo, but every plan is sold as “1 brain, 1 avatar.”"
+   },
+   {
+    "rec": "Annual pricing; avoid per-minute metering",
+    "status": "Not yet",
+    "note": "Monthly only, metered in minutes and processing hours."
+   },
+   {
+    "rec": "ROI calculator vs. answering services and hiring",
+    "status": "Not yet",
+    "note": "The demo answer says “what that is worth depends on how many inquiries you get” and stops there."
+   },
+   {
+    "rec": "Case studies from lighthouses",
+    "status": "Not yet",
+    "note": "Every example is labeled illustrative. The Standard’s register is empty."
+   },
+   {
+    "rec": "Integrations with an AMS and Clio",
+    "status": "Not yet",
+    "note": "No integrations named. The handoff is a summary to your team."
+   },
+   {
+    "rec": "SOC 2 and trust documents",
+    "status": "Not yet",
+    "note": "Terms and Privacy Policy are “in final review.” SOC 2 still expected early 2027."
+   }
+  ],
+  "observations": [
+   {
+    "title": "The handoff card is the best thing on the site.",
+    "body": "Who / Asked / Told (with source) / Open / Next is concrete, specific to each industry, and shows judgment: “Asked whether a 20-year-old roof affects her options. Not in its approved sources, so it came to you.” That one line says more about Locke than any headline. It should be the hero of every sales conversation."
+   },
+   {
+    "title": "Locke now sells restraint.",
+    "body": "Each industry page lists what it will never do: quote, bind, give legal advice, book, commit. For regulated professions that is a genuine pitch (E&O, unauthorized practice of law). For a small business comparing Locke with an AI receptionist that books appointments and takes payments, it can read as doing less for more."
+   },
+   {
+    "title": "Per minute, Locke is priced like a face.",
+    "body": "Scale is $900 for 4,000 minutes ($0.225/min); Tavus Business is $975 for 4,000 minutes ($0.24/min) for the avatar alone. At the top tier Locke gives the brain, handoff and dashboard for the price of a face. At the entry tier the math flips: Essential works out to $0.80/min, more than double Tavus’s smallest plan, and it is the tier small businesses will try first."
+   },
+   {
+    "title": "The scope widened, and so did the competitive set.",
+    "body": "Leadership access and HR put Locke against internal knowledge tools (Microsoft Copilot, Glean, HR assistants) and Twin1, which raised $20M to give each professional a digital twin inside firms like Linklaters and Orrick. “For a person” puts Locke against Delphi’s new network. One homepage now competes in four markets."
+   },
+   {
+    "title": "“Brain” is the product noun, and it is not ownable on its own.",
+    "body": "Pickmybrain sells “Digital Brains” for experts (raised $2.1M), Delphi sells “Digital Minds,” Twin1 sells “digital twins.” The word works; the meaning Locke attaches to it (governed, certified, traceable) is what has to be owned."
+   },
+   {
+    "title": "The founders are now part of the product.",
+    "body": "Dr. Muddy’s background (mathematics at Cambridge, medicine, a neuroscience doctorate at UCL, Google DeepMind health) and Ethan Penner’s (pioneer of CMBS, first brain built) plus “Locke Lab” frame Locke as an applied lab, not another wrapper. No receptionist or avatar rival has that story. It needs published research to hold."
+   },
+   {
+    "title": "Enterprise terms are unusually buyer-friendly.",
+    "body": "Rolling monthly, no minimum, 60 days’ notice. Most enterprise AI agent vendors ask for annual commitments. Say it louder: it removes the biggest procurement objection."
+   },
+   {
+    "title": "The contact form is a free market-research tool.",
+    "body": "Visitors choose an intent: answering prospects, supporting clients, internal communications, executive communications, exploring, press/partnership/investment. Track the split weekly; it will show which of the six use cases has real pull before more is spent on all six."
+   }
+  ],
+  "critiques": [
+   {
+    "title": "Search engines are told to ignore the site.",
+    "body": "When we checked on Dec 21 the homepage carried a “noindex, nofollow” robots tag. If that is deliberate during the invitation phase, fine. If not, the launch is invisible to Google and to AI answer engines, which is where agencies and firms now look for vendors. Fix before any paid or PR push.",
+    "severity": "High"
+   },
+   {
+    "title": "No proof yet.",
+    "body": "Every conversation, dashboard and handoff is labeled illustrative; the Standard’s register is empty; Terms and Privacy are not published. For a company whose whole claim is trust, the first published case study and the first certified holder matter more than any feature.",
+    "severity": "High"
+   },
+   {
+    "title": "Self-serve is not self-serve yet.",
+    "body": "Invitation only, waitlist, card required for a 30-minute trial. Tavus, Delphi and Uare.ai start free in minutes. Fine for a controlled launch, but set a date to open it and say so.",
+    "severity": "Medium"
+   },
+   {
+    "title": "Per-minute pricing invites the wrong comparison.",
+    "body": "Minutes and “processing hours” are infrastructure words. They invite owners to compare Locke with $0.07/min voice APIs and $29 phone bots, and they charge more when a conversation goes well (a brain that “listens and asks what it needs to” runs longer). Price what the owner values: conversations handled, or handoffs delivered.",
+    "severity": "Medium"
+   },
+   {
+    "title": "The source trace is hidden from the person who needs it most.",
+    "body": "Answers map to sources only inside the Locke platform. The shopper at 9:40 PM never sees “from the agency’s coverage guide, approved Oct 2.” Showing it (optionally) is the single most visible way to prove Locke is different from a chatbot.",
+    "severity": "Medium"
+   },
+   {
+    "title": "Law and real estate are more crowded than the pages suggest.",
+    "body": "Clio built 24/7 intake agents into Clio Grow that score leads against the firm’s own case history and book consultations; Litify added AI call intake; Eve and Smith.ai own plaintiff and small-firm intake. In real estate, Zillow, Redfin and Realtor.com now meet buyers inside ChatGPT, and eXp lets agents plug their own AI into brokerage data. “Be the first conversation every buyer has” is a hard promise when the first conversation is moving to the portals.",
+    "severity": "Medium"
+   },
+   {
+    "title": "The real estate page skips fair housing.",
+    "body": "Neighborhood and school questions are where AI answers create Fair Housing Act steering risk. Saying plainly how Locke handles them would turn a hidden objection into proof of the Standard.",
+    "severity": "Low"
+   },
+   {
+    "title": "“All channels” with an add-on.",
+    "body": "Every plan says “all channels,” but the text chat API is an add-on on Essential and Professional. Small inconsistencies like this get noticed by careful buyers.",
+    "severity": "Low"
+   }
+  ],
+  "opportunities": [
+   {
+    "title": "Make insurance the beachhead, not one of four.",
+    "body": "It is still the thinnest field (Sonant, Liberate) and the one where “never quotes or binds” is a feature. Agencies also face a new shift: customers’ own AI agents are starting to shop for insurance (InfiniteWatch launched a company agent that negotiates with personal agents, Dec 17). A governed, sourced brain is exactly what those agents should be talking to."
+   },
+   {
+    "title": "Fill the register.",
+    "body": "Certify Ethan’s and Dr. Muddy’s brains first, then the first two lighthouse clients, and publish the register. An empty register reads as a promise; a register with names reads as a standard."
+   },
+   {
+    "title": "Show a receipt on every answer.",
+    "body": "An optional “where this came from” line under each answer, visible to the person asking. Nobody at SMB prices does it. It answers “why not ChatGPT” and “why not a $99 bot” in one glance."
+   },
+   {
+    "title": "Comparison pages buyers actually search for.",
+    "body": "Locke vs. an AI receptionist, vs. an avatar platform, vs. a digital mind, vs. a custom GPT. Keep the fair, category-level tone the site already uses."
+   },
+   {
+    "title": "Reframe what it won’t do as the handoff it does.",
+    "body": "“It never books” becomes “it hands your agent a ready-to-call lead with the whole conversation.” Add a callback request or booking link at handoff so the restraint does not cost a conversion."
+   },
+   {
+    "title": "Use the Tavus disclosure problem.",
+    "body": "Tavus reports 48% of people in its own test thought its newest avatar was human, and is holding it back while it builds disclosure features. Locke’s condition 3 (“it says what it is”) is already shipped. That contrast is a ready-made PR angle."
+   }
+  ],
+  "segments_intro": "How the field looks from each new page on digitallocke.ai.",
+  "segments": [
+   {
+    "name": "Insurance agencies",
+    "page": "https://digitallocke.ai/insurance",
+    "rivals": "Sonant (seed, Applied Epic), Liberate (carriers), Smith.ai, Podium; new: agent-to-agent insurance (InfiniteWatch)",
+    "read": "Most open. Restraint (never quotes or binds) matches E&O reality. Biggest gap: no AMS integration.",
+    "verdict": "Lead"
+   },
+   {
+    "name": "Law firms",
+    "page": "https://digitallocke.ai/law",
+    "rivals": "Clio Grow AI (built into the practice system), Smith.ai (5,000+ firms), Eve, Litify, answering services",
+    "read": "Crowded, and the incumbent practice platforms now bundle intake AI. Win on the attorney’s own voice and thought leadership, not on intake alone.",
+    "verdict": "Narrow"
+   },
+   {
+    "name": "Real estate",
+    "page": "https://digitallocke.ai/real-estate",
+    "rivals": "Ylopo, Structurely, Lofty, brokerage AI (Real’s Leo, eXp MCP First), portal apps in ChatGPT (Zillow, Redfin, Realtor.com)",
+    "read": "The first conversation is moving to the portals. Locke fits the agent whose personal brand sells; less so lead-volume teams.",
+    "verdict": "Narrow"
+   },
+   {
+    "name": "Professional services",
+    "page": "https://digitallocke.ai/professional-services",
+    "rivals": "Delphi, Uare.ai, Steno, generic chat; Twin1 inside large firms",
+    "read": "Few direct rivals for mid-size firms. “Make the first meeting count” is a strong, specific promise.",
+    "verdict": "Lead"
+   },
+   {
+    "name": "For a person",
+    "page": "https://digitallocke.ai/founder",
+    "rivals": "Delphi (free, now a network with thousands of verified people; done-for-you “Immortal” tier), Pickmybrain, Uare.ai, Coachvox",
+    "read": "Delphi now owns discovery for personal brains. Do not fight for audience; sell the commercial outcome (inquiries answered, opportunities handed to you) and the identity check.",
+    "verdict": "Reposition"
+   },
+   {
+    "name": "Locke Enterprise",
+    "page": "https://digitallocke.ai/enterprise",
+    "rivals": "Sierra, Decagon, PolyAI (support), Twin1 and Copilot/Glean (internal), Tavus and Synthesia enterprise avatars",
+    "read": "Month-to-month terms and the eight-step build are real advantages. Needs SOC 2 and one named reference before larger deals.",
+    "verdict": "Lead with references"
+   }
+  ],
+  "price_intro": "Effective cost per included minute at each published tier. Minutes are not identical across products (Tavus minutes are avatar only; receptionists bill by call), so read this as how an owner will compare, not like-for-like.",
+  "price_table": [
+   {
+    "who": "Locke Essential",
+    "price": "$199/mo",
+    "incl": "250 min",
+    "per": "$0.80",
+    "what": "Brain, avatar, all channels, handoff, dashboard",
+    "locke": true
+   },
+   {
+    "who": "Locke Professional",
+    "price": "$450/mo",
+    "incl": "1,500 min",
+    "per": "$0.30",
+    "what": "Same, 5 seats",
+    "locke": true
+   },
+   {
+    "who": "Locke Scale",
+    "price": "$900/mo",
+    "incl": "4,000 min",
+    "per": "$0.225",
+    "what": "Same, 10 seats, text chat API included",
+    "locke": true
+   },
+   {
+    "who": "Tavus Builder",
+    "price": "$59/mo",
+    "incl": "175 min",
+    "per": "$0.34",
+    "what": "Avatar and conversation platform; you build the rest"
+   },
+   {
+    "who": "Tavus Business",
+    "price": "$975/mo",
+    "incl": "4,000 min",
+    "per": "$0.24",
+    "what": "Same, at volume"
+   },
+   {
+    "who": "Delphi Scaler",
+    "price": "$5,000/yr (~$417/mo)",
+    "incl": "Usage-based",
+    "per": "n/a",
+    "what": "Digital mind embedded on your site; free tier lives on Delphi’s network"
+   },
+   {
+    "who": "Uare.ai Professional",
+    "price": "$199.99/mo",
+    "incl": "Credits",
+    "per": "n/a",
+    "what": "Expert “Human Learning Model,” no avatar handoff"
+   },
+   {
+    "who": "Smith.ai AI Receptionist",
+    "price": "$50–$800/mo",
+    "incl": "25–500 calls",
+    "per": "~$1.60–$2.00/call",
+    "what": "Answers, books, routes; human backup extra"
+   },
+   {
+    "who": "Podium",
+    "price": "$399–$599/mo",
+    "incl": "Bundle",
+    "per": "n/a",
+    "what": "AI employee across text, chat and phone, plus reviews and payments"
+   },
+   {
+    "who": "$29–$99 AI receptionists",
+    "price": "$29–$99/mo",
+    "incl": "Calls or minutes",
+    "per": "~$0.10–$0.50 (est.)",
+    "what": "Phone answering and booking from FAQs"
+   }
+  ],
+  "news_intro": "Competitor moves since December 11, and moves we had not captured before that now matter because of the launch. New profiles are tagged New; refreshed profiles are tagged Updated Dec 21.",
+  "news": [
+   {
+    "date": "Dec 17, 2026",
+    "who": "InfiniteWatch",
+    "id": "infinitewatch",
+    "what": "Launched an insurer’s AI agent (ARAG Spain) that negotiates directly with customers’ personal AI agents, with the insurer controlling answers and allowed actions.",
+    "so": "Early sign that insurance shoppers will send their own AI agents. A certified, source-mapped brain is the natural thing for those agents to query.",
+    "src": "https://www.insurancejournal.com/services/newswire/2026/12/17/896358.htm"
+   },
+   {
+    "date": "Dec 10, 2026",
+    "who": "Delphi",
+    "id": "delphi",
+    "what": "Launched a network for human knowledge: every Delphi is now discoverable in one network of thousands of verified people. Pricing page adds a done-with-you “Immortal” tier above Scaler ($5K/yr) and Scaler + API ($10K/yr).",
+    "so": "Hits “For a person” directly, and narrows Locke’s “built with you” advantage for individuals.",
+    "src": "https://www.financialcontent.com/article/bizwire-2026-12-10-delphi-launches-a-network-for-human-knowledge"
+   },
+   {
+    "date": "Nov 23, 2026",
+    "who": "Litify",
+    "id": "clio",
+    "what": "Added LitifyAI Call Intelligence for client intake inside its case management platform.",
+    "so": "Second legal practice platform bundling intake AI. Intake alone is becoming a feature, not a product.",
+    "src": "https://thedailyrecord.com/2026/11/23/ai-powered-intake-tools-added-to-litify-case-management-platform/"
+   },
+   {
+    "date": "Oct 1, 2026",
+    "who": "Tavus",
+    "id": "tavus",
+    "what": "Griffin: 26 of 54 people (48%) in Tavus’s own study thought it was human. Held to testers while Tavus builds disclosure features.",
+    "so": "Proof that realism without disclosure is a liability. Locke’s “it says what it is” is already live.",
+    "src": "https://magica.com/news/tavus-griffin-human-interaction-model-video-study"
+   },
+   {
+    "date": "Oct 8, 2026",
+    "who": "eXp Realty",
+    "id": "portalai",
+    "what": "“MCP First”: agents connect Claude, ChatGPT or Gemini to their brokerage data instead of using a brokerage chatbot.",
+    "so": "Brokerages are standardizing on general AI assistants. Locke should be the agent’s public-facing brain, not another assistant.",
+    "src": "https://www.housingwire.com/articles/exp-mcp-first-ai/"
+   },
+   {
+    "date": "Aug 20, 2026",
+    "who": "Clio",
+    "id": "clio",
+    "what": "Grow AI: 24/7 phone, email and chat intake agents in Clio Grow that score leads against the firm’s own case history, check conflicts and book consultations.",
+    "so": "The default practice platform now does after-hours intake. Locke must win on the attorney’s voice and governance, and integrate with Clio rather than replace it.",
+    "src": "https://lawnext.com/2026/08/clio-grows-clio-grow-with-launch-of-grow-ai-providing-24-7-intake-agents.html"
+   },
+   {
+    "date": "Aug 20, 2026",
+    "who": "Twin1",
+    "id": "twin1",
+    "what": "$20M seed for AI digital twins of professionals; Linklaters, Orrick, Dechert and Customers Bank are customers.",
+    "so": "A funded rival for “Leadership access” and professional services inside large firms. Internal, not customer-facing, for now.",
+    "src": "https://legaltechnology.com/digital-twin-startup-twin1-raises-20m-as-linklaters-orrick-and-dechert-sign-up/"
+   },
+   {
+    "date": "Mar 2026",
+    "who": "Zillow, Redfin, Realtor.com",
+    "id": "portalai",
+    "what": "Home search apps inside ChatGPT, plus Zillow’s AI search assistant.",
+    "so": "The buyer’s first conversation is moving to the portals and to ChatGPT.",
+    "src": "https://www.housingwire.com/articles/realtorcom-chatgpt-app-launch/"
+   },
+   {
+    "date": "Apr 1, 2026",
+    "who": "Pickmybrain",
+    "id": "pickmybrain",
+    "what": "$2.1M pre-seed for “Digital Brains” for experts, with async one-to-one video handoff to the expert.",
+    "so": "Same noun, same handoff idea, aimed at individuals. Small, but a naming collision to watch.",
+    "src": "https://tech.eu/2026/04/01/digital-brains-for-experts-as-pickmybrain-raises-21m/"
+   },
+   {
+    "date": "2026",
+    "who": "Synthesia",
+    "id": "synthesia",
+    "what": "Interactive Avatar API for enterprise, bring-your-own LLM and voice; its own “AI press officer” is live.",
+    "so": "Another real-time face for hire. More supply in the commodity layer, and a possible partner.",
+    "src": "https://www.synthesia.io/post/interactive-avatar-api-real-time-avatars"
+   }
+  ]
+ },
+ "unique": {
+  "headline": "Locke will never be the cheapest. It can be the only one you can put your name on.",
+  "lede": "The hard question after launch: many rivals offer a lot, and many cost less. So we tested every claim on the new site against one question: **could a $29 receptionist, Tavus, Delphi or Clio say the same thing tomorrow?** Most of Locke’s headline claims fail that test. Three pass. Those three should carry the brand, the price and the sales pitch.",
+  "test_intro": "Each claim on digitallocke.ai, and who else can already make it.",
+  "test": [
+   {
+    "claim": "Answers at any hour",
+    "others": "Every AI receptionist, Podium, Clio Grow AI, Smith.ai",
+    "verdict": "Commodity",
+    "use": "Table stakes. Never lead with it."
+   },
+   {
+    "claim": "A face and a voice",
+    "others": "Tavus, HeyGen, Synthesia, Anam, D-ID, Delphi",
+    "verdict": "Commodity",
+    "use": "Buy or partner. The face is how people meet the brain, not why they buy."
+   },
+   {
+    "claim": "Answers from your approved documents",
+    "others": "Chatbase, Delphi, Uare.ai, Clio Grow AI, every RAG builder",
+    "verdict": "Commodity",
+    "use": "Necessary, not distinctive."
+   },
+   {
+    "claim": "Says when it doesn’t know",
+    "others": "Widely claimed, rarely shown",
+    "verdict": "Contested",
+    "use": "Ownable only with proof: publish refusal and handoff examples."
+   },
+   {
+    "claim": "Hands off with the whole conversation",
+    "others": "Eve and Smith.ai (structured summaries), Clio Grow AI",
+    "verdict": "Contested",
+    "use": "Locke’s handoff card is better designed; keep it, but it is not a moat."
+   },
+   {
+    "claim": "Each answer traced to its source",
+    "others": "Delphi shows citations; enterprise RAG vendors",
+    "verdict": "Contested",
+    "use": "Becomes Locke’s if the receipt is shown to the person asking, at SMB prices."
+   },
+   {
+    "claim": "Built from interviews with your best people",
+    "others": "No SMB rival. Delphi’s “Immortal” tier for individuals; Twin1 learns from work tools, not interviews",
+    "verdict": "Ownable",
+    "use": "Capture judgment, not just documents. Name the method."
+   },
+   {
+    "claim": "A public standard, a certification that can be taken away, a register",
+    "others": "Nobody. “Governed AI” is claimed (GetVocal, Maisa), never certified",
+    "verdict": "Ownable",
+    "use": "Make it independent and fill the register."
+   },
+   {
+    "claim": "One governed brain for the organization and its named people, set per audience",
+    "others": "Delphi does people; receptionists do organizations; nobody does both under one set of guardrails",
+    "verdict": "Ownable",
+    "use": "The enterprise story: one source of truth, many deployments."
+   }
+  ],
+  "pillars_intro": "The three things only Locke can say today, and what turns each into a moat.",
+  "pillars": [
+   {
+    "title": "1. It knows where your best person draws the line.",
+    "claim": "Rivals capture what you know (documents). Locke also captures judgment: how your best people explain things and where they stop and hand off. That is step 4 of the enterprise build, and it is the hardest thing for a $29 bot or an avatar API to copy, because it is a method, not a feature.",
+    "moat": "Name and productize the interview method (Dr. Muddy’s clinical and neuroscience background makes it credible: doctors are trained to take a history and know when to refer). Offer a light version in self-serve: a 20-minute recorded “where I draw the line” interview that sets the brain’s boundaries.",
+    "proof": "Every handoff card shows a boundary in action (“not in its approved sources, so it came to you”)."
+   },
+   {
+    "title": "2. It is held to a standard that can be taken away.",
+    "claim": "Anyone can say their AI is safe. Only Locke publishes conditions, names the breaches that end certification, and keeps a public register. Over time the register is a network effect: the more certified businesses, the more the mark means to the public, regulators and insurers.",
+    "moat": "Make it independent (an advisory board or outside reviewer signs off) so it is not Locke grading its own customers. Then take it to an E&O or professional liability carrier: if certified deployments earn a premium credit or simply count as a documented control, Locke stops being a cost and becomes risk reduction. No competitor can follow quickly.",
+    "proof": "First names on the register: Ethan, Dr. Muddy, then two lighthouse clients."
+   },
+   {
+    "title": "3. Every answer comes with a receipt.",
+    "claim": "Today the source map is inside the Locke platform. Put an optional receipt in front of the person asking: “From the agency’s coverage guide, approved Oct 2.” It is the visible difference between a brain and a chatbot, and it is what customers’ own AI agents will need when they start shopping on their behalf.",
+    "moat": "Receipts plus the register make Locke the trusted source that other AI systems can quote. As portals and personal agents (ChatGPT apps, InfiniteWatch-style agents) become the first conversation, being the certified, citable source matters more than being the first chat window.",
+    "proof": "A live receipt on Dr. Muddy’s brain on the homepage."
+   }
+  ],
+  "line": "Category line to test: **“The AI you can put your name on.”** Built from your best people’s judgment, held to a public standard, with a receipt for every answer.",
+  "dont": [
+   "Compete on price per minute. At the entry tier Locke costs about 2x Tavus and several times a phone bot per minute; that comparison is lost before it starts.",
+   "Compete on realism. Tavus and HeyGen spend more on faces in a quarter than Locke will in years, and realism without disclosure is becoming a liability.",
+   "Compete on breadth of integrations or autonomous actions. Clio, Podium and Smith.ai will always book, pay and route better.",
+   "Spread across six use cases at once. Pick the two the contact-form data proves, and let the rest wait."
+  ],
+  "price_link": "This also answers “why pay more?” The value is not minutes; it is the cost of one wrong answer (an E&O claim, a bar complaint, a fair housing complaint) avoided, plus the leads that arrive ready to close. Price and sell against that, with an ROI calculator built on the handoff, not on minutes."
+ },
+ "changelog": [
+  {
+   "date": "December 21, 2026",
+   "items": [
+    "New tab “Since launch”: what Locke launched, scorecard against our Dec 11 recommendations, observations, critiques, opportunities, segment read, price per minute, competitor moves",
+    "New tab “What makes Locke unique”: claims tested for copyability, three ownable pillars, what not to compete on",
+    "Added 5 profiles: Twin1, Pickmybrain, Clio (Grow AI) and Litify, InfiniteWatch, real estate portal AI",
+    "Refreshed Delphi, Tavus, Smith.ai, Sonant, Synthesia, Ylopo profiles",
+    "Updated Locke pricing, feature checklist, summary and the four Wave 1 industry pages"
+   ]
+  },
+  {
+   "date": "December 11, 2026",
+   "items": [
+    "First version: 81 companies, 11 industries, marketing and sales plan"
+   ]
+  }
+ ]
 }

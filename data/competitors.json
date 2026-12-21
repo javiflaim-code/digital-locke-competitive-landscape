@@ -87,13 +87,16 @@
     "https://www.businesswire.com/news/home/20251111507298/en/Tavus-Raises-%2440M-to-Build-the-Next-Frontier-of-Intelligence-Human-Computing",
     "https://www.tavus.io/pricing",
     "https://www.businesswire.com/news/home/20251209222532/en/Tavus-Announces-AI-Santa-2.0-The-Worlds-First-Emotionally-Intelligent-Holiday-PAL",
-    "https://tracxn.com/d/companies/tavus/__9eK3cIYgk_r_XnDYAvtAHuIL6WYkfu3qFHKDo6b7JIM"
+    "https://tracxn.com/d/companies/tavus/__9eK3cIYgk_r_XnDYAvtAHuIL6WYkfu3qFHKDo6b7JIM",
+    "https://magica.com/news/tavus-griffin-human-interaction-model-video-study"
    ],
    "pos": [
     18,
     30
    ],
-   "verified": "2026-12-11"
+   "verified": "2026-12-21",
+   "launch_note": "Griffin (Oct 1, 2026): in Tavus’s own study 26 of 54 people (48%) thought the avatar was human; Griffin-Lite is held to testers while Tavus builds disclosure features. At $975 for 4,000 minutes (Business), Tavus costs slightly more per minute than Locke Scale for the face alone.",
+   "updated_since_launch": true
   },
   {
    "id": "delphi",
@@ -126,7 +129,7 @@
     "API"
    ],
    "pricing": {
-    "summary": "Free and creator tiers; Scaler $5,000/yr (12M training words, pro voice calls, integrations); Scaler + API $10,000/yr (API, SSO, onboarding, 20M words); enterprise custom.",
+    "summary": "Free Delphi lives on the Delphi network; Scaler $5,000/yr (embed on your own site, pro voice calls); Scaler + API $10,000/yr; Immortal (done with you) custom.",
     "entry": "Free; $5K/yr for business features",
     "model": "Annual subscription"
    },
@@ -172,20 +175,24 @@
     "Video, voice and text from one brain",
     "For founders and spokespeople who speak for a company, governance matters more than reach"
    ],
-   "recent": "2026 launches include Karamo Brown's coaching mind (Jun) and Moses Moody's community mind (Mar).",
-   "watch": "A move to 'Delphi for Business' (team minds, CRM integrations, compliance) would collide directly with Locke's founder and leadership-access use cases.",
+   "recent": "Dec 10, 2026: launched the Delphi network for human knowledge (social discovery across all Delphis). Earlier 2026 launches include Karamo Brown’s coaching mind (Jun) and Moses Moody’s community mind (Mar).",
+   "watch": "Whether the network becomes the default place people look for expert brains, and whether the Immortal tier competes for Locke’s founder and executive builds.",
    "estimates": "Total funding is a Caplight estimate.",
    "sources": [
     "https://www.delphi.co/blog/delphi-raises-16m-series-a-from-sequoia",
     "https://www.delphi.co/premium/plans",
     "https://www.fastcompany.com/91356476/delphi-ai-digital-mind",
-    "https://www.caplight.com/company/delphi-businessproductivity-software"
+    "https://www.caplight.com/company/delphi-businessproductivity-software",
+    "https://www.financialcontent.com/article/bizwire-2026-12-10-delphi-launches-a-network-for-human-knowledge",
+    "https://www.delphi.ai/pricing"
    ],
    "pos": [
     55,
     62
    ],
-   "verified": "2026-12-11"
+   "verified": "2026-12-21",
+   "launch_note": "Dec 10, 2026: launched a network for human knowledge; every Delphi is now discoverable in one network of thousands of verified people (Arthur Brooks, Jim Kwik, Eckhart Tolle). A done-with-you “Immortal” tier now sits above Scaler. This is the direct rival to Locke’s new “For a person” page: Delphi offers free distribution, Locke offers a commercial handoff and governance.",
+   "updated_since_launch": true
   },
   {
    "id": "heygen",
@@ -653,13 +660,16 @@
     "https://www.synthesia.io/post/series-e-200-million-4-billion-valuation-future-work",
     "https://techcrunch.com/2026/01/26/synthesia-hits-4b-valuation-lets-employees-cash-in",
     "https://www.synthesia.io/pricing",
-    "https://www.synthesia.io/post/synthesia-connector-claude"
+    "https://www.synthesia.io/post/synthesia-connector-claude",
+    "https://www.synthesia.io/post/interactive-avatar-api-real-time-avatars"
    ],
    "pos": [
     40,
     55
    ],
-   "verified": "2026-12-11"
+   "verified": "2026-12-21",
+   "launch_note": "Interactive Avatar API for enterprise customers, bring-your-own LLM and voice, with its own live “AI press officer.” More supply in the face layer; a potential partner.",
+   "updated_since_launch": true
   },
   {
    "id": "steno",
@@ -1967,7 +1977,9 @@
    "partner_potential": "Low",
    "employees": "Not disclosed",
    "revenue": "Not disclosed",
-   "verified": "2026-12-11"
+   "verified": "2026-12-21",
+   "launch_note": "Now flanked by practice-platform intake: Clio Grow AI (Aug 2026) and LitifyAI Call Intelligence (Nov 2026). On Locke’s new law page, the in-deal comparison is as likely to be “we already have Clio” as Smith.ai.",
+   "updated_since_launch": true
   },
   {
    "id": "eve",
@@ -2094,7 +2106,9 @@
    "notable_customers": [],
    "employees": "Not disclosed",
    "revenue": "Not disclosed",
-   "verified": "2026-12-11"
+   "verified": "2026-12-21",
+   "launch_note": "Still the only insurance-specific receptionist we track at SMB scale. Locke’s insurance page (Dec 21) answers coverage questions but names no AMS integration, which is Sonant’s main advantage.",
+   "updated_since_launch": true
   },
   {
    "id": "liberate",
@@ -2295,7 +2309,9 @@
    "notable_customers": [],
    "employees": "Not disclosed",
    "revenue": "Not disclosed",
-   "verified": "2026-12-11"
+   "verified": "2026-12-21",
+   "launch_note": "Real estate AI is consolidating around portals and brokerages: Zillow, Redfin and Realtor.com run apps inside ChatGPT, and eXp lets agents connect their own AI to brokerage data. See the Real estate portal AI profile.",
+   "updated_since_launch": true
   },
   {
    "id": "structurely",
@@ -5450,6 +5466,365 @@
    "notable_customers": [],
    "employees": "Not disclosed",
    "verified": "2026-12-11"
+  },
+  {
+   "tagline": "An AI-powered digital twin for every professional",
+   "founded": "2025",
+   "hq": "San Mateo, CA and London",
+   "industries": [
+    "Legal",
+    "Financial services",
+    "Energy"
+   ],
+   "channels": [
+    "Slack",
+    "Teams",
+    "Email",
+    "Document tools"
+   ],
+   "pricing": {
+    "summary": "Not disclosed",
+    "entry": "Custom",
+    "model": "Not disclosed"
+   },
+   "funding": {
+    "total": "$20M",
+    "total_usd_m": 20,
+    "latest": "$20M seed, Aug 2026",
+    "valuation": "Not disclosed",
+    "investors": [
+     "Lakestar",
+     "Notion Capital",
+     "F-Prime",
+     "Orrick (strategic)"
+    ]
+   },
+   "stage": "Seed",
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "customers": "Linklaters, Orrick, Dechert, Customers Bank, Aegis Energy",
+   "notable_customers": [
+    "Linklaters",
+    "Orrick",
+    "Dechert",
+    "Customers Bank"
+   ],
+   "compliance": "Not disclosed",
+   "strengths": [
+    "Experienced enterprise AI founders",
+    "Marquee law-firm logos within months",
+    "Lives where professionals already work"
+   ],
+   "weaknesses": [
+    "Internal only; no avatar, voice or public-facing deployment",
+    "Learns from work tools, not structured interviews or approved sources"
+   ],
+   "how_locke_wins": [
+    "Customer- and public-facing brains with a face, voice and handoff",
+    "Approved sources and the Locke Standard instead of mining all work data",
+    "Mid-market price and done-with-you build"
+   ],
+   "recent": "Aug 20, 2026: came out of stealth with a $20M seed.",
+   "watch": "A move from internal twins to client-facing twins in law and banking would put it in Locke’s enterprise deals.",
+   "estimates": "",
+   "sources": [
+    "https://legaltechnology.com/digital-twin-startup-twin1-raises-20m-as-linklaters-orrick-and-dechert-sign-up/",
+    "https://siliconangle.com/2026/08/20/twin1-ai-raises-20m-to-put-an-ai-twin-behind-every-knowledge-worker/"
+   ],
+   "verified": "2026-12-21",
+   "is_new": true,
+   "updated_since_launch": true,
+   "id": "twin1",
+   "name": "Twin1 AI",
+   "short": "Twin1",
+   "url": "https://twin1.ai",
+   "ring": 1,
+   "category": "Digital twins of professionals",
+   "threat": "Medium",
+   "partner_potential": "Low",
+   "summary": "Gives each professional inside a firm a digital twin that preserves their judgment, relationships and context, working across Slack, Teams, Outlook and SharePoint. Founded by the former Eigen Technologies team and already inside Linklaters, Orrick and Dechert. Internal-facing today, so it competes with Locke’s “Leadership access” and professional services pitch rather than with customer-facing brains.",
+   "what_they_sell": "Enterprise digital twins of employees, built from their work tools, with user-controlled data access.",
+   "buyer": "Large law firms, banks and enterprises (innovation and knowledge leaders).",
+   "governance": "The user controls what data the twin accesses and how it is shared. No public standard or disclosure policy for outside audiences.",
+   "launch_note": "New since Dec 11. Relevant because Locke’s launch added “Leadership access” and internal communications as use cases.",
+   "pos": [
+    45,
+    55
+   ]
+  },
+  {
+   "tagline": "Digital Brains for experts",
+   "founded": "",
+   "hq": "Tallinn, Estonia",
+   "industries": [
+    "Experts and creators"
+   ],
+   "channels": [
+    "Web",
+    "Async video"
+   ],
+   "pricing": {
+    "summary": "Not disclosed",
+    "entry": "Custom",
+    "model": "Not disclosed"
+   },
+   "funding": {
+    "total": "$2.1M",
+    "total_usd_m": 2.1,
+    "latest": "$2.1M pre-seed, Apr 2026",
+    "valuation": "Not disclosed",
+    "investors": [
+     "Raison.app",
+     "Angels"
+    ]
+   },
+   "stage": "Pre-seed",
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "customers": "",
+   "notable_customers": [],
+   "compliance": "Not disclosed",
+   "strengths": [
+    "Clear monetization story for experts",
+    "Hybrid AI plus real-expert video"
+   ],
+   "weaknesses": [
+    "Very early",
+    "Consumer and creator focus, not organizations"
+   ],
+   "how_locke_wins": [
+    "Organizations and regulated firms, not only individuals",
+    "Public standard, identity check and source tracing"
+   ],
+   "recent": "Apr 1, 2026: $2.1M pre-seed.",
+   "watch": "Naming overlap with “brain.”",
+   "estimates": "",
+   "sources": [
+    "https://tech.eu/2026/04/01/digital-brains-for-experts-as-pickmybrain-raises-21m/"
+   ],
+   "verified": "2026-12-21",
+   "is_new": true,
+   "updated_since_launch": true,
+   "id": "pickmybrain",
+   "name": "Pickmybrain",
+   "short": "Pickmybrain",
+   "url": "https://pickmybrain.com",
+   "ring": 1,
+   "category": "Digital minds of experts",
+   "threat": "Low",
+   "partner_potential": "Low",
+   "summary": "Builds “Digital Brains” of professionals and public figures from their interviews, articles and recorded answers, and routes high-value questions to the expert through asynchronous one-to-one video. Small, but it uses Locke’s product noun and a similar handoff idea for individuals.",
+   "what_they_sell": "Expert digital brains with a paid route to the real expert.",
+   "buyer": "Experts, coaches and public figures who want to monetize their knowledge.",
+   "governance": "Experts control the materials used.",
+   "launch_note": "New since Dec 11. Uses the same noun Locke now leads with.",
+   "pos": [
+    40,
+    50
+   ]
+  },
+  {
+   "tagline": "Intake AI built into the practice system",
+   "founded": "",
+   "hq": "",
+   "industries": [
+    "Legal"
+   ],
+   "channels": [
+    "Phone",
+    "Email",
+    "Web chat"
+   ],
+   "pricing": {
+    "summary": "Grow AI is sold within Clio Grow plans; Litify as part of its platform.",
+    "entry": "Bundled",
+    "model": "Add-on to practice software"
+   },
+   "funding": {
+    "total": "Not disclosed",
+    "total_usd_m": 0,
+    "latest": "",
+    "valuation": "Not disclosed",
+    "investors": []
+   },
+   "stage": "Late stage (Clio); growth (Litify)",
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "customers": "Clio serves a large share of US small firms (company-stated user base in the hundreds of thousands)",
+   "notable_customers": [],
+   "compliance": "Not disclosed",
+   "strengths": [
+    "Already installed; no new vendor",
+    "Acts: books consultations, checks conflicts",
+    "Learns from the firm’s own outcomes"
+   ],
+   "weaknesses": [
+    "Intake workflow, not the attorney’s voice or thought leadership",
+    "No face, no public standard"
+   ],
+   "how_locke_wins": [
+    "The named attorney’s brain explaining the practice and how a matter goes",
+    "Hand off into Clio rather than replace it; integrate",
+    "The Locke Standard as an answer to bar and UPL concerns"
+   ],
+   "recent": "Aug 20, 2026: Clio launched Grow AI. Nov 23, 2026: Litify launched LitifyAI Call Intelligence.",
+   "watch": "Clio adding avatars or attorney-voice answers.",
+   "estimates": "",
+   "sources": [
+    "https://lawnext.com/2026/08/clio-grows-clio-grow-with-launch-of-grow-ai-providing-24-7-intake-agents.html",
+    "https://thedailyrecord.com/2026/11/23/ai-powered-intake-tools-added-to-litify-case-management-platform/"
+   ],
+   "verified": "2026-12-21",
+   "is_new": true,
+   "updated_since_launch": true,
+   "id": "clio",
+   "name": "Clio (Grow AI) and Litify",
+   "short": "Clio Grow AI",
+   "url": "https://www.clio.com/features/law-firm-client-acquisition/",
+   "ring": 3,
+   "category": "Legal practice platforms with AI intake",
+   "threat": "High",
+   "partner_potential": "High",
+   "summary": "The legal practice platforms are bundling after-hours intake. Clio’s Grow AI (Aug 2026) answers by phone, email and chat, scores leads against the firm’s own case history, checks conflicts and books consultations. Litify added AI call intake in Nov 2026. For many firms on Locke’s new law page the objection will be “our practice system already does this.”",
+   "what_they_sell": "Practice management with built-in 24/7 intake agents, lead scoring, conflict checks and booking.",
+   "buyer": "Managing partners and intake teams at small and mid-size firms (Clio); plaintiff and enterprise firms (Litify).",
+   "governance": "Firm-configured rules and firm-approved follow-up messaging; scoring learned from the firm’s own outcomes.",
+   "launch_note": "New since Dec 11. Locke’s Dec 21 law page competes with intake that firms may already own.",
+   "pos": [
+    40,
+    58
+   ]
+  },
+  {
+   "tagline": "Company AI agents that serve customers’ personal AI agents",
+   "founded": "",
+   "hq": "New York",
+   "industries": [
+    "Insurance"
+   ],
+   "channels": [
+    "Agent-to-agent"
+   ],
+   "pricing": {
+    "summary": "Not disclosed",
+    "entry": "Custom",
+    "model": "Not disclosed"
+   },
+   "funding": {
+    "total": "Not disclosed",
+    "total_usd_m": 0,
+    "latest": "",
+    "valuation": "Not disclosed",
+    "investors": []
+   },
+   "stage": "",
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "customers": "",
+   "notable_customers": [],
+   "compliance": "Not disclosed",
+   "strengths": [
+    "Ahead of a real shift in how people will shop"
+   ],
+   "weaknesses": [
+    "Carrier-side, one launch in Spain"
+   ],
+   "how_locke_wins": [
+    "For agencies, not carriers",
+    "A certified, source-mapped brain is a trustworthy endpoint for other agents"
+   ],
+   "recent": "Dec 17, 2026: launched with ARAG Spain.",
+   "watch": "Whether US carriers or agencies follow.",
+   "estimates": "",
+   "sources": [
+    "https://www.insurancejournal.com/services/newswire/2026/12/17/896358.htm"
+   ],
+   "verified": "2026-12-21",
+   "is_new": true,
+   "updated_since_launch": true,
+   "id": "infinitewatch",
+   "name": "InfiniteWatch",
+   "short": "InfiniteWatch",
+   "url": "https://www.infinitewatch.ai",
+   "ring": 4,
+   "category": "Company agents for agent-to-agent commerce",
+   "threat": "Low",
+   "partner_potential": "Medium",
+   "summary": "Builds a company’s AI agent that talks to customers’ personal AI agents. First launch (Dec 17, 2026): ARAG Spain’s rent guarantee insurance, where a landlord’s agent finds, compares and negotiates terms with the insurer’s agent, while the insurer controls the answers and allowed actions. An early signal of where insurance shopping is heading.",
+   "what_they_sell": "Insurer-side AI agents for agent-to-agent quoting and negotiation.",
+   "buyer": "Insurers.",
+   "governance": "Insurer keeps control of answers and the actions the agent may take.",
+   "launch_note": "New since Dec 11. Watch item for Locke’s insurance page and the “receipt” opportunity."
+  },
+  {
+   "tagline": "The buyer’s first conversation, inside the portal or ChatGPT",
+   "founded": "",
+   "hq": "",
+   "industries": [
+    "Real estate"
+   ],
+   "channels": [
+    "ChatGPT apps",
+    "Portal search",
+    "Agent assistants"
+   ],
+   "pricing": {
+    "summary": "Free to consumers; included for agents.",
+    "entry": "Free",
+    "model": "Bundled"
+   },
+   "funding": {
+    "total": "Not disclosed",
+    "total_usd_m": 0,
+    "latest": "",
+    "valuation": "Not disclosed",
+    "investors": []
+   },
+   "stage": "",
+   "employees": "Not disclosed",
+   "revenue": "Not disclosed",
+   "customers": "",
+   "notable_customers": [],
+   "compliance": "Not disclosed",
+   "strengths": [
+    "Own the audience and the listing data"
+   ],
+   "weaknesses": [
+    "Not the agent’s own voice or judgment"
+   ],
+   "how_locke_wins": [
+    "The agent’s personal brain on their own site and socials",
+    "Explain how this agent works, not listings",
+    "Handle fair housing questions by the Standard"
+   ],
+   "recent": "Mar 2026: Realtor.com, Zillow and Redfin ChatGPT apps; Zillow AI mode. Oct 2026: eXp MCP First.",
+   "watch": "Portals routing ChatGPT buyers to agents who have a certified brain.",
+   "estimates": "",
+   "sources": [
+    "https://www.housingwire.com/articles/realtorcom-chatgpt-app-launch/",
+    "https://www.housingwire.com/articles/exp-mcp-first-ai/",
+    "https://news2.inman.com/2026/03/25/zillow-goes-ai-mode-with-new-home-search-assistant/"
+   ],
+   "verified": "2026-12-21",
+   "is_new": true,
+   "updated_since_launch": true,
+   "id": "portalai",
+   "name": "Real estate portal and brokerage AI",
+   "short": "Portal AI",
+   "url": "https://www.zillow.com",
+   "ring": 4,
+   "category": "Portals and brokerages in ChatGPT and their own AI",
+   "threat": "Medium",
+   "partner_potential": "Low",
+   "summary": "Zillow, Redfin and Realtor.com run home-search apps inside ChatGPT, Zillow added an AI search assistant, and brokerages such as eXp (“MCP First”) and Real (Leo) give agents their own AI. The first conversation a buyer has is moving to the portals and to general assistants, which makes “be the first conversation every buyer has” hard to own.",
+   "what_they_sell": "Consumer home search inside AI assistants; agent-side AI from brokerages.",
+   "buyer": "Consumers (portals); agents (brokerages).",
+   "governance": "MLS attribution and limits on listing data (Realtor.com); varies.",
+   "launch_note": "New since Dec 11. Context for Locke’s real estate page.",
+   "pos": [
+    20,
+    45
+   ]
   }
  ]
 }

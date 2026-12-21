@@ -24,6 +24,9 @@ const initials = (n) => n.replace(/[^A-Za-z0-9 ]/g, '').split(' ').filter(Boolea
 const logo = (c, size = 56) => `<div class="logo" style="width:${size}px;height:${size}px;background:${RING_COLORS[c.ring]}">${initials(c.name)}</div>`;
 const byId = (id) => state.comps.find((c) => c.id === id);
 const link = (c) => `<a href="#/c/${c.id}">${esc(c.name)}</a>`;
+const updPill = (c) => (c.is_new ? ' <span class="pill upd">New Dec 21</span>' : c.updated_since_launch ? ' <span class="pill upd">Updated Dec 21</span>' : '');
+const updBadge = '<span class="pill upd">Updated Dec 21</span>';
+const banner = () => (state.site.launch_banner ? `<div class="banner"><span class="pill upd">Updated ${esc(state.site.launch_banner.date)}</span> ${t(state.site.launch_banner.text)} <a href="#/launch">See what changed →</a> · <a href="#/unique">What makes Locke unique →</a></div>` : '');
 
 async function load() {
   const [site, comps, inds] = await Promise.all(['site', 'competitors', 'industries'].map((f) => fetch(`/data/${f}.json`, { cache: 'no-store' }).then((r) => r.json())));
@@ -37,7 +40,7 @@ function route() {
   const [page, id] = h.split('/');
   document.querySelectorAll('#nav a').forEach((a) => a.classList.toggle('active', a.dataset.route === (page || 'home') || (page === 'c' && a.dataset.route === 'competitors') || (page === 'i' && a.dataset.route === 'industries')));
   document.getElementById('nav').classList.remove('open');
-  const views = { '': home, home, rings, competitors, c: profile, compare, industries, i: industry, plan, sources, };
+  const views = { '': home, home, launch, unique, rings, competitors, c: profile, compare, industries, i: industry, plan, sources, };
   (views[page] || home)(id);
   window.scrollTo(0, 0);
 }
@@ -74,6 +77,7 @@ function home() {
   const high = state.comps.filter((c) => c.threat === 'High');
   const partners = state.comps.filter((c) => c.partner_potential === 'High');
   $app.innerHTML = `
+    ${banner()}
     <div class="eyebrow">Executive summary</div>
     <h1>${esc(sum.headline)}</h1>
     <p class="lede">${t(sum.lede)}</p>
@@ -125,7 +129,7 @@ const COLS = [
 ];
 function cell(c, k) {
   switch (k) {
-    case 'name': return `<div class="name">${link(c)}</div><div class="small muted">${esc(c.tagline || '')}</div>`;
+    case 'name': return `<div class="name">${link(c)}${updPill(c)}</div><div class="small muted">${esc(c.tagline || '')}</div>`;
     case 'ring': return ringPill(c.ring);
     case 'threat': return threatPill(c.threat) + (c.partner_potential === 'High' ? ' ' + partnerPill(c) : '');
     case 'entry': return t(c.pricing?.entry);
@@ -167,10 +171,11 @@ function profile(id) {
   const inds = state.inds.filter((i) => (i.competitors || []).includes(c.id));
   $app.innerHTML = `<a class="back" href="#/competitors">← All competitors</a>
     <div class="profile-head">${logo(c)}<div style="flex:1;min-width:260px">
-      <div class="eyebrow">${esc(c.category)}</div><h1 style="margin-bottom:4px">${esc(c.name)}</h1>
+      <div class="eyebrow">${esc(c.category)}</div><h1 style="margin-bottom:4px">${esc(c.name)}${updPill(c)}</h1>
       <div class="tags">${ringPill(c.ring)} ${threatPill(c.threat)} ${partnerPill(c)} ${c.url ? `<a class="pill" href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.url.replace(/^https?:\/\//, ''))} ↗</a>` : ''}</div>
       ${c.tagline ? `<p class="muted" style="margin-top:8px"><em>“${esc(c.tagline)}”</em></p>` : ''}
     </div></div>
+    ${c.launch_note ? `<div class="callout upd-callout">${updBadge} <strong>Since Locke's launch.</strong> ${t(c.launch_note)}</div>` : ''}
     <div class="callout"><strong>Executive summary.</strong> ${t(c.summary)}</div>
     <div class="facts">
       <div class="fact"><div class="k">Total funding</div><div class="v">${t(f.total)}</div></div>
@@ -233,7 +238,7 @@ function compare() {
     <p class="lede">${t(s.matrix.intro)}</p>
     <div class="grid g2" style="align-items:start"><div class="matrix">${m}</div>
       <div class="card"><h3>How to read it</h3>${list(s.matrix.notes)}</div></div>
-    <h2>Locke's own pricing (three versions in circulation, final pricing TBD)</h2>
+    <h2>Locke's own pricing ${updBadge}</h2><p class="section-note">Now published on digitallocke.ai. See <a href="#/launch">Since launch</a> for price per minute against rivals.</p>
     <div class="table-wrap" style="max-height:none"><table><thead><tr><th>Source</th><th>Price</th><th>What it implies</th></tr></thead><tbody>
       ${s.locke_pricing.map((r) => `<tr><td><strong>${esc(r.source)}</strong></td><td>${t(r.price)}</td><td>${t(r.note)}</td></tr>`).join('')}</tbody></table></div>
     <h2>Price and business model, inner and second rings</h2>
@@ -253,7 +258,7 @@ function industries() {
     <p class="lede">${t(state.site.industries_intro)}</p>
     <div class="grid g3 ind-grid">${state.inds.map((i) => `<div class="card" onclick="location.hash='#/i/${i.id}'">
       <div class="tags" style="margin-bottom:6px"><span class="pill ${i.tier === 'Wave 1' ? 'hi' : i.tier === 'Wave 2' ? 'med' : ''}">${esc(i.tier)}</span></div>
-      <h3>${esc(i.name)}</h3><p class="small">${t(i.summary)}</p>
+      <h3>${esc(i.name)}${i.launch_note ? ' ' + updBadge : ''}</h3><p class="small">${t(i.summary)}</p>
       <div class="small muted">Main rivals: ${(i.competitors || []).slice(0, 4).map((id) => byId(id)?.short || byId(id)?.name || id).join(', ')}</div></div>`).join('')}</div>
     <h2>How we scored them</h2>
     <div class="table-wrap" style="max-height:none"><table><thead><tr><th>Industry</th>${state.site.score_criteria.map((x) => `<th>${esc(x)}</th>`).join('')}<th>Total</th></tr></thead><tbody>
@@ -271,6 +276,7 @@ function industry(id) {
   const playTable = (rows) => `<div class="table-wrap" style="max-height:none"><table><thead><tr><th style="width:26%">Play</th><th>What we do</th><th style="width:110px">Owner</th></tr></thead><tbody>${rows.map((r) => `<tr><td><strong>${esc(r.play)}</strong></td><td>${t(r.detail)}</td><td>${owner(r.owner)}</td></tr>`).join('')}</tbody></table></div>`;
   $app.innerHTML = `<a class="back" href="#/industries">← All industries</a>
     <div class="eyebrow">${esc(i.tier)} · ${esc(i.group || '')}</div><h1>${esc(i.name)}</h1><p class="lede">${t(i.summary)}</p>
+    ${i.launch_note ? `<div class="callout upd-callout">${updBadge} <strong>Since Locke's launch.</strong> ${t(i.launch_note)}</div>` : ''}
     <div class="toc"><a href="#comp">Competitors here</a><a href="#pos">Positioning</a><a href="#mkt">Marketing</a><a href="#sales">Sales</a><a href="#kpi">Targets</a></div>
     <div class="grid g3" style="margin-top:12px">
       <div class="card"><h3>The buyer</h3><p class="small">${t(i.buyer)}</p></div>
@@ -320,11 +326,62 @@ function sources() {
   const all = [...new Set(state.comps.flatMap((c) => c.sources || []))].sort();
   $app.innerHTML = `<div class="eyebrow">Method</div><h1>How this was built, and how to keep it current</h1>
     <div class="grid g2"><div class="card"><h3>Method</h3>${list(s.how)}</div><div class="card"><h3>Ratings explained</h3>${list(s.ratings)}</div></div>
+    ${state.site.changelog ? `<h2>Change log</h2>${state.site.changelog.map((x) => `<div class="card tight" style="margin-bottom:10px"><strong>${esc(x.date)}</strong>${list(x.items)}</div>`).join('')}` : ''}
     <h2>How to update this site</h2>${list(s.update)}
     <h2>Caveats</h2>${list(s.caveats)}
     <h2>All sources (${all.length})</h2><ul class="sources">${all.map((u) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a></li>`).join('')}</ul>`;
 }
 
+
+/* ---------- Since launch (Dec 21, 2026) ---------- */
+const statusPill = (st) => `<span class="pill ${st === 'Done' ? 'lo' : st === 'Partly' ? 'med' : 'hi'}">${esc(st)}</span>`;
+const sevPill = (st) => `<span class="pill ${st === 'High' ? 'hi' : st === 'Medium' ? 'med' : 'lo'}">${esc(st)}</span>`;
+const verdictPill = (v) => `<span class="pill ${v === 'Ownable' || v === 'Lead' ? 'lo' : v === 'Contested' || v === 'Narrow' || v.startsWith('Lead with') ? 'med' : 'hi'}">${esc(v)}</span>`;
+function launch() {
+  const L = state.site.launch;
+  const cn = (id) => (byId(id) ? link(byId(id)) : '');
+  $app.innerHTML = `<div class="eyebrow">Since launch · ${esc(state.site.launch_banner.date)}</div><h1>${esc(L.headline)}</h1><p class="lede">${t(L.lede)}</p>
+    <div class="toc"><a href="#l-what">What launched</a><a href="#l-score">Scorecard</a><a href="#l-obs">Observations</a><a href="#l-crit">Critiques</a><a href="#l-opp">Opportunities</a><a href="#l-seg">By segment</a><a href="#l-price">Price per minute</a><a href="#l-news">Competitor moves</a></div>
+    <h2 id="l-what">What Locke launched</h2>
+    <div class="grid g3">${L.what_launched.map((x) => `<div class="card"><h3>${esc(x.title)}</h3><p class="small">${t(x.body)}</p></div>`).join('')}</div>
+    <h2 id="l-score">Scorecard: our December 11 recommendations</h2><p class="section-note">${t(L.scorecard_intro)}</p>
+    <div class="table-wrap" style="max-height:none"><table><thead><tr><th>We recommended</th><th style="width:90px">Status</th><th>What launched</th></tr></thead><tbody>
+      ${L.scorecard.map((r) => `<tr><td><strong>${esc(r.rec)}</strong></td><td>${statusPill(r.status)}</td><td class="small">${t(r.note)}</td></tr>`).join('')}</tbody></table></div>
+    <p class="small muted">${['Done', 'Partly', 'Not yet'].map((s) => `${L.scorecard.filter((r) => r.status === s).length} ${s.toLowerCase()}`).join(' · ')}</p>
+    <h2 id="l-obs">New observations</h2>
+    <ol class="takeaways">${L.observations.map((x) => `<li><span class="tk">${esc(x.title)}</span>${t(x.body)}</li>`).join('')}</ol>
+    <h2 id="l-crit">Critiques: where the launch is exposed</h2>
+    <div class="grid g2">${L.critiques.map((x) => `<div class="card"><div class="tags" style="margin-bottom:6px">${sevPill(x.severity)}</div><h3>${esc(x.title)}</h3><p class="small">${t(x.body)}</p></div>`).join('')}</div>
+    <h2 id="l-opp">Opportunities the launch opens</h2>
+    <div class="grid g3">${L.opportunities.map((x) => `<div class="card win"><h3>${esc(x.title)}</h3><p class="small">${t(x.body)}</p></div>`).join('')}</div>
+    <h2 id="l-seg">Segment by segment</h2><p class="section-note">${t(L.segments_intro)}</p>
+    <div class="table-wrap" style="max-height:none"><table><thead><tr><th>Locke page</th><th>Who Locke meets there</th><th>Our read</th><th>Call</th></tr></thead><tbody>
+      ${L.segments.map((r) => `<tr><td><strong><a href="${esc(r.page)}" target="_blank" rel="noopener">${esc(r.name)} ↗</a></strong></td><td class="small">${t(r.rivals)}</td><td class="small">${t(r.read)}</td><td>${verdictPill(r.verdict)}</td></tr>`).join('')}</tbody></table></div>
+    <h2 id="l-price">Price per minute, as an owner will compare it</h2><p class="section-note">${t(L.price_intro)}</p>
+    <div class="table-wrap" style="max-height:none"><table><thead><tr><th>Plan</th><th>Price</th><th>Included</th><th>Per included minute</th><th>What you get</th></tr></thead><tbody>
+      ${L.price_table.map((r) => `<tr class="${r.locke ? 'locke-row' : ''}"><td><strong>${esc(r.who)}</strong></td><td>${esc(r.price)}</td><td>${esc(r.incl)}</td><td>${t(r.per)}</td><td class="small">${t(r.what)}</td></tr>`).join('')}</tbody></table></div>
+    <h2 id="l-news">Competitor moves worth noting</h2><p class="section-note">${t(L.news_intro)}</p>
+    <div class="table-wrap" style="max-height:none"><table><thead><tr><th style="width:110px">Date</th><th>Who</th><th>What happened</th><th>Why it matters to Locke</th></tr></thead><tbody>
+      ${L.news.map((r) => `<tr><td class="small">${esc(r.date)}</td><td><strong>${esc(r.who)}</strong><br><span class="small">${cn(r.id)}</span></td><td class="small">${t(r.what)} <a href="${esc(r.src)}" target="_blank" rel="noopener">Source ↗</a></td><td class="small">${t(r.so)}</td></tr>`).join('')}</tbody></table></div>
+    <p style="margin-top:18px"><a href="#/unique">Next: what makes Locke truly unique →</a></p>`;
+}
+
+function unique() {
+  const U = state.site.unique;
+  $app.innerHTML = `<div class="eyebrow">What makes Locke unique · ${updBadge}</div><h1>${esc(U.headline)}</h1><p class="lede">${t(U.lede)}</p>
+    <h2>The copy test</h2><p class="section-note">${t(U.test_intro)}</p>
+    <div class="table-wrap" style="max-height:none"><table><thead><tr><th>Claim on digitallocke.ai</th><th>Who else can say it today</th><th style="width:110px">Verdict</th><th>What to do with it</th></tr></thead><tbody>
+      ${U.test.map((r) => `<tr><td><strong>${esc(r.claim)}</strong></td><td class="small">${t(r.others)}</td><td>${verdictPill(r.verdict)}</td><td class="small">${t(r.use)}</td></tr>`).join('')}</tbody></table></div>
+    <h2>Three things only Locke can say</h2><p class="section-note">${t(U.pillars_intro)}</p>
+    <div class="grid g3">${U.pillars.map((x) => `<div class="card win"><h3>${esc(x.title)}</h3><p class="small">${t(x.claim)}</p><p class="small"><strong>Turn it into a moat:</strong> ${t(x.moat)}</p><p class="small muted"><strong>Proof to show:</strong> ${t(x.proof)}</p></div>`).join('')}</div>
+    <div class="callout" style="margin-top:18px">${t(U.line)}</div>
+    <div class="grid g2" style="margin-top:16px">
+      <div class="card"><h3>Where Locke should not compete</h3>${list(U.dont)}</div>
+      <div class="card"><h3>Why pay more</h3><p class="small">${t(U.price_link)}</p></div>
+    </div>`;
+}
+
 window.addEventListener('hashchange', route);
+document.addEventListener('click', (e) => { const a = e.target.closest('.toc a'); if (!a) return; const el = document.getElementById(a.getAttribute('href').slice(1)); if (el) { e.preventDefault(); el.scrollIntoView({ behavior: 'smooth' }); } });
 document.getElementById('navToggle').addEventListener('click', () => document.getElementById('nav').classList.toggle('open'));
 load().catch((e) => ($app.innerHTML = `<p>Could not load data: ${esc(e.message)}</p>`));
